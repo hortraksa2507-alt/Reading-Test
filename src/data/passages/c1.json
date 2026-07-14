@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "c1-01",
+    "level": "C1",
+    "title": "The Economy of Attention",
+    "topic": "Media and society",
+    "text": "The phrase attention economy sounds almost playful, as if our glances were coins tossed into a fountain. Yet the metaphor is exact enough to be uncomfortable. Platforms do not merely compete for minutes; they cultivate habits of return, interruption, and anticipation. The commodity is not information, which is abundant, but the fragile human capacity to decide what deserves notice.\n\nOlder media also sought audiences, but their limits were partly material: a newspaper ended, a broadcast schedule moved on, a cinema emptied. Digital feeds are more patient and less polite. They learn the rhythms of fatigue, outrage, vanity, and loneliness, then offer each a door back into circulation. What appears as choice is often a carefully arranged corridor.\n\nThe usual complaint is that people have become distracted. That diagnosis is too flattering to the machinery and too harsh on its users. A distracted person may still want depth, but wanting is not the same as being allowed to practice it. If concentration is a muscle, many contemporary environments are designed like rooms in which no one can stand still long enough to exercise.\n\nNone of this requires nostalgia for a golden age of reading, which probably never existed as advertised. The more serious question is political: who profits when public attention is fragmented, and who loses the ability to imagine a common future? A society that cannot attend together may still speak endlessly, but its speech begins to resemble weather: constant, measurable, and strangely difficult to inhabit. This is why private discipline, though useful, cannot be the entire answer. Attention is maintained by institutions, habits, and shared expectations. If every classroom, workplace, and household is asked to fight the feed alone, the struggle has already been individualized in a way that suits the companies most responsible for designing it.",
+    "questions": [
+      {
+        "id": "c1-01-q1",
+        "type": "multiple",
+        "prompt": "What is implied by calling attention a commodity rather than information?",
+        "options": [
+          "Information has become too rare to distribute fairly.",
+          "Human focus is the scarce resource being captured and sold.",
+          "People no longer value knowledge unless it is expensive.",
+          "Media companies are mainly interested in traditional advertising space."
+        ],
+        "answer": 1,
+        "explanation": "The passage says information is abundant while the capacity to decide what deserves notice is fragile and commercially targeted."
+      },
+      {
+        "id": "c1-01-q2",
+        "type": "multiple",
+        "prompt": "The author's attitude toward the idea that users are simply distracted is best described as",
+        "options": [
+          "dismissive because distraction is entirely imaginary",
+          "critical because it ignores the environments shaping behavior",
+          "optimistic because users can easily recover concentration",
+          "neutral because the passage avoids assigning responsibility"
+        ],
+        "answer": 1,
+        "explanation": "The author calls that diagnosis too flattering to the machinery and too harsh on users, shifting blame toward designed environments."
+      },
+      {
+        "id": "c1-01-q3",
+        "type": "truefalse",
+        "prompt": "The passage suggests that older forms of media placed some natural limits on audience engagement.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "It notes that newspapers ended, schedules moved on, and cinemas emptied, unlike endless digital feeds."
+      },
+      {
+        "id": "c1-01-q4",
+        "type": "multiple",
+        "prompt": "Which sentence best paraphrases the main concern of the final paragraph?",
+        "options": [
+          "Reading habits have declined because people have forgotten the past.",
+          "Public life is weakened when collective attention is repeatedly broken apart.",
+          "Digital platforms should be replaced by newspapers and cinemas.",
+          "Political speech has become less measurable than it used to be."
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph asks who benefits from fragmented attention and warns that society may lose the ability to imagine a common future."
+      }
+    ],
+    "wordCount": 298
+  },
+  {
+    "id": "c1-02",
+    "level": "C1",
+    "title": "What Translation Really Does",
+    "topic": "Language and meaning",
+    "text": "Translation is often described as carrying meaning from one language into another, as if meaning were a vase that could survive any journey provided the porter had steady hands. The image is reassuring, but it conceals the most interesting part of the work. Words do not travel alone; they arrive with habits, silences, jokes, hierarchies, and memories that may have no exact place to sit in the receiving language.\n\nA literal version can be faithful in the manner of a map that includes every stone but omits the road. A freer version may betray the dictionary while honoring the force of a sentence. Translators therefore make ethical choices under aesthetic pressure. They decide not only what a text says, but how much strangeness a reader should be asked to meet, and how much comfort would amount to erasure.\n\nThis is why translation is sometimes resented by those who want culture to remain sealed. It proves that languages are not fortresses but weather systems, touching and altering one another at their edges. Even a mistranslation can reveal an assumption that had been invisible inside the original, like a crack appearing only when light comes from another angle.\n\nThe translator's name is still too often printed in small type, though the labor is not minor. To translate is to write in the shadow of another voice without pretending to disappear. The best translations do not make us forget that we are reading across difference; they make that difference hospitable without making it harmless. The gain is not merely literary. In courts, hospitals, migration offices, and families, translation decides what pain sounds credible and what humor survives authority. A society that treats it as clerical transport misunderstands how much of human recognition depends on being carried across without being flattened.",
+    "questions": [
+      {
+        "id": "c1-02-q1",
+        "type": "multiple",
+        "prompt": "Why does the author reject the image of meaning as a vase?",
+        "options": [
+          "It makes translation sound too mechanical and unchanged by context.",
+          "It suggests translators should avoid beauty in language.",
+          "It implies all languages share identical grammar.",
+          "It exaggerates the fragility of literary objects."
+        ],
+        "answer": 0,
+        "explanation": "The metaphor suggests stable transport, while the passage argues that words carry cultural habits and cannot simply be moved intact."
+      },
+      {
+        "id": "c1-02-q2",
+        "type": "multiple",
+        "prompt": "What distinction is made between literal and freer translation?",
+        "options": [
+          "Literal translation is always more ethical than free translation.",
+          "Freer translation may preserve the effect of a sentence better than its dictionary meanings.",
+          "Freer translation is useful only for jokes and informal speech.",
+          "Literal translation removes all evidence of the original culture."
+        ],
+        "answer": 1,
+        "explanation": "The passage says a freer version may betray the dictionary while honoring the force of a sentence."
+      },
+      {
+        "id": "c1-02-q3",
+        "type": "truefalse",
+        "prompt": "The author believes the best translation should make the reader unaware of cultural difference.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final sentence says the best translations make difference hospitable without making it harmless, not invisible."
+      },
+      {
+        "id": "c1-02-q4",
+        "type": "multiple",
+        "prompt": "The phrase 'languages are not fortresses but weather systems' implies that languages",
+        "options": [
+          "should be protected by strict legal boundaries",
+          "change through contact and mutual influence",
+          "are too chaotic to be studied systematically",
+          "lose value when translated into writing"
+        ],
+        "answer": 1,
+        "explanation": "Weather systems touch and alter one another, matching the passage's claim about linguistic contact."
+      }
+    ],
+    "wordCount": 297
+  },
+  {
+    "id": "c1-03",
+    "level": "C1",
+    "title": "Laboratories in the Public Square",
+    "topic": "Science and society",
+    "text": "The pandemic years did not create public confusion about science; they exposed a confusion that had long been politely ignored. Citizens had been taught to treat scientific knowledge as a warehouse of settled facts, delivered by experts when required. In reality, science is a disciplined argument with nature, and its conclusions acquire strength through revision, disagreement, and the slow humiliation of cherished hypotheses.\n\nWhen research moved into the daily news cycle, the provisional nature of knowledge looked, to many observers, like incompetence or deceit. A mask recommendation changed; a model was adjusted; a drug once promising became doubtful. Each alteration was read by some as evidence that science had failed, although alteration is often the means by which it succeeds.\n\nScientists did not always help themselves. Some spoke with a certainty better suited to emergency management than to inquiry, fearing that nuance would be weaponized. Yet excessive simplicity has its own cost. When authorities smooth every edge, they invite a later sense of betrayal once the edges return, as they inevitably do.\n\nThe public square needs a more adult account of expertise: neither blind obedience nor theatrical suspicion. Trustworthy science is not science without error, but science with visible methods for finding and correcting error. To ask citizens to understand this is demanding, but democracy already demands that people live with partial knowledge. The alternative is not certainty; it is merely confidence sold by those with less patience for evidence. Education could prepare citizens better for this discomfort by teaching uncertainty as a method rather than a defect. A confidence interval is not a confession of ignorance; it is a disciplined refusal to exaggerate. Such habits would make public debate slower, but perhaps less vulnerable to theatrical certainty. That lesson is overdue.",
+    "questions": [
+      {
+        "id": "c1-03-q1",
+        "type": "multiple",
+        "prompt": "What misunderstanding about science does the passage identify?",
+        "options": [
+          "People wrongly believe scientific work is funded by governments.",
+          "People often expect science to provide fixed facts rather than revised conclusions.",
+          "People assume all scientists agree on political questions.",
+          "People think laboratory research is more practical than field research."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph contrasts a warehouse of settled facts with a disciplined argument strengthened by revision."
+      },
+      {
+        "id": "c1-03-q2",
+        "type": "multiple",
+        "prompt": "How does the author view changing recommendations during a crisis?",
+        "options": [
+          "As proof that experts were deliberately misleading the public",
+          "As inevitable signs of failure in scientific institutions",
+          "As potentially legitimate results of evidence being reassessed",
+          "As irrelevant because public health should ignore new data"
+        ],
+        "answer": 2,
+        "explanation": "The passage argues that alterations are often the means by which science succeeds."
+      },
+      {
+        "id": "c1-03-q3",
+        "type": "truefalse",
+        "prompt": "The author suggests that scientists sometimes oversimplified because they worried nuance could be misused.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The third paragraph says some scientists feared that nuance would be weaponized."
+      },
+      {
+        "id": "c1-03-q4",
+        "type": "multiple",
+        "prompt": "Which best captures the author's preferred model of expertise?",
+        "options": [
+          "Experts should be obeyed without public explanation.",
+          "Scientific authority should be rejected unless it never changes.",
+          "Trust should rest on transparent methods for correcting mistakes.",
+          "Democracy works best when scientific issues are kept private."
+        ],
+        "answer": 2,
+        "explanation": "The final paragraph defines trustworthy science as having visible methods for finding and correcting error."
+      }
+    ],
+    "wordCount": 292
+  },
+  {
+    "id": "c1-04",
+    "level": "C1",
+    "title": "Cities That Listen",
+    "topic": "Urban planning",
+    "text": "A city is sometimes praised for speaking: its skyline declares ambition, its monuments narrate victory, its advertisements whisper appetite at eye level. Yet the humane city is distinguished less by what it says than by what it is able to hear. Pavements record the impatience of commuters, parks reveal the negotiations of families and strangers, and unofficial paths across grass disclose where planning has mistaken geometry for desire.\n\nListening in urban design is not the sentimental act of asking everyone what they want and promising to provide it. Desire itself is unequal, trained by money, safety, habit, and fear. The affluent resident may request quiet, while the street vendor requires footfall; the parent asks for lighting, while the teenager wants a place not constantly supervised. A listening city notices conflicts without pretending they can all be dissolved.\n\nData can assist this work, though it cannot replace it. Sensors may show where buses slow or heat gathers, but they rarely explain why an elderly man avoids a new square that planners consider successful. For that, one needs the slow evidence of conversation, repeated observation, and the humility to admit that use is a form of authorship.\n\nThe best urban interventions often look modest: a bench moved into shade, a crossing delayed by three seconds, a library entrance made less ceremonial and more open. Such changes lack the glamour of a tower, but they alter the grammar of daily life. A city that listens does not become silent; it learns to answer in forms that people can inhabit. Listening also requires memory. Many neighborhoods have heard promises before, delivered in exhibitions and consultation documents that vanished once funding was secured. For design to be trusted, residents must see not only that they were asked, but that their answers altered the drawing, the timetable, or the budget.",
+    "questions": [
+      {
+        "id": "c1-04-q1",
+        "type": "multiple",
+        "prompt": "What does the author mean by 'planning has mistaken geometry for desire'?",
+        "options": [
+          "Urban planners should use more advanced mathematics.",
+          "Official designs may ignore how people actually move and behave.",
+          "Residents prefer irregular buildings to straight streets.",
+          "Grass paths are more expensive than paved routes."
+        ],
+        "answer": 1,
+        "explanation": "Unofficial paths reveal that designed geometry does not always match people's desired routes."
+      },
+      {
+        "id": "c1-04-q2",
+        "type": "multiple",
+        "prompt": "The discussion of different residents' wishes mainly shows that",
+        "options": [
+          "public consultation is useless in modern cities",
+          "urban needs can conflict because citizens occupy unequal positions",
+          "teenagers and vendors should have priority over homeowners",
+          "safety concerns are usually exaggerated by planners"
+        ],
+        "answer": 1,
+        "explanation": "The passage lists conflicting needs and says desire is shaped by money, safety, habit, and fear."
+      },
+      {
+        "id": "c1-04-q3",
+        "type": "truefalse",
+        "prompt": "The passage presents urban data as helpful but insufficient for understanding public space.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "It says sensors can assist but cannot explain certain forms of avoidance or experience."
+      },
+      {
+        "id": "c1-04-q4",
+        "type": "multiple",
+        "prompt": "Which best describes the author's attitude toward modest urban changes?",
+        "options": [
+          "Skeptical, because only major architecture affects city life",
+          "Respectful, because small adjustments can reshape ordinary experience",
+          "Indifferent, because such changes are mostly symbolic",
+          "Hostile, because they distract from economic growth"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph argues that modest changes alter the grammar of daily life."
+      }
+    ],
+    "wordCount": 304
+  },
+  {
+    "id": "c1-05",
+    "level": "C1",
+    "title": "The Ethics of Convenient Food",
+    "topic": "Consumption and ethics",
+    "text": "Convenience is rarely presented as a moral category. It arrives in the cheerful language of saved time: dinner in twelve minutes, coffee waiting at the door, fruit cut by invisible hands. Yet convenience usually means that difficulty has not vanished but migrated. Someone else absorbs the waiting, the cutting, the night shift, the plastic, the road.\n\nThis does not make convenience wicked. A single parent returning from a late shift may need the prepared meal more urgently than a critic needs a clean conscience. Moral seriousness begins when we refuse both easy condemnation and easy innocence. The question is not whether convenience should exist, but why its costs are so carefully hidden from those who can most afford to see them.\n\nFood systems are particularly skilled at concealment because eating feels intimate. The sandwich is held close to the body; the farm, warehouse, delivery route, and wage dispute are kept far away. Labels tell stories about freshness and tradition, while the labor that made speed possible appears, if at all, as a small service charge.\n\nAn ethical appetite would not require every meal to become a seminar in suffering. It would, however, weaken the illusion that personal efficiency is a private achievement. The time saved by one person is often time extracted from another, or from soil, water, and future waste systems. To eat conveniently without arrogance is to remember that ease has a geography. There is also a class politics in who is expected to perform ethical purity. Those with least time are often lectured most sternly about their choices, while institutions that organize scarcity escape rebuke. A fairer conversation would examine wages, transport, housing, and regulation alongside individual appetite. Structural convenience deserves structural scrutiny as well. Accountability must travel upstream.",
+    "questions": [
+      {
+        "id": "c1-05-q1",
+        "type": "multiple",
+        "prompt": "What is implied by saying difficulty has 'migrated'?",
+        "options": [
+          "Modern food production has become physically easier for everyone.",
+          "The burdens of convenience are shifted onto workers and environments elsewhere.",
+          "Consumers travel farther to purchase convenient meals.",
+          "Traditional cooking skills have moved between cultures."
+        ],
+        "answer": 1,
+        "explanation": "The passage says others absorb the labor, waste, road, and night shift behind convenience."
+      },
+      {
+        "id": "c1-05-q2",
+        "type": "multiple",
+        "prompt": "How does the author avoid a simplistic moral judgment?",
+        "options": [
+          "By claiming convenience is always necessary and therefore blameless",
+          "By recognizing genuine need while still questioning hidden costs",
+          "By arguing that prepared meals are healthier than home cooking",
+          "By focusing only on individual consumer guilt"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph mentions a single parent's need and calls for refusing both condemnation and innocence."
+      },
+      {
+        "id": "c1-05-q3",
+        "type": "truefalse",
+        "prompt": "The passage suggests that food labels usually make labor conditions fully visible.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "It says labels tell stories about freshness and tradition while labor appears only minimally, if at all."
+      },
+      {
+        "id": "c1-05-q4",
+        "type": "multiple",
+        "prompt": "Which statement best paraphrases the final sentence?",
+        "options": [
+          "Ease is distributed unevenly across places and people.",
+          "Food tastes different depending on where it is eaten.",
+          "Geography determines whether a meal is nutritious.",
+          "Convenient food should be banned in urban areas."
+        ],
+        "answer": 0,
+        "explanation": "The author argues that one person's saved time is often extracted from another person or from ecological systems."
+      }
+    ],
+    "wordCount": 292
+  },
+  {
+    "id": "c1-06",
+    "level": "C1",
+    "title": "Work After the Clock",
+    "topic": "Work culture",
+    "text": "The office clock once performed a crude but useful ceremony: it announced that work had begun and, later, that work had ended. Few people now believe the ceremony was ever fair or complete. Domestic labor, ambition, and anxiety have always crossed thresholds. Still, the old clock offered a public fiction that protected some private time from managerial imagination.\n\nRemote work has weakened that fiction without necessarily increasing freedom. A message sent at 9:47 p.m. may be described as optional, yet it enters the room with the authority of employment. The worker who answers proves commitment; the worker who waits must trust that restraint will not be misread. Flexibility, in such circumstances, becomes a privilege unevenly distributed according to seniority, bargaining power, and domestic arrangement.\n\nCompanies often celebrate the erosion of time boundaries as culture. They speak of passion, ownership, and agility, words that make fatigue sound like a moral failure. But a workplace that relies on endless responsiveness is not agile in any profound sense. It is merely borrowing energy from the future and calling the loan devotion.\n\nThe challenge is not to restore the clock as an idol. Many workers value autonomy over rigid attendance, and rightly so. The more difficult task is to design forms of availability that are explicit, limited, and collectively defended. Rest should not depend on individual courage. If a person must apologize for being unreachable, the organization has already mistaken access for trust. Technology intensifies the ambiguity because it preserves traces of availability. A green dot, a read receipt, or a shared document revised after midnight becomes a small moral signal. Workers learn to curate not only their output but their visibility, and visibility is a poor substitute for genuine contribution. Boundaries need collective language.",
+    "questions": [
+      {
+        "id": "c1-06-q1",
+        "type": "multiple",
+        "prompt": "What did the old office clock provide, according to the passage?",
+        "options": [
+          "A perfectly fair division between work and home",
+          "A symbolic boundary that protected some private time",
+          "A way to measure productivity accurately",
+          "A guarantee that domestic labor was recognized"
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph calls it a public fiction that protected some private time."
+      },
+      {
+        "id": "c1-06-q2",
+        "type": "multiple",
+        "prompt": "Why is an 'optional' late message not truly neutral?",
+        "options": [
+          "It cannot technically be delivered after working hours.",
+          "It carries implicit pressure because it comes from the workplace hierarchy.",
+          "It is usually sent by mistake rather than intention.",
+          "It proves that the employee has no domestic responsibilities."
+        ],
+        "answer": 1,
+        "explanation": "The passage says the message enters the room with the authority of employment."
+      },
+      {
+        "id": "c1-06-q3",
+        "type": "truefalse",
+        "prompt": "The author argues that all flexible work arrangements should be replaced by rigid office hours.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph says many workers rightly value autonomy over rigid attendance."
+      },
+      {
+        "id": "c1-06-q4",
+        "type": "multiple",
+        "prompt": "Which phrase best captures the criticism of endless responsiveness?",
+        "options": [
+          "It converts future exhaustion into present loyalty.",
+          "It prevents senior employees from communicating clearly.",
+          "It makes organizations less dependent on technology.",
+          "It restores trust between managers and workers."
+        ],
+        "answer": 0,
+        "explanation": "The author says such workplaces borrow energy from the future and call the loan devotion."
+      }
+    ],
+    "wordCount": 291
+  },
+  {
+    "id": "c1-07",
+    "level": "C1",
+    "title": "The Archive of Ordinary Memory",
+    "topic": "Memory and history",
+    "text": "Public memory usually enters the city through bronze, stone, and official anniversaries. It prefers the decisive date, the named hero, the photograph already prepared for textbooks. Ordinary memory is less obedient. It survives in recipes altered by migration, in a grandmother's warning about a street no map marks as dangerous, in the way a family pauses before telling one version of a story rather than another.\n\nHistorians have learned to take such fragments seriously, though seriousness does not mean sentimentality. Memory can console, distort, exclude, and invent. A remembered childhood may protect a person from humiliation, or it may quietly delete the neighbor who did not fit the family's preferred innocence. The archive of ordinary life is valuable precisely because it is unstable, not because it is pure.\n\nDigital abundance complicates the matter further. We now preserve messages, images, and locations with an ease that once seemed impossible, but preservation is not remembrance. A phone may keep ten thousand photographs while the mind loses the capacity to arrange them into significance. The problem is no longer scarcity alone; it is the absence of rituals for choosing what deserves to remain active.\n\nTo honor ordinary memory is not to place every recollection beyond criticism. It is to recognize that public history becomes thin when it ignores the unofficial forms by which people carry the past. Nations remember in monuments, but people remember while cooking, avoiding, laughing, misquoting, and forgiving. The small archive is not small because it matters less; it is small because power has seldom built shelves for it. The task, then, is not to choose between monument and kitchen table, but to let them interrogate one another. Official history can test memory's inventions, while memory can expose the exclusions that official history has made respectable. Between them lies a less comfortable, more inhabited truth.",
+    "questions": [
+      {
+        "id": "c1-07-q1",
+        "type": "multiple",
+        "prompt": "How does ordinary memory differ from public memory in the passage?",
+        "options": [
+          "It is always more accurate than official history.",
+          "It is informal, embodied, and often preserved through daily practices.",
+          "It depends mainly on monuments and anniversaries.",
+          "It is concerned only with private emotions, never politics."
+        ],
+        "answer": 1,
+        "explanation": "The passage locates ordinary memory in recipes, warnings, pauses, and family stories."
+      },
+      {
+        "id": "c1-07-q2",
+        "type": "multiple",
+        "prompt": "Why is ordinary memory called valuable 'precisely because it is unstable'?",
+        "options": [
+          "Its distortions and exclusions reveal how people shape the past.",
+          "It can be converted into official monuments without difficulty.",
+          "It prevents historians from checking factual evidence.",
+          "Its instability proves that it should replace written archives."
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph stresses that memory can console, distort, exclude, and invent, which makes it historically revealing."
+      },
+      {
+        "id": "c1-07-q3",
+        "type": "truefalse",
+        "prompt": "The author equates digital preservation with meaningful remembrance.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage explicitly states that preservation is not remembrance."
+      },
+      {
+        "id": "c1-07-q4",
+        "type": "multiple",
+        "prompt": "What is implied by saying power has seldom built shelves for the small archive?",
+        "options": [
+          "Every private object should be placed in a museum.",
+          "Official institutions have often neglected everyday forms of memory.",
+          "Memory survives best when it is never recorded.",
+          "Domestic stories are too minor for historical study."
+        ],
+        "answer": 1,
+        "explanation": "The metaphor suggests that powerful institutions have not made room for ordinary memory."
+      }
+    ],
+    "wordCount": 305
+  },
+  {
+    "id": "c1-08",
+    "level": "C1",
+    "title": "Climate Adaptation and the Politics of Loss",
+    "topic": "Climate and society",
+    "text": "Adaptation is a practical word, and therefore a dangerous one. It suggests engineers, budgets, drainage, heat plans, and revised crops, all of which are necessary. Yet the word can also soften the violence of what is being adapted to. A village relocated from a collapsing coast has not merely adjusted; it has lost graves, paths, winds, and the authority of saying where home is.\n\nPublic debate often prefers mitigation because it still carries the promise of prevention. Adaptation enters after prevention has failed in particular places, even if not everywhere. It asks communities to become resilient, a term that can honor courage but also conceal abandonment. People praised for resilience may reasonably ask why they were left to prove it so often.\n\nThe politics of adaptation therefore concerns distribution as much as design. Sea walls protect some districts while redirecting water toward others. Insurance markets translate risk into price, then call retreat voluntary. Wealthier regions purchase cooling, elevation, and legal delay; poorer ones are instructed to cultivate flexibility. In this landscape, technical solutions become moral documents.\n\nNone of this means adaptation should be refused. Refusal would be another luxury, and the heat will not wait for philosophical clarity. But honest adaptation must make loss speakable. It should count not only houses saved or crops shifted, but cemeteries moved, languages thinned by displacement, and children taught that inherited maps are unreliable. Without such accounting, adaptation becomes a polite grammar for surrender imposed by those who will surrender last. This accounting will also change who gets to speak in policy rooms. Engineers can describe elevations, but displaced residents understand the cost of leaving a doorway where births, quarrels, and reconciliations once took place. Without such testimony, adaptation plans risk becoming beautifully drafted documents about other people's disappearance.",
+    "questions": [
+      {
+        "id": "c1-08-q1",
+        "type": "multiple",
+        "prompt": "Why is 'adaptation' described as dangerous as well as practical?",
+        "options": [
+          "It prevents engineers from proposing useful solutions.",
+          "It can make severe losses sound like simple adjustment.",
+          "It is less urgent than all forms of mitigation.",
+          "It applies only to wealthy coastal villages."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph warns that adaptation can soften the violence of relocation and loss."
+      },
+      {
+        "id": "c1-08-q2",
+        "type": "multiple",
+        "prompt": "What criticism is made of the term 'resilience'?",
+        "options": [
+          "It is too technical for public debate.",
+          "It may praise communities while hiding the fact that they were abandoned.",
+          "It always encourages communities to reject help.",
+          "It refers only to infrastructure, not people."
+        ],
+        "answer": 1,
+        "explanation": "The passage says resilience can honor courage but also conceal abandonment."
+      },
+      {
+        "id": "c1-08-q3",
+        "type": "truefalse",
+        "prompt": "The author believes adaptation should be abandoned because it is morally compromised.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph says adaptation should not be refused because the heat will not wait."
+      },
+      {
+        "id": "c1-08-q4",
+        "type": "multiple",
+        "prompt": "Which statement best reflects the main idea?",
+        "options": [
+          "Adaptation policy must acknowledge cultural and moral losses as well as technical needs.",
+          "Mitigation has become irrelevant in all climate debates.",
+          "Only market insurance can distribute climate risk fairly.",
+          "Relocated communities usually exaggerate their losses."
+        ],
+        "answer": 0,
+        "explanation": "The passage argues for honest accounting of cemeteries, languages, maps, and other nontechnical losses."
+      }
+    ],
+    "wordCount": 295
+  },
+  {
+    "id": "c1-09",
+    "level": "C1",
+    "title": "Museums After Certainty",
+    "topic": "Art and culture",
+    "text": "Museums once mastered the art of the authoritative label. A small rectangle of text could convert a contested object into a settled fact: origin, date, material, donor. The visitor moved from case to case under the quiet spell of institutional grammar. To doubt the label felt almost impolite, as though one had interrupted a lecture being delivered by marble.\n\nThat confidence has thinned. Objects now carry visible questions about excavation, empire, theft, classification, and repair. The change has unsettled those who visit museums for calm elevation, but calm is not the same as truth. A mask taken from a ritual context and placed behind glass is not simply preserved; it is also translated into a different system of value.\n\nThe new museum risks becoming apologetic in a decorative way, surrounding old collections with disclaimers while leaving ownership undisturbed. Yet the alternative, a return to polished certainty, would be worse. Institutions should not perform guilt as a substitute for restitution, but neither should they pretend that beauty arrives without a history of hands, routes, and permissions.\n\nA museum after certainty would not abandon expertise. It would make expertise more candid about its limits and more generous about the voices it invites. The label might become less a verdict than an opening: here is what we know, how we know it, who disputes it, and what the object is still doing to us. Such uncertainty need not weaken wonder; it may be the condition under which wonder becomes honest. For visitors, this demands a different kind of attention. They must give up the pleasure of innocent admiration without giving up pleasure itself. To stand before an object after certainty is to accept that aesthetic response and historical responsibility are not enemies, but uneasy companions.",
+    "questions": [
+      {
+        "id": "c1-09-q1",
+        "type": "multiple",
+        "prompt": "What does the 'authoritative label' symbolize?",
+        "options": [
+          "The museum's former ability to present contested objects as settled knowledge",
+          "The poor quality of historical research in museums",
+          "The visitor's refusal to read explanatory material",
+          "The superiority of written text over visual objects"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says labels converted contested objects into settled facts through institutional authority."
+      },
+      {
+        "id": "c1-09-q2",
+        "type": "multiple",
+        "prompt": "How does the author regard calm in museums?",
+        "options": [
+          "As the highest purpose of all cultural institutions",
+          "As pleasant but not necessarily truthful",
+          "As impossible whenever art is displayed",
+          "As evidence that an object has been restored properly"
+        ],
+        "answer": 1,
+        "explanation": "The passage says calm is not the same as truth."
+      },
+      {
+        "id": "c1-09-q3",
+        "type": "truefalse",
+        "prompt": "The passage argues that museums should abandon expertise entirely.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph explicitly says a museum after certainty would not abandon expertise."
+      },
+      {
+        "id": "c1-09-q4",
+        "type": "multiple",
+        "prompt": "Which approach does the author favor for future museum labels?",
+        "options": [
+          "A single confident verdict that avoids controversy",
+          "A purely emotional response without historical context",
+          "A candid account of knowledge, dispute, and continuing significance",
+          "A legal document concerned only with ownership claims"
+        ],
+        "answer": 2,
+        "explanation": "The author imagines labels explaining what is known, how it is known, who disputes it, and what the object still does."
+      }
+    ],
+    "wordCount": 292
+  },
+  {
+    "id": "c1-10",
+    "level": "C1",
+    "title": "Education Against Measurement",
+    "topic": "Education",
+    "text": "Schools measure because they must. A mark can distribute scarce opportunities, identify neglect, and protect students from the tyranny of pure impression. Without some evidence of learning, privilege would simply rename itself talent and proceed unchecked. The problem begins when measurement stops serving education and starts describing what education is allowed to be.\n\nA test is a narrow stage. Certain abilities perform well there: speed, recall, obedience to format, calm under surveillance. Other forms of intelligence arrive late, speak indirectly, or require collaboration before they become visible. When schools design themselves around the stage, students learn not only the subject but the choreography of being assessed.\n\nTeachers understand this tension with a weariness that policy rarely hears. They know the student whose essay is clumsy but morally alive, the quiet experimenter who fails neatly on paper, the immigrant child whose brilliance is still negotiating grammar. These forms of promise are difficult to rank without injuring them, yet they are central to the human purpose of schooling.\n\nTo argue against measurement's dominance is not to defend vagueness. It is to ask that evidence remain plural and proportionate. Exams can illuminate; they should not govern like weather. An education worthy of the name must leave room for the unmeasured interval in which curiosity gathers force, judgment matures, and a young person discovers that learning is not merely the production of acceptable evidence. The pressure is intensified by comparison. Schools ranked in tables begin to fear the very complexity they were founded to cultivate, and families learn to translate childhood into metrics early. In that atmosphere, even kindness may be scheduled only if it improves an outcome someone can report. The deepest learning often resists immediate display. Maturity cannot be rushed into columns.",
+    "questions": [
+      {
+        "id": "c1-10-q1",
+        "type": "multiple",
+        "prompt": "Why does the author concede that schools need measurement?",
+        "options": [
+          "Because tests capture every important form of intelligence",
+          "Because evidence can prevent privilege and impression from dominating",
+          "Because policy makers refuse to fund untested subjects",
+          "Because students learn only when they fear grades"
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says marks distribute opportunities, identify neglect, and prevent privilege from renaming itself talent."
+      },
+      {
+        "id": "c1-10-q2",
+        "type": "multiple",
+        "prompt": "What is meant by students learning 'the choreography of being assessed'?",
+        "options": [
+          "They learn how to perform according to testing conventions.",
+          "They become interested in dance and movement.",
+          "They refuse to collaborate with their classmates.",
+          "They forget the content of every subject."
+        ],
+        "answer": 0,
+        "explanation": "The test stage rewards speed, format, and obedience, so students learn assessment performance."
+      },
+      {
+        "id": "c1-10-q3",
+        "type": "truefalse",
+        "prompt": "The author believes all forms of evidence in education should be rejected.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage asks that evidence remain plural and proportionate, not absent."
+      },
+      {
+        "id": "c1-10-q4",
+        "type": "multiple",
+        "prompt": "Which best summarizes the passage's position?",
+        "options": [
+          "Testing should be abolished because it has no educational value.",
+          "Measurement is useful but should not define the whole purpose of schooling.",
+          "Teachers should rely entirely on personal impressions of students.",
+          "Education is mainly a competition for scarce opportunities."
+        ],
+        "answer": 1,
+        "explanation": "The author accepts measurement's uses but criticizes its dominance over education."
+      }
+    ],
+    "wordCount": 290
+  },
+  {
+    "id": "c1-11",
+    "level": "C1",
+    "title": "The Algorithmic Mirror",
+    "topic": "Technology and identity",
+    "text": "Recommendation systems are often defended as mirrors. They show us what we like, or would like if only we had time to search for it ourselves. The defense is not entirely false. There is a modest pleasure in being recognized by a machine that has no face, in discovering that one's obscure appetite belongs to a pattern after all.\n\nBut a mirror that rearranges the room while reflecting it is not merely a mirror. Algorithms infer preference from behavior, then shape the conditions under which future behavior occurs. A person pauses over a cynical video out of irritation, receives more cynicism as a reward, and gradually mistakes availability for inclination. The system learns the user, while the user learns the system's version of the self.\n\nThis feedback is especially powerful because it avoids the drama of coercion. No one is ordered to watch, buy, desire, or despise. The invitation is softer: here is more of what you seemed to be. Over time, identity becomes less a private interior than a negotiated surface, polished by predictions that claim only to be helpful.\n\nThe remedy is not to demand perfectly neutral technology, a fantasy that forgets design is always a set of preferences. More useful is to ask what kinds of selves our systems make easier to become. A humane algorithm would sometimes interrupt the profitable loop, not to improve our virtue by force, but to leave enough unpredicted space for surprise, boredom, and refusal. This matters because repetition can feel like destiny. A platform that continually returns a person to fear, romance, outrage, or shopping may make other moods seem less available. The self then appears consistent, not because it has been discovered, but because alternatives have been quietly starved of occasion.",
+    "questions": [
+      {
+        "id": "c1-11-q1",
+        "type": "multiple",
+        "prompt": "Why is the mirror metaphor considered inadequate?",
+        "options": [
+          "Algorithms cannot collect enough information to reflect users.",
+          "Algorithms both reflect and influence future behavior.",
+          "Users never enjoy personalized recommendations.",
+          "Mirrors are too old-fashioned as a technological image."
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says the mirror rearranges the room while reflecting it, meaning recommendations shape behavior."
+      },
+      {
+        "id": "c1-11-q2",
+        "type": "multiple",
+        "prompt": "What does 'mistakes availability for inclination' suggest?",
+        "options": [
+          "People may assume they want what the system repeatedly offers them.",
+          "Users prefer unavailable content because it seems rare.",
+          "Algorithms cannot distinguish irritation from happiness.",
+          "Online videos become unavailable after repeated viewing."
+        ],
+        "answer": 0,
+        "explanation": "Repeated recommendation can make what is merely present seem like a genuine preference."
+      },
+      {
+        "id": "c1-11-q3",
+        "type": "truefalse",
+        "prompt": "The author calls for technology that is completely neutral and preference-free.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph rejects perfectly neutral technology as a fantasy."
+      },
+      {
+        "id": "c1-11-q4",
+        "type": "multiple",
+        "prompt": "Which best describes the author's desired algorithm?",
+        "options": [
+          "One that maximizes engagement by narrowing choice",
+          "One that occasionally preserves room for unpredictability and refusal",
+          "One that removes all personalization from digital platforms",
+          "One that ranks users according to moral virtue"
+        ],
+        "answer": 1,
+        "explanation": "The author wants systems to leave space for surprise, boredom, and refusal."
+      }
+    ],
+    "wordCount": 291
+  },
+  {
+    "id": "c1-12",
+    "level": "C1",
+    "title": "The Quiet Value of Public Libraries",
+    "topic": "Civic life",
+    "text": "The public library is easy to underestimate because it rarely announces itself in the heroic register. It does not cure a disease, win an election, or build a bridge across a visible river. Its work is quieter: a warm room without purchase, a table where a teenager can remain unprofitable, a printer that turns an online form into an application for housing or work.\n\nIn a market society, such quietness can look like inefficiency. Why maintain shelves when information is searchable, or reading rooms when coffee shops sell chairs by the cup? The question misunderstands the institution. A library is not only a delivery system for content; it is a civic arrangement in which access is not mistaken for ownership and presence is not priced by the hour.\n\nLibrarians have become guides through bureaucratic and digital weather. They help patrons navigate tax forms, medical portals, language classes, children's boredom, and the loneliness that arrives disguised as a request for a book. None of this fits neatly into older images of whispered reading, yet it continues the same democratic impulse: knowledge should not require social permission.\n\nThe library's fragility lies in how ordinary its miracles appear. Because it works by removing obstacles, those who benefit may leave with no dramatic story, only a document submitted or an afternoon endured with dignity. Public life depends on such undramatic provisions. A society that cannot defend quiet goods will eventually discover that only the loud ones have survived. Its defense therefore requires more than affection for books. It requires a vocabulary for common infrastructure that is neither glamorous nor obsolete. When funding debates reduce libraries to nostalgia, they miss the contemporary fact that many citizens meet the state, the internet, and one another through that doorway.",
+    "questions": [
+      {
+        "id": "c1-12-q1",
+        "type": "multiple",
+        "prompt": "What does the opening paragraph imply about libraries?",
+        "options": [
+          "Their importance is modest because they lack technological ambition.",
+          "Their civic value is often hidden in ordinary forms of support.",
+          "They should focus exclusively on printed books.",
+          "They are most useful during elections and medical crises."
+        ],
+        "answer": 1,
+        "explanation": "The paragraph lists quiet forms of support such as warmth, unpriced space, and practical access."
+      },
+      {
+        "id": "c1-12-q2",
+        "type": "multiple",
+        "prompt": "How does the author respond to the argument that online search makes libraries obsolete?",
+        "options": [
+          "By insisting that digital information is always unreliable",
+          "By redefining libraries as civic spaces, not just content providers",
+          "By claiming coffee shops already perform the same role",
+          "By arguing that shelves are more important than patrons"
+        ],
+        "answer": 1,
+        "explanation": "The passage says a library is not only a delivery system for content but a civic arrangement."
+      },
+      {
+        "id": "c1-12-q3",
+        "type": "truefalse",
+        "prompt": "The passage suggests modern librarians help with needs beyond finding books.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "It mentions tax forms, medical portals, language classes, children's boredom, and loneliness."
+      },
+      {
+        "id": "c1-12-q4",
+        "type": "multiple",
+        "prompt": "What is meant by 'quiet goods' in the final sentence?",
+        "options": [
+          "Public benefits that are valuable but not spectacular",
+          "Books that must be read silently",
+          "Services available only in small towns",
+          "Consumer products sold without advertising"
+        ],
+        "answer": 0,
+        "explanation": "The passage describes benefits that remove obstacles without producing dramatic stories."
+      }
+    ],
+    "wordCount": 292
+  },
+  {
+    "id": "c1-13",
+    "level": "C1",
+    "title": "Medicine and the Stories Patients Tell",
+    "topic": "Health and narrative",
+    "text": "A patient rarely arrives as a set of symptoms arranged in textbook order. Pain has a chronology, a metaphor, a private theory, and sometimes an audience it has already failed to convince. The clinician must translate this story into categories that can be tested and treated. The danger is not translation itself, which is necessary, but the arrogance of believing nothing important is lost in the process.\n\nModern medicine is rightly proud of its instruments. A scan can see what grief cannot name, and a blood test may interrupt a superstition before it harms. Yet the technical gaze has blind spots of its own. It may discover the lesion while missing the fact that the patient's greatest fear is not death, but dependence; not pain, but disbelief.\n\nNarrative medicine does not ask doctors to become novelists or therapists in disguise. It asks them to notice that diagnosis is also an act of listening under pressure. A rambling account may contain irrelevant details, but it may also reveal what treatment the patient can actually bear. Efficiency that silences too quickly can become inefficient later, when compliance fails for reasons no chart predicted.\n\nThe best clinical encounter therefore holds two kinds of truth in tension. Disease must be named with precision, but illness must be understood as lived disruption. A medicine that hears only data risks treating the body as if it belonged to no one. A medicine that hears only story risks neglecting the body altogether. Care begins in the difficult space between them. This is particularly true where patients already expect not to be believed: women with chronic pain, migrants with limited vocabulary, the elderly whose confusion is too quickly generalized. Listening cannot abolish diagnostic uncertainty, but it can prevent uncertainty from becoming a habit of dismissal.",
+    "questions": [
+      {
+        "id": "c1-13-q1",
+        "type": "multiple",
+        "prompt": "What is the risk in translating patient stories into medical categories?",
+        "options": [
+          "Categories make treatment impossible.",
+          "Clinicians may assume nothing meaningful has been lost.",
+          "Patients always prefer metaphor to diagnosis.",
+          "Textbooks arrange symptoms randomly."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says translation is necessary but dangerous when clinicians believe nothing important is lost."
+      },
+      {
+        "id": "c1-13-q2",
+        "type": "multiple",
+        "prompt": "How does the author evaluate medical instruments?",
+        "options": [
+          "As valuable but limited in what they can reveal",
+          "As harmful because they replace all human judgment",
+          "As useful only for reassuring anxious patients",
+          "As inferior to patients' private theories"
+        ],
+        "answer": 0,
+        "explanation": "The passage praises scans and blood tests while noting blind spots of the technical gaze."
+      },
+      {
+        "id": "c1-13-q3",
+        "type": "truefalse",
+        "prompt": "Narrative medicine is presented as requiring doctors to become literary writers.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The third paragraph explicitly says it does not ask doctors to become novelists."
+      },
+      {
+        "id": "c1-13-q4",
+        "type": "multiple",
+        "prompt": "Which best captures the passage's conclusion?",
+        "options": [
+          "Data and story must be balanced for humane medical care.",
+          "Doctors should trust stories more than diagnostic evidence.",
+          "Efficient consultations are always unethical.",
+          "Patients' fear of dependence is medically irrelevant."
+        ],
+        "answer": 0,
+        "explanation": "The final paragraph argues that care begins between precise disease data and lived illness narratives."
+      }
+    ],
+    "wordCount": 297
+  },
+  {
+    "id": "c1-14",
+    "level": "C1",
+    "title": "Rivers as Legal Persons",
+    "topic": "Environmental law",
+    "text": "When a court recognizes a river as a legal person, the gesture can sound either visionary or absurd, depending on one's habits of thought. A river does not sign contracts, testify, or feel insult in the manner the law usually understands. Yet corporations perform none of these acts naturally either, and the law has long granted them a personhood made of convenience and power.\n\nThe deeper question is what legal imagination is for. If personhood is only a mirror of human biology, the river will always appear as property, resource, or scenery. If personhood is a device for making interests audible, then the river's new status becomes less eccentric. It allows guardians to speak for flows, species, banks, and future communities that suffer when water is treated merely as an input.\n\nCritics worry that such recognition is symbolic, or that it romanticizes nature while leaving pollution untouched. They are not entirely wrong. A right without enforcement is a poem misfiled as policy. But symbols can reorganize attention, and attention often precedes budgets, inspections, and penalties. Law is never only a machine; it is also a vocabulary for deciding what counts.\n\nTo call a river a person is not to pretend it is human. It is to admit that the older language has failed to protect what humans depend on and do not own. The success of the idea will be measured not by its elegance in a judgment, but by whether the river can continue its difficult work of being more than a channel through which economies pass. The idea also challenges the convenience of treating harm as a series of isolated incidents. A poisoned tributary, a drained wetland, and a blocked migration route are often judged separately, while the river experiences them as cumulative injury. Personhood gives that continuity a legal shape.",
+    "questions": [
+      {
+        "id": "c1-14-q1",
+        "type": "multiple",
+        "prompt": "Why does the author mention corporations?",
+        "options": [
+          "To show that legal personhood has already been extended beyond natural human beings",
+          "To argue that rivers should be allowed to own companies",
+          "To claim corporations and rivers damage the environment equally",
+          "To suggest that only businesses deserve legal protection"
+        ],
+        "answer": 0,
+        "explanation": "Corporations are cited as entities granted personhood by legal convenience rather than biology."
+      },
+      {
+        "id": "c1-14-q2",
+        "type": "multiple",
+        "prompt": "What does personhood for rivers make possible, according to the passage?",
+        "options": [
+          "It lets rivers testify directly in court.",
+          "It makes ecological interests legally speakable through guardians.",
+          "It removes the need for environmental enforcement.",
+          "It turns all natural scenery into private property."
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says guardians can speak for flows, species, banks, and future communities."
+      },
+      {
+        "id": "c1-14-q3",
+        "type": "truefalse",
+        "prompt": "The author believes symbolic legal changes are useless unless they immediately solve pollution.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage concedes enforcement matters but says symbols can reorganize attention and lead to practical action."
+      },
+      {
+        "id": "c1-14-q4",
+        "type": "multiple",
+        "prompt": "Which best paraphrases the final paragraph?",
+        "options": [
+          "River personhood humanizes nature for sentimental reasons.",
+          "New legal language may be needed because older concepts have failed to protect ecological dependence.",
+          "The economic use of rivers should determine their legal value.",
+          "The main test is whether judges find the idea philosophically elegant."
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph stresses failed older language and practical protection rather than elegance."
+      }
+    ],
+    "wordCount": 303
+  },
+  {
+    "id": "c1-15",
+    "level": "C1",
+    "title": "The Architecture of Trust",
+    "topic": "Governance and institutions",
+    "text": "Trust is often treated as an emotion that citizens either possess or withhold, like warmth toward a neighbor. Institutions then attempt to win it with campaigns, slogans, and photographs of approachable officials. Such gestures are not meaningless, but they confuse trust's surface with its structure. People trust a bridge less because it smiles at them than because it has been built, inspected, and repaired according to standards not invented after the collapse.\n\nDemocratic trust has a similar architecture. It depends on procedures that are boring until they fail: records kept, conflicts declared, decisions reviewed, reasons published, offices limited. These mechanisms do not remove disagreement, nor should they. They make disagreement survivable by assuring opponents that defeat today is not exclusion forever.\n\nWhen institutions decay, the first losses may appear merely procedural. A deadline is ignored, an exception becomes routine, a report is delayed until no one remembers the question. Yet each small breach teaches citizens that rules are ornamental. Cynicism then presents itself as sophistication, and loyalty to persons replaces confidence in processes.\n\nRestoring trust therefore requires more than warmer rhetoric. It requires visible habits of constraint, especially by those who could profit from ignoring them. The public may forgive a mistake more readily than a system designed to make mistakes untraceable. Trust is not the absence of suspicion; it is the existence of dependable ways to test suspicion without burning the house down. Such architecture is slow to build because it depends on habits repeated when no crisis demands them. Minutes must be accurate before scandal arrives; archives must be searchable before accusation; independent offices must be funded before they embarrass a minister. Trust prepared in advance is less dramatic, but stronger. Procedure is memory made public. Its absence is quickly felt.",
+    "questions": [
+      {
+        "id": "c1-15-q1",
+        "type": "multiple",
+        "prompt": "What does the bridge analogy suggest about institutional trust?",
+        "options": [
+          "Trust depends on reliable structures more than friendly presentation.",
+          "Citizens should trust only engineers, not officials.",
+          "Public campaigns are more important than maintenance.",
+          "Emotional warmth is the foundation of all governance."
+        ],
+        "answer": 0,
+        "explanation": "The bridge is trusted because of standards, inspection, and repair, not because it smiles."
+      },
+      {
+        "id": "c1-15-q2",
+        "type": "multiple",
+        "prompt": "Why are democratic procedures described as 'boring until they fail'?",
+        "options": [
+          "They are unimportant except during elections.",
+          "Their value is often invisible when they function properly.",
+          "They deliberately prevent citizens from participating.",
+          "They make political disagreement disappear."
+        ],
+        "answer": 1,
+        "explanation": "The procedures sustain trust quietly and become noticeable when neglected."
+      },
+      {
+        "id": "c1-15-q3",
+        "type": "truefalse",
+        "prompt": "The passage claims healthy institutions should eliminate political disagreement.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "It says mechanisms do not remove disagreement and should not; they make it survivable."
+      },
+      {
+        "id": "c1-15-q4",
+        "type": "multiple",
+        "prompt": "Which condition is most important for restoring trust, according to the author?",
+        "options": [
+          "More appealing slogans from public officials",
+          "Visible constraints on those with power",
+          "Replacing procedures with personal loyalty",
+          "Avoiding all public suspicion of institutions"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph calls for visible habits of constraint, especially by those who could benefit from ignoring them."
+      }
+    ],
+    "wordCount": 293
+  },
+  {
+    "id": "c1-16",
+    "level": "C1",
+    "title": "The Dignity of Maintenance",
+    "topic": "Infrastructure and society",
+    "text": "Innovation enjoys a clean narrative. It begins with a problem, introduces a brilliant intervention, and ends in applause under new lighting. Maintenance has no such theatrical structure. Its success is often indistinguishable from nothing happening: the train arrives, the pipe holds, the software patch prevents the failure no one will thank because no one noticed.\n\nThis invisibility shapes budgets and prestige. Politicians prefer ribbons to inspection schedules, companies reward launches more generously than repair, and universities teach students to admire disruption before they understand dependency. The result is not merely unfair to maintainers. It creates systems that are celebrated at birth and neglected in middle age, just when they begin to reveal what they truly cost.\n\nMaintenance also carries an ethical knowledge that novelty often lacks. To maintain is to accept that the world is made of inherited obligations. A bridge, a database, a public housing block, or a friendship cannot be treated as an event. Each requires attention after excitement has faded, and each becomes dangerous when care is postponed in the name of the next beginning.\n\nA culture that honored maintenance would not become hostile to invention. It would ask invention to include its own afterlife: who will repair this, with what money, under whose authority, and at what human risk? The future is not built only by those who imagine it first. It is also built, day after day, by those who prevent it from collapsing into the present. The language of heroism may even be a trap. Maintainers are praised during disaster and ignored once routine returns, as if their value existed only when the system visibly failed. Dignity would mean recognizing competence before emergency converts it into spectacle. Continuity is also a civic achievement. Neglect, too, is a policy.",
+    "questions": [
+      {
+        "id": "c1-16-q1",
+        "type": "multiple",
+        "prompt": "Why is maintenance difficult to celebrate?",
+        "options": [
+          "It usually fails more often than innovation.",
+          "Its success often appears as the absence of visible problems.",
+          "It requires no skill or planning.",
+          "It is always more expensive than invention."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says maintenance succeeds when nothing noticeable happens."
+      },
+      {
+        "id": "c1-16-q2",
+        "type": "multiple",
+        "prompt": "What is criticized in the second paragraph?",
+        "options": [
+          "A preference for new launches over long-term care",
+          "The excessive funding of inspection schedules",
+          "Universities' refusal to teach technology",
+          "The idea that systems reveal costs over time"
+        ],
+        "answer": 0,
+        "explanation": "Politicians, companies, and universities are criticized for privileging novelty and disruption over repair."
+      },
+      {
+        "id": "c1-16-q3",
+        "type": "truefalse",
+        "prompt": "The author believes honoring maintenance requires hostility to invention.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph says such a culture would not become hostile to invention."
+      },
+      {
+        "id": "c1-16-q4",
+        "type": "multiple",
+        "prompt": "What does the passage imply about responsible innovation?",
+        "options": [
+          "It should plan for repair, authority, funding, and risk after launch.",
+          "It should avoid inherited systems and begin from nothing.",
+          "It should be judged only by the brilliance of its original idea.",
+          "It should make maintenance unnecessary through design."
+        ],
+        "answer": 0,
+        "explanation": "The author asks invention to include its own afterlife, including repair, money, authority, and risk."
+      }
+    ],
+    "wordCount": 294
+  },
+  {
+    "id": "c1-17",
+    "level": "C1",
+    "title": "Silence in a Noisy Democracy",
+    "topic": "Politics and public discourse",
+    "text": "Democracies rightly fear imposed silence. The censored newspaper, the banned meeting, and the punished joke belong to the grammar of domination. It is therefore tempting to assume that more speech must always mean more freedom. The temptation is understandable, but it mistakes volume for vitality. A public square can be loud and still leave citizens unable to think together.\n\nNoise has political uses. It can bury a documented scandal beneath ten invented ones, convert expertise into just another opinion shouted from a balcony, or exhaust the attention required for accountability. In such conditions, censorship becomes almost old-fashioned. Why forbid a report if one can surround it with fog, mockery, and competing emergencies until it no longer acts on the public mind?\n\nSilence, then, has more than one meaning. There is the silence of fear, which democracy must resist, but also the silence of attention, in which an argument is allowed to reach its consequences. Courts, classrooms, and assemblies all depend on disciplined pauses. Without them, disagreement becomes performance, and performance becomes a poor substitute for judgment.\n\nThe task is not to make citizens quieter in the obedient sense. It is to build norms and spaces where listening has status, evidence has time, and interruption is not mistaken for courage. Free speech remains essential, but it cannot flourish as mere acoustics. Democracy needs voice; it also needs the shared quiet in which voices become answerable. The difficulty is cultural as well as institutional. Outrage is rewarded with immediate recognition, while patience often looks like weakness on screens built for reaction. Citizens therefore need practices that make reflection socially visible, so that care with evidence can compete with the glamour of instant certainty. Deliberation requires protected tempo, not merely access. Speed can deform responsibility.",
+    "questions": [
+      {
+        "id": "c1-17-q1",
+        "type": "multiple",
+        "prompt": "What distinction does the author make about speech in democracies?",
+        "options": [
+          "More speech always guarantees better freedom.",
+          "Volume alone does not ensure meaningful democratic deliberation.",
+          "Democracies should restrict jokes and newspapers.",
+          "Quiet citizens are necessarily obedient citizens."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says more speech is not always more freedom and volume is not vitality."
+      },
+      {
+        "id": "c1-17-q2",
+        "type": "multiple",
+        "prompt": "How can noise function like censorship, according to the passage?",
+        "options": [
+          "By legally banning reports before publication",
+          "By overwhelming evidence until it loses public force",
+          "By making courts and classrooms completely silent",
+          "By forcing experts to speak only in private"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says reports can be surrounded with fog and mockery until they no longer act on the public mind."
+      },
+      {
+        "id": "c1-17-q3",
+        "type": "truefalse",
+        "prompt": "The passage treats all forms of silence as politically oppressive.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "It distinguishes the silence of fear from the silence of attention."
+      },
+      {
+        "id": "c1-17-q4",
+        "type": "multiple",
+        "prompt": "Which best summarizes the author's view of democratic listening?",
+        "options": [
+          "Listening should replace free speech entirely.",
+          "Listening gives evidence and arguments the time needed for accountability.",
+          "Listening is less important than rapid interruption.",
+          "Listening matters only in courts, not public life."
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph calls for spaces where listening has status and evidence has time."
+      }
+    ],
+    "wordCount": 293
+  },
+  {
+    "id": "c1-18",
+    "level": "C1",
+    "title": "The Future of Rural Knowledge",
+    "topic": "Agriculture and knowledge",
+    "text": "Rural knowledge is often treated as either picturesque inheritance or backward resistance. Both attitudes are convenient for outsiders. The first turns farmers, fishers, and herders into decorative custodians of authenticity; the second dismisses them as obstacles to progress. Neither understands knowledge as something made through repeated contact with soil, weather, animals, markets, and disappointment.\n\nScientific agriculture has transformed production, sometimes brilliantly. Satellite data can detect stress before a human eye can, and genetics can rescue harvests from disease. But technical systems often arrive with a narrow idea of intelligence. They may measure moisture precisely while overlooking the farmer's memory of how a certain field behaves after three deceptive springs.\n\nThe future will require combinations rather than romantic choices. Climate volatility makes inherited patterns less reliable, yet it also increases the value of people trained to notice small deviations. A herder who reads pasture by smell is not a substitute for climate modeling; nor is the model a substitute for the herder. The question is whether institutions can create respect before crisis forces improvisation.\n\nPreserving rural knowledge does not mean freezing rural life in a museum of hardship. Young people should not be asked to remain poor for the sake of someone else's nostalgia. It means building systems where local observation, scientific method, and economic dignity can meet. A knowledge that cannot pay its holders will eventually disappear, and the loss will be misnamed modernization. This respect must also run in both directions. Local expertise can be conservative, exclusionary, or wrong, just as laboratories can be arrogant. Collaboration becomes serious only when each form of knowledge is allowed both dignity and correction, rather than being used as decoration for decisions already made elsewhere. Mutual testing is a form of respect. Extraction begins with condescension.",
+    "questions": [
+      {
+        "id": "c1-18-q1",
+        "type": "multiple",
+        "prompt": "What do the two outsider attitudes have in common?",
+        "options": [
+          "They both seriously engage with rural expertise.",
+          "They both simplify rural knowledge for outsider convenience.",
+          "They both reject scientific agriculture entirely.",
+          "They both improve economic dignity in rural areas."
+        ],
+        "answer": 1,
+        "explanation": "The passage says both romantic and dismissive attitudes are convenient and fail to understand rural knowledge."
+      },
+      {
+        "id": "c1-18-q2",
+        "type": "multiple",
+        "prompt": "How does the author view scientific agricultural tools?",
+        "options": [
+          "As useless because local memory is always superior",
+          "As powerful but incomplete without local forms of intelligence",
+          "As harmful because they prevent all observation",
+          "As relevant only in urban markets"
+        ],
+        "answer": 1,
+        "explanation": "Satellite data and genetics are praised, but technical systems are criticized for narrow ideas of intelligence."
+      },
+      {
+        "id": "c1-18-q3",
+        "type": "truefalse",
+        "prompt": "The author argues that preserving rural knowledge requires keeping rural people poor and unchanged.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph explicitly rejects asking young people to remain poor for nostalgia."
+      },
+      {
+        "id": "c1-18-q4",
+        "type": "multiple",
+        "prompt": "What is the implied risk if rural knowledge is not economically supported?",
+        "options": [
+          "It will vanish while the loss is falsely celebrated as progress.",
+          "It will become more accurate without institutional help.",
+          "It will replace climate modeling completely.",
+          "It will be preserved automatically by markets."
+        ],
+        "answer": 0,
+        "explanation": "The final sentence warns that unpaid knowledge will disappear and be misnamed modernization."
+      }
+    ],
+    "wordCount": 293
+  },
+  {
+    "id": "c1-19",
+    "level": "C1",
+    "title": "Grief in the Digital Public Square",
+    "topic": "Digital culture and emotion",
+    "text": "Grief used to have public forms, but they were usually local and slow: the dark clothes, the lowered voice, the casserole at the door, the obituary clipped and folded. Online grief is swifter and less bounded. A death is announced, shared, corrected, interpreted, and absorbed into the timelines of people who may have known the deceased only as an image, a slogan, or a useful enemy.\n\nThis expansion is not simply vulgar. Digital mourning can gather the dispersed, rescue lonely sorrow from silence, and allow testimonies that official biographies would never include. For those whose losses were ignored by institutions, the public post may be a modest form of justice. It says: this life had witnesses, even if the powerful were not among them.\n\nYet the same space invites performance. Condolence can become a declaration of one's own sensitivity, outrage can recruit the dead for arguments they did not choose, and algorithms can keep sorrow circulating because it provokes response. The mourner is asked, implicitly, to shape pain into shareable language before pain has decided what it is.\n\nA more generous digital culture would not demand silence, nor would it treat every expression as suspect. It would allow grief to be uneven, partial, and sometimes inarticulate. The dead do not need us to become eloquent immediately. Perhaps the most humane public mourning would preserve a little awkwardness, a sign that something has happened which the available forms cannot quite contain. Platforms could help by designing for intervals rather than instant reaction, but design alone cannot create tact. Users also need permission to respond later, privately, or not at all. Mourning should not become another arena in which speed is confused with sincerity. Delay may be the most honest tribute. Not every loss is instantly legible.",
+    "questions": [
+      {
+        "id": "c1-19-q1",
+        "type": "multiple",
+        "prompt": "How is online grief contrasted with older public forms of mourning?",
+        "options": [
+          "It is entirely private and slower than local rituals.",
+          "It is faster, wider, and less clearly bounded.",
+          "It is always more respectful than traditional mourning.",
+          "It prevents strangers from commenting on death."
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph contrasts local, slow rituals with swift, widely shared online grief."
+      },
+      {
+        "id": "c1-19-q2",
+        "type": "multiple",
+        "prompt": "Why does the author say digital mourning is not simply vulgar?",
+        "options": [
+          "Because it can give witness and justice to neglected lives",
+          "Because it is controlled by official institutions",
+          "Because algorithms prevent emotional performance",
+          "Because online posts are always carefully researched"
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph says digital mourning can gather the dispersed and witness ignored losses."
+      },
+      {
+        "id": "c1-19-q3",
+        "type": "truefalse",
+        "prompt": "The passage suggests algorithms may intensify grief's public circulation because sorrow generates responses.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The third paragraph says algorithms can keep sorrow circulating because it provokes response."
+      },
+      {
+        "id": "c1-19-q4",
+        "type": "multiple",
+        "prompt": "What does the author value in the idea of preserving 'a little awkwardness'?",
+        "options": [
+          "It shows that grief exceeds ready-made public formulas.",
+          "It proves mourners should never speak publicly.",
+          "It makes online arguments more efficient.",
+          "It helps official biographies remain authoritative."
+        ],
+        "answer": 0,
+        "explanation": "Awkwardness indicates that the event cannot be fully contained by available forms."
+      }
+    ],
+    "wordCount": 295
+  },
+  {
+    "id": "c1-20",
+    "level": "C1",
+    "title": "The Cost of Perfect English",
+    "topic": "Language and social mobility",
+    "text": "Perfect English is often sold as a key. It will unlock universities, interviews, visas, conferences, and the subtle rooms where confidence is mistaken for competence. For many learners, the promise is partly true. Accent, grammar, and idiom can influence whether a person is heard generously or corrected before they have been understood.\n\nYet the pursuit of perfection carries hidden costs. It can make speakers suspicious of their own intelligence whenever a preposition fails them. It can produce a second self who edits the first before allowing it into public. The result is not fluency but vigilance: a mind dividing itself between what it means and how it will be judged for meaning it in the wrong shape.\n\nNative speakers rarely notice the privilege of being imprecise without becoming representative. Their unfinished sentences, regional expressions, and verbal laziness are treated as personality. The nonnative speaker's smallest hesitation may be read as evidence of education, discipline, even character. Language becomes a border that moves inside the mouth.\n\nNone of this diminishes the value of learning English well. A shared language can enlarge thought and opportunity. But institutions should ask why they demand polish unrelated to the work at hand, and listeners should learn to distinguish error from poverty of thought. An accent is not a footnote to intelligence. Sometimes imperfect English is simply a brilliant idea paying an unnecessary tax at the gate. The burden is intensified by institutions that praise diversity while rewarding linguistic sameness. They invite global voices, then quietly prefer voices that have already paid for expensive correction. What is lost is not only fairness to speakers, but the range of rhythms through which English itself might think. Plural Englishes can carry rigorous thought. Listening is part of justice.",
+    "questions": [
+      {
+        "id": "c1-20-q1",
+        "type": "multiple",
+        "prompt": "What does the opening paragraph concede about perfect English?",
+        "options": [
+          "It has no practical value in global institutions.",
+          "It can genuinely affect access and how speakers are received.",
+          "It matters only for native speakers seeking visas.",
+          "It always proves confidence and competence are identical."
+        ],
+        "answer": 1,
+        "explanation": "The passage says the promise is partly true and that language features influence generous hearing."
+      },
+      {
+        "id": "c1-20-q2",
+        "type": "multiple",
+        "prompt": "What is meant by 'a second self who edits the first'?",
+        "options": [
+          "Learners may monitor themselves so intensely that expression becomes divided and anxious.",
+          "Bilingual speakers always have two unrelated personalities.",
+          "English teachers should correct every mistake immediately.",
+          "Public communication becomes impossible without written notes."
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph describes vigilance and a mind divided between meaning and judgment."
+      },
+      {
+        "id": "c1-20-q3",
+        "type": "truefalse",
+        "prompt": "The author suggests native speakers' imperfections are often judged more leniently than those of nonnative speakers.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The third paragraph says native speakers' laziness is treated as personality while nonnative hesitation is judged as character."
+      },
+      {
+        "id": "c1-20-q4",
+        "type": "multiple",
+        "prompt": "Which best summarizes the author's view?",
+        "options": [
+          "English learning is harmful and should be discouraged.",
+          "Language standards should not confuse polish with intelligence or relevance.",
+          "Only native-like accents should be accepted in professional contexts.",
+          "Errors in English always indicate poverty of thought."
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph values English but criticizes demands for unrelated polish and equating accent with intelligence."
+      }
+    ],
+    "wordCount": 290
+  },
+  {
+    "id": "c1-21",
+    "level": "C1",
+    "title": "When Robots Care",
+    "topic": "Technology and care work",
+    "text": "Care robots are introduced with a vocabulary of relief. They will lift patients without injuring nurses, remind older people to take medicine, and keep watch during hours when no relative can visit. In societies where care work is underpaid, understaffed, and emotionally stretched, such relief should not be dismissed as cold fantasy.\n\nStill, care is not only the completion of tasks around a vulnerable body. It includes timing, tact, recognition, and the strange human ability to notice when a request for water is also a request not to be alone. Machines may simulate parts of this responsiveness, and simulation may be useful. The ethical danger lies in allowing useful simulation to redefine the whole need.\n\nFamilies and institutions may prefer robots not because robots care, but because they do not accuse us by needing care themselves. They do not ask for wages, grief leave, or political respect. A machine beside the bed can therefore become a mirror of social failure: we automate tenderness after refusing to organize it fairly among humans.\n\nThe question is not whether robots should enter care. They already have, in quieter forms, through alarms, lifts, and monitoring systems. The question is what their presence excuses. If technology supports human carers and expands the dignity of those receiving care, it deserves welcome. If it permits loneliness to be managed as a technical inconvenience, it will have solved a staffing problem by deepening a moral one. This distinction will become harder as machines grow more socially persuasive. A gentle voice, a remembered preference, or a simulated joke may comfort someone in a real way. The fact that comfort is real, however, does not settle who has been relieved of obligation. Assistance should not become absolution. Responsibility remains humanly distributed.",
+    "questions": [
+      {
+        "id": "c1-21-q1",
+        "type": "multiple",
+        "prompt": "Why does the author say robotic relief should not be dismissed?",
+        "options": [
+          "Because care robots can address real burdens in overstretched care systems",
+          "Because robots already feel emotions like human carers",
+          "Because families should no longer be involved in care",
+          "Because technology eliminates all ethical questions"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph notes lifting, reminders, and monitoring in underpaid and understaffed systems."
+      },
+      {
+        "id": "c1-21-q2",
+        "type": "multiple",
+        "prompt": "What is the ethical danger of useful simulation?",
+        "options": [
+          "It may lead people to redefine care as merely task completion.",
+          "It prevents machines from performing physical assistance.",
+          "It makes patients ask for water too frequently.",
+          "It forces human carers to abandon all technology."
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph warns against letting useful simulation redefine the whole need."
+      },
+      {
+        "id": "c1-21-q3",
+        "type": "truefalse",
+        "prompt": "The author opposes any use of robots or technological systems in care settings.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph accepts that robots and systems already enter care and may deserve welcome when supportive."
+      },
+      {
+        "id": "c1-21-q4",
+        "type": "multiple",
+        "prompt": "Which condition would make care technology acceptable to the author?",
+        "options": [
+          "It replaces emotional presence with efficient monitoring.",
+          "It supports human carers and improves recipients' dignity.",
+          "It reduces the need to respect care workers politically.",
+          "It makes loneliness easier to ignore."
+        ],
+        "answer": 1,
+        "explanation": "The author welcomes technology if it supports carers and expands dignity."
+      }
+    ],
+    "wordCount": 291
+  },
+  {
+    "id": "c1-22",
+    "level": "C1",
+    "title": "The Limits of Transparency",
+    "topic": "Institutions and accountability",
+    "text": "Transparency has become the virtue institutions can agree to praise. Publish the minutes, release the data, livestream the meeting, disclose the donor, open the archive. After centuries of secrecy protecting incompetence and abuse, the appeal is obvious. Light remains one of the oldest metaphors for justice because hidden power has so often behaved badly in the dark.\n\nYet transparency is not the same as understanding. A government may release ten thousand pages in a format no ordinary citizen can search. A company may disclose risks in language engineered to satisfy lawyers rather than readers. An institution may flood the room with documents and then describe the resulting exhaustion as public access.\n\nThere is also a subtler danger. When visibility becomes the highest good, institutions may perform openness while avoiding responsibility. Officials speak on camera, dashboards glow, and consultation portals collect comments that no decision-maker is obliged to consider. The citizen is invited to witness the process but not to alter its consequences.\n\nAccountability requires transparency, but it also requires interpretation, power, and response. Someone must be able to ask what the released information means, compel an answer, and change what happens next. Otherwise openness becomes a window painted onto a wall. We can admire the view it promises, but we cannot climb through it into a more answerable public life. The problem is intensified by inequality of attention. Professionals, journalists, and activists may be able to interpret disclosures, while most citizens meet them as another demand on unpaid time. If transparency depends on exhaustion, it risks becoming a privilege disguised as a public right. For openness to matter, released information must be organized, explained, and connected to remedies that citizens can realistically pursue. Otherwise the archive expands while democratic agency contracts.",
+    "questions": [
+      {
+        "id": "c1-22-q1",
+        "type": "multiple",
+        "prompt": "Why does the author acknowledge the appeal of transparency?",
+        "options": [
+          "Because secrecy has often protected wrongdoing and incompetence",
+          "Because all released documents are easy to understand",
+          "Because transparency eliminates the need for accountability",
+          "Because institutions rarely praise it publicly"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph connects transparency's appeal to secrecy protecting abuse and incompetence."
+      },
+      {
+        "id": "c1-22-q2",
+        "type": "multiple",
+        "prompt": "What problem is illustrated by releasing ten thousand unsearchable pages?",
+        "options": [
+          "Transparency can exist formally without producing public understanding.",
+          "Citizens prefer fewer rights to more information.",
+          "Governments should never release large archives.",
+          "Searchable documents always reveal the full truth."
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph argues that transparency is not the same as understanding."
+      },
+      {
+        "id": "c1-22-q3",
+        "type": "truefalse",
+        "prompt": "The passage suggests that public consultation can be performative if comments need not affect decisions.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "It describes portals collecting comments that decision-makers are not obliged to consider."
+      },
+      {
+        "id": "c1-22-q4",
+        "type": "multiple",
+        "prompt": "What does the painted window metaphor imply?",
+        "options": [
+          "Openness without power to respond may only imitate accountability.",
+          "Transparency always provides a clear path to reform.",
+          "Public life should avoid visual metaphors.",
+          "Institutions should replace documents with architecture."
+        ],
+        "answer": 0,
+        "explanation": "A painted window promises a view but cannot be used, paralleling openness without meaningful change."
+      }
+    ],
+    "wordCount": 292
+  }
+]
