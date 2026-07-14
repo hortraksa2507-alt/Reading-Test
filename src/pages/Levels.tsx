@@ -1,37 +1,97 @@
+import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { LEVELS, getPassagesByLevel } from '../data/passages'
+import { LEVELS, getPassagesByLevel, passageCount } from '../data/passages'
 import { bestScoreForPassage } from '../lib/progress'
+import type { CefrLevel } from '../types'
 import './Levels.css'
 
 export function Levels() {
+  const [query, setQuery] = useState('')
+  const [openLevel, setOpenLevel] = useState<CefrLevel | 'all'>('all')
+  const total = passageCount()
+
+  const filteredByLevel = useMemo(() => {
+    const q = query.trim().toLowerCase()
+    return LEVELS.map((meta) => {
+      const passages = getPassagesByLevel(meta.level).filter((p) => {
+        if (!q) return true
+        return (
+          p.title.toLowerCase().includes(q) ||
+          p.topic.toLowerCase().includes(q) ||
+          p.id.toLowerCase().includes(q)
+        )
+      })
+      return { meta, passages }
+    }).filter((block) => openLevel === 'all' || block.meta.level === openLevel)
+  }, [query, openLevel])
+
   return (
     <section className="levels">
       <header className="page-head">
         <h1>Choose your level</h1>
-        <p>Each level includes short passages and comprehension questions matched to that stage.</p>
+        <p>
+          {total} practice passages across A1–C1 — more than 20 at every level, each with
+          comprehension questions.
+        </p>
       </header>
 
-      <div className="level-list">
-        {LEVELS.map((meta, index) => {
-          const passages = getPassagesByLevel(meta.level)
-          return (
-            <article
+      <div className="levels-toolbar">
+        <label className="search-field">
+          <span className="visually-hidden">Search passages</span>
+          <input
+            type="search"
+            placeholder="Search title or topic…"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </label>
+        <div className="level-filters" role="tablist" aria-label="Filter by level">
+          <button
+            type="button"
+            className={openLevel === 'all' ? 'chip active' : 'chip'}
+            onClick={() => setOpenLevel('all')}
+          >
+            All
+          </button>
+          {LEVELS.map((meta) => (
+            <button
               key={meta.level}
-              className="level-block"
-              style={{ animationDelay: `${index * 70}ms` }}
+              type="button"
+              className={openLevel === meta.level ? 'chip active' : 'chip'}
+              onClick={() => setOpenLevel(meta.level)}
             >
-              <div className="level-heading">
-                <span className={`level-badge level-${meta.level.toLowerCase()}`}>
-                  {meta.level}
-                </span>
-                <div>
-                  <h2>{meta.name}</h2>
-                  <p>{meta.description}</p>
-                </div>
+              {meta.level}
+              <em>{passageCount(meta.level)}</em>
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="level-list">
+        {filteredByLevel.map(({ meta, passages }, index) => (
+          <article
+            key={meta.level}
+            className="level-block"
+            style={{ animationDelay: `${index * 50}ms` }}
+          >
+            <div className="level-heading">
+              <span className={`level-badge level-${meta.level.toLowerCase()}`}>
+                {meta.level}
+              </span>
+              <div>
+                <h2>
+                  {meta.name}{' '}
+                  <span className="count-pill">{passages.length} passages</span>
+                </h2>
+                <p>{meta.description}</p>
               </div>
-              <p className="level-focus">
-                <span>Focus</span> {meta.focus}
-              </p>
+            </div>
+            <p className="level-focus">
+              <span>Focus</span> {meta.focus}
+            </p>
+            {passages.length === 0 ? (
+              <p className="no-matches">No passages match your search.</p>
+            ) : (
               <ul className="passage-list">
                 {passages.map((passage) => {
                   const best = bestScoreForPassage(passage.id)
@@ -41,8 +101,8 @@ export function Levels() {
                         <div>
                           <strong>{passage.title}</strong>
                           <span>
-                            {passage.topic} · {passage.wordCount} words · {passage.questions.length}{' '}
-                            questions
+                            {passage.topic} · {passage.wordCount} words ·{' '}
+                            {passage.questions.length} questions
                           </span>
                         </div>
                         {best !== null ? (
@@ -55,9 +115,9 @@ export function Levels() {
                   )
                 })}
               </ul>
-            </article>
-          )
-        })}
+            )}
+          </article>
+        ))}
       </div>
     </section>
   )

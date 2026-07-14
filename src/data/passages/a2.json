@@ -1,0 +1,1242 @@
+[
+  {
+    "id": "a2-01",
+    "level": "A2",
+    "title": "A Weekend Trip",
+    "topic": "Travel",
+    "wordCount": 143,
+    "text": "Last weekend, Mia and her family took a short trip to the coast. They left home early on Saturday morning because they wanted to avoid the traffic. The journey by car took about two hours.\n\nWhen they arrived, the weather was cloudy, but it did not rain. They walked along the beach and collected small shells. Mia’s brother built a sandcastle, and their dog ran in and out of the water.\n\nIn the afternoon they found a small café near the pier. Mia ordered fish and chips, and her parents shared a large salad. After lunch, they visited a tiny museum about local fishing boats. Mia learned that fishermen used to leave before sunrise.\n\nOn Sunday they went home. Mia felt tired but happy. She wrote a short diary entry about the trip and stuck three shells on the cover of her notebook.",
+    "questions": [
+      {
+        "id": "a2-01-q1",
+        "type": "multiple",
+        "prompt": "Why did the family leave early?",
+        "options": [
+          "To see the sunrise",
+          "To avoid traffic",
+          "Because the museum opened early",
+          "Because it was raining"
+        ],
+        "answer": 1,
+        "explanation": "They left early to avoid the traffic."
+      },
+      {
+        "id": "a2-01-q2",
+        "type": "multiple",
+        "prompt": "What was the weather like when they arrived?",
+        "options": [
+          "Sunny and hot",
+          "Stormy",
+          "Cloudy but dry",
+          "Snowing"
+        ],
+        "answer": 2,
+        "explanation": "It was cloudy, but it did not rain."
+      },
+      {
+        "id": "a2-01-q3",
+        "type": "truefalse",
+        "prompt": "Mia ordered a salad at the café.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Mia ordered fish and chips; her parents shared a salad."
+      },
+      {
+        "id": "a2-01-q4",
+        "type": "multiple",
+        "prompt": "What did Mia learn at the museum?",
+        "options": [
+          "Fishermen used to leave before sunrise",
+          "The pier was built last year",
+          "Dogs are not allowed on the beach",
+          "The café opened in 1990"
+        ],
+        "answer": 0,
+        "explanation": "Fishermen used to leave before sunrise."
+      }
+    ]
+  },
+  {
+    "id": "a2-02",
+    "level": "A2",
+    "title": "The Community Garden Club",
+    "topic": "Community",
+    "wordCount": 124,
+    "text": "Every Wednesday after work, Jonas joins the community garden club in his neighbourhood. The club meets in a green space behind the library. Members grow vegetables, herbs, and a few flowers.\n\nJonas started coming because he wanted to learn how to grow tomatoes. Now he also helps new members plant seeds and water the beds. The club is free, but people sometimes bring tools or share recipes.\n\nLast month the club organised a small open day. Visitors could taste fresh salad and buy homemade jam. The money from the jam sales will buy new gloves and watering cans.\n\nJonas says the best part is not only the food. He enjoys meeting neighbours and spending quiet time outdoors after a busy day at the office.",
+    "questions": [
+      {
+        "id": "a2-02-q1",
+        "type": "multiple",
+        "prompt": "Where does the club meet?",
+        "options": [
+          "In Jonas’s garden",
+          "Behind the library",
+          "At the office",
+          "In a schoolyard"
+        ],
+        "answer": 1,
+        "explanation": "Behind the library."
+      },
+      {
+        "id": "a2-02-q2",
+        "type": "multiple",
+        "prompt": "Why did Jonas first join?",
+        "options": [
+          "To sell jam",
+          "To meet his boss",
+          "To learn to grow tomatoes",
+          "To water flowers for free"
+        ],
+        "answer": 2,
+        "explanation": "To learn how to grow tomatoes."
+      },
+      {
+        "id": "a2-02-q3",
+        "type": "truefalse",
+        "prompt": "Members must pay a fee to join.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The club is free."
+      },
+      {
+        "id": "a2-02-q4",
+        "type": "multiple",
+        "prompt": "What will the jam money buy?",
+        "options": [
+          "More salad",
+          "New gloves and watering cans",
+          "Library books",
+          "Office chairs"
+        ],
+        "answer": 1,
+        "explanation": "Gloves and watering cans."
+      }
+    ]
+  },
+  {
+    "id": "a2-03",
+    "level": "A2",
+    "title": "First Day at the Café",
+    "topic": "Work",
+    "wordCount": 99,
+    "text": "Rina started a new part-time job at a small café last Monday. She arrived twenty minutes early because she did not want to be late. The manager, Mr Cole, showed her how to use the coffee machine and where the cups were kept.\n\nAt first Rina mixed two orders, but a kind colleague helped her correct them. By lunchtime she could take simple orders alone. One regular customer smiled and said the tea was perfect.\n\nAfter her shift, Rina felt tired but proud. She wrote the daily specials in a notebook so she would remember them the next day.",
+    "questions": [
+      {
+        "id": "a2-03-q1",
+        "type": "multiple",
+        "prompt": "Why did Rina arrive early?",
+        "options": [
+          "She lived next door",
+          "She did not want to be late",
+          "The café opens at night",
+          "She had lost her keys"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: She did not want to be late"
+      },
+      {
+        "id": "a2-03-q2",
+        "type": "multiple",
+        "prompt": "Who showed her the coffee machine?",
+        "options": [
+          "A customer",
+          "Mr Cole",
+          "Her father",
+          "A delivery driver"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Mr Cole"
+      },
+      {
+        "id": "a2-03-q3",
+        "type": "multiple",
+        "prompt": "Rina mixed two orders at first.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-03-q4",
+        "type": "multiple",
+        "prompt": "How did Rina feel after the shift?",
+        "options": [
+          "Angry",
+          "Proud",
+          "Bored",
+          "Ill"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Proud"
+      }
+    ]
+  },
+  {
+    "id": "a2-04",
+    "level": "A2",
+    "title": "The Broken Phone",
+    "topic": "Technology",
+    "wordCount": 79,
+    "text": "Sam dropped his phone on the pavement on Thursday morning. The screen cracked, and some apps would not open. He went to a repair shop near the station after work.\n\nThe technician said the screen could be replaced in two hours. Sam waited in a nearby bookshop and read a travel magazine. When he returned, the phone looked almost new.\n\nThe repair was not cheap, but Sam learned a lesson. Now he keeps his phone in a stronger case.",
+    "questions": [
+      {
+        "id": "a2-04-q1",
+        "type": "multiple",
+        "prompt": "When did Sam drop the phone?",
+        "options": [
+          "Thursday morning",
+          "Friday night",
+          "Sunday afternoon",
+          "Monday evening"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Thursday morning"
+      },
+      {
+        "id": "a2-04-q2",
+        "type": "multiple",
+        "prompt": "Where was the repair shop?",
+        "options": [
+          "Near the station",
+          "Inside a school",
+          "At the airport",
+          "In another city"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Near the station"
+      },
+      {
+        "id": "a2-04-q3",
+        "type": "multiple",
+        "prompt": "Sam waited for two days without doing anything.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-04-q4",
+        "type": "multiple",
+        "prompt": "What does Sam use now?",
+        "options": [
+          "No phone",
+          "A stronger case",
+          "Only a camera",
+          "A paper notebook instead"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: A stronger case"
+      }
+    ]
+  },
+  {
+    "id": "a2-05",
+    "level": "A2",
+    "title": "Dinner for Friends",
+    "topic": "Food",
+    "wordCount": 74,
+    "text": "Elena invited three friends for dinner on Saturday. In the afternoon she cooked pasta with tomato sauce and baked garlic bread. She also prepared a bowl of salad.\n\nWhen the friends arrived, they brought juice and a small cake. Everyone helped set the table. During the meal they talked about films and weekend plans.\n\nAfter dinner they washed the dishes together. Elena was happy because the food tasted good and nobody rushed to leave.",
+    "questions": [
+      {
+        "id": "a2-05-q1",
+        "type": "multiple",
+        "prompt": "What main dish did Elena cook?",
+        "options": [
+          "Soup only",
+          "Pasta with tomato sauce",
+          "Fish and chips",
+          "Pizza from a shop"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Pasta with tomato sauce"
+      },
+      {
+        "id": "a2-05-q2",
+        "type": "multiple",
+        "prompt": "What did the friends bring?",
+        "options": [
+          "Nothing",
+          "Juice and a cake",
+          "Only water",
+          "Tickets"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Juice and a cake"
+      },
+      {
+        "id": "a2-05-q3",
+        "type": "multiple",
+        "prompt": "Elena washed all the dishes alone.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-05-q4",
+        "type": "multiple",
+        "prompt": "Why was Elena happy?",
+        "options": [
+          "Because guests left early",
+          "Because the evening went well",
+          "Because she cancelled dinner",
+          "Because nobody ate"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Because the evening went well"
+      }
+    ]
+  },
+  {
+    "id": "a2-06",
+    "level": "A2",
+    "title": "The School Match",
+    "topic": "Sports",
+    "wordCount": 69,
+    "text": "Diego’s school football team played against Green Hill on Sunday. Many parents came to watch. Diego played as a midfielder.\n\nIn the first half Green Hill scored one goal. After the break Diego passed the ball to his teammate, who scored. Near the end Diego scored the winning goal himself.\n\nThe coach said teamwork was the reason they won. Diego went home with muddy boots and a big smile.",
+    "questions": [
+      {
+        "id": "a2-06-q1",
+        "type": "multiple",
+        "prompt": "When was the match?",
+        "options": [
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
+        ],
+        "answer": 2,
+        "explanation": "Correct option: Sunday"
+      },
+      {
+        "id": "a2-06-q2",
+        "type": "multiple",
+        "prompt": "What position did Diego play?",
+        "options": [
+          "Goalkeeper",
+          "Midfielder",
+          "Only coach",
+          "Referee"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Midfielder"
+      },
+      {
+        "id": "a2-06-q3",
+        "type": "multiple",
+        "prompt": "Green Hill scored in the first half.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-06-q4",
+        "type": "multiple",
+        "prompt": "Who scored the winning goal?",
+        "options": [
+          "A parent",
+          "Diego",
+          "The coach",
+          "Nobody"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Diego"
+      }
+    ]
+  },
+  {
+    "id": "a2-07",
+    "level": "A2",
+    "title": "City Museum Visit",
+    "topic": "Culture",
+    "wordCount": 77,
+    "text": "Nora visited the city museum with her cousin. They bought tickets at the entrance and followed a guide through the history rooms. The guide explained how the town grew beside the river.\n\nNora’s favourite room showed old photographs of markets. Her cousin preferred the room with handmade tools. Before leaving, they stopped at the shop and bought postcards.\n\nOn the bus home they compared what they liked most. Both agreed the visit was worth the ticket price.",
+    "questions": [
+      {
+        "id": "a2-07-q1",
+        "type": "multiple",
+        "prompt": "Who did Nora go with?",
+        "options": [
+          "Her teacher",
+          "Her cousin",
+          "Nobody",
+          "A tour of strangers only"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Her cousin"
+      },
+      {
+        "id": "a2-07-q2",
+        "type": "multiple",
+        "prompt": "What did the guide talk about?",
+        "options": [
+          "Airport flights",
+          "How the town grew beside the river",
+          "Cooking recipes",
+          "Football scores"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: How the town grew beside the river"
+      },
+      {
+        "id": "a2-07-q3",
+        "type": "multiple",
+        "prompt": "They bought postcards before leaving.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-07-q4",
+        "type": "multiple",
+        "prompt": "How did they go home?",
+        "options": [
+          "By bus",
+          "By plane",
+          "By boat",
+          "They stayed overnight"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: By bus"
+      }
+    ]
+  },
+  {
+    "id": "a2-08",
+    "level": "A2",
+    "title": "Missed the Train",
+    "topic": "Transport",
+    "wordCount": 84,
+    "text": "Paul ran to the station because his watch was slow. When he arrived, the doors of the 8:10 train had already closed. He felt annoyed and checked the board for the next one.\n\nThe next train was at 8:40. Paul bought a coffee and called his manager to say he would be thirty minutes late. The manager thanked him for the message.\n\nOn the second train Paul found a seat and answered emails. He decided to leave home ten minutes earlier from now on.",
+    "questions": [
+      {
+        "id": "a2-08-q1",
+        "type": "multiple",
+        "prompt": "Why did Paul miss the train?",
+        "options": [
+          "The station was closed",
+          "His watch was slow",
+          "He lost his ticket forever",
+          "There were no trains that day"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: His watch was slow"
+      },
+      {
+        "id": "a2-08-q2",
+        "type": "multiple",
+        "prompt": "What time was the next train?",
+        "options": [
+          "8:10",
+          "8:40",
+          "9:40",
+          "7:10"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: 8:40"
+      },
+      {
+        "id": "a2-08-q3",
+        "type": "multiple",
+        "prompt": "Paul did not contact his manager.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-08-q4",
+        "type": "multiple",
+        "prompt": "What change does Paul plan?",
+        "options": [
+          "Never take trains",
+          "Leave home earlier",
+          "Sell his watch",
+          "Work from the station"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Leave home earlier"
+      }
+    ]
+  },
+  {
+    "id": "a2-09",
+    "level": "A2",
+    "title": "Babysitting Evening",
+    "topic": "Family",
+    "wordCount": 76,
+    "text": "Lila babysat her neighbours’ two children on Friday evening. She arrived at six with a bag of drawing paper. The children wanted stories first, then games.\n\nAt seven-thirty she heated the pasta their mother had left. After dinner they brushed their teeth and chose one short cartoon. By nine both children were asleep.\n\nWhen the parents returned, Lila reported the evening calmly. They paid her and offered a ride home, but she lived two minutes away.",
+    "questions": [
+      {
+        "id": "a2-09-q1",
+        "type": "multiple",
+        "prompt": "What time did Lila arrive?",
+        "options": [
+          "Five",
+          "Six",
+          "Eight",
+          "Nine"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Six"
+      },
+      {
+        "id": "a2-09-q2",
+        "type": "multiple",
+        "prompt": "What food did she heat?",
+        "options": [
+          "Pizza",
+          "Pasta",
+          "Soup",
+          "Sandwiches"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Pasta"
+      },
+      {
+        "id": "a2-09-q3",
+        "type": "multiple",
+        "prompt": "The children were still awake at midnight.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-09-q4",
+        "type": "multiple",
+        "prompt": "How far did Lila live?",
+        "options": [
+          "Two minutes away",
+          "In another town",
+          "At the school",
+          "Above a shop far away"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Two minutes away"
+      }
+    ]
+  },
+  {
+    "id": "a2-10",
+    "level": "A2",
+    "title": "Tree Planting Day",
+    "topic": "Environment",
+    "wordCount": 79,
+    "text": "Omar joined a volunteer group to plant trees in the park. They met at nine with shovels and young saplings. A park worker showed them where each tree should go.\n\nOmar dug holes with a partner and watered the first sapling carefully. By noon the group had planted twenty trees. They ate fruit under a shelter and shared gloves when someone forgot a pair.\n\nOmar posted a photo later and wrote that small actions can change a street’s future.",
+    "questions": [
+      {
+        "id": "a2-10-q1",
+        "type": "multiple",
+        "prompt": "What did the volunteers plant?",
+        "options": [
+          "Flowers only",
+          "Trees",
+          "Nothing",
+          "A fountain"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Trees"
+      },
+      {
+        "id": "a2-10-q2",
+        "type": "multiple",
+        "prompt": "How many trees by noon?",
+        "options": [
+          "Five",
+          "Ten",
+          "Twenty",
+          "Fifty"
+        ],
+        "answer": 2,
+        "explanation": "Correct option: Twenty"
+      },
+      {
+        "id": "a2-10-q3",
+        "type": "multiple",
+        "prompt": "Omar worked completely alone all morning.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-10-q4",
+        "type": "multiple",
+        "prompt": "What idea did Omar write later?",
+        "options": [
+          "Planting is useless",
+          "Small actions can matter",
+          "Parks should close",
+          "Volunteers should stop"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Small actions can matter"
+      }
+    ]
+  },
+  {
+    "id": "a2-11",
+    "level": "A2",
+    "title": "First Online Lesson",
+    "topic": "Education",
+    "wordCount": 75,
+    "text": "Yuki’s first online English lesson started at five. She tested her microphone early and opened the workbook on her desk. The teacher welcomed everyone and explained the week’s goals.\n\nDuring the lesson Yuki answered two questions and wrote example sentences in the chat. Once her connection froze for a minute, but she rejoined quickly.\n\nAfter class she reviewed new words on paper cards. She liked learning from home, though she missed seeing classmates in person.",
+    "questions": [
+      {
+        "id": "a2-11-q1",
+        "type": "multiple",
+        "prompt": "What time did the lesson start?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Nine"
+        ],
+        "answer": 2,
+        "explanation": "Correct option: Five"
+      },
+      {
+        "id": "a2-11-q2",
+        "type": "multiple",
+        "prompt": "What problem happened once?",
+        "options": [
+          "Fire alarm",
+          "Connection froze briefly",
+          "Lost workbook forever",
+          "Teacher cancelled"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Connection froze briefly"
+      },
+      {
+        "id": "a2-11-q3",
+        "type": "multiple",
+        "prompt": "Yuki never answered any questions.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-11-q4",
+        "type": "multiple",
+        "prompt": "What did she do after class?",
+        "options": [
+          "Reviewed words on cards",
+          "Deleted the app",
+          "Went to sleep immediately",
+          "Changed schools"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Reviewed words on cards"
+      }
+    ]
+  },
+  {
+    "id": "a2-12",
+    "level": "A2",
+    "title": "Saturday Farmers’ Market",
+    "topic": "Daily life",
+    "wordCount": 67,
+    "text": "Grace walked to the farmers’ market in the town square on Saturday. She wanted fresh tomatoes and bread. The market was crowded, but the sellers were friendly.\n\nShe tasted cheese samples and bought honey from a local farm. A musician played guitar near the fountain while children danced.\n\nGrace returned home with two bags. She cooked tomato pasta for lunch and saved the honey for breakfast tomorrow.",
+    "questions": [
+      {
+        "id": "a2-12-q1",
+        "type": "multiple",
+        "prompt": "What did Grace want to buy first?",
+        "options": [
+          "Tickets",
+          "Tomatoes and bread",
+          "A guitar",
+          "Shoes"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Tomatoes and bread"
+      },
+      {
+        "id": "a2-12-q2",
+        "type": "multiple",
+        "prompt": "Where was the market?",
+        "options": [
+          "In the town square",
+          "At the airport",
+          "Inside a school",
+          "On a motorway"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: In the town square"
+      },
+      {
+        "id": "a2-12-q3",
+        "type": "multiple",
+        "prompt": "Grace bought honey from a local farm.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-12-q4",
+        "type": "multiple",
+        "prompt": "What did she cook for lunch?",
+        "options": [
+          "Tomato pasta",
+          "Only honey",
+          "Fish and chips",
+          "Nothing"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Tomato pasta"
+      }
+    ]
+  },
+  {
+    "id": "a2-13",
+    "level": "A2",
+    "title": "Noisy Neighbours",
+    "topic": "Community",
+    "wordCount": 63,
+    "text": "Ben’s new downstairs neighbours played loud music every night last week. He could not sleep before midnight. On Monday he decided to talk to them politely.\n\nThe neighbour apologised and explained they were moving furniture while unpacking. They agreed to keep music quieter after ten.\n\nThe next evenings were much calmer. Ben sent a thank-you note and offered spare boxes they might need.",
+    "questions": [
+      {
+        "id": "a2-13-q1",
+        "type": "multiple",
+        "prompt": "What problem did Ben have?",
+        "options": [
+          "No electricity",
+          "Loud music at night",
+          "A broken key",
+          "Lost mail"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Loud music at night"
+      },
+      {
+        "id": "a2-13-q2",
+        "type": "multiple",
+        "prompt": "When did Ben speak to them?",
+        "options": [
+          "Monday",
+          "Friday morning only",
+          "Never",
+          "At the market"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Monday"
+      },
+      {
+        "id": "a2-13-q3",
+        "type": "multiple",
+        "prompt": "The neighbours refused to change anything.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-13-q4",
+        "type": "multiple",
+        "prompt": "What did Ben send later?",
+        "options": [
+          "A fine",
+          "A thank-you note",
+          "Police",
+          "A bill for sleep"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: A thank-you note"
+      }
+    ]
+  },
+  {
+    "id": "a2-14",
+    "level": "A2",
+    "title": "Fixing the Bike",
+    "topic": "Free time",
+    "wordCount": 69,
+    "text": "Tom’s bicycle chain came off on the way to the sports centre. He pushed the bike to his uncle’s garage. His uncle showed him how to clean the chain and put it back correctly.\n\nThey also checked the brakes and added air to the tyres. Tom practised the steps twice so he would remember.\n\nThe next morning Tom cycled to school without trouble. He felt more independent than before.",
+    "questions": [
+      {
+        "id": "a2-14-q1",
+        "type": "multiple",
+        "prompt": "What broke or came off?",
+        "options": [
+          "A car engine",
+          "The bike chain",
+          "A school bag",
+          "A phone screen"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: The bike chain"
+      },
+      {
+        "id": "a2-14-q2",
+        "type": "multiple",
+        "prompt": "Who helped Tom?",
+        "options": [
+          "His uncle",
+          "A stranger on a bus",
+          "His teacher only",
+          "Nobody"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: His uncle"
+      },
+      {
+        "id": "a2-14-q3",
+        "type": "multiple",
+        "prompt": "They also checked the brakes.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-14-q4",
+        "type": "multiple",
+        "prompt": "How did Tom feel afterwards?",
+        "options": [
+          "Less confident",
+          "More independent",
+          "Angry at bikes",
+          "Afraid to cycle"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: More independent"
+      }
+    ]
+  },
+  {
+    "id": "a2-15",
+    "level": "A2",
+    "title": "Overdue Book",
+    "topic": "School",
+    "wordCount": 63,
+    "text": "Amira found a library book under her bed. It was two weeks overdue. She took it to the library after school and spoke to the librarian.\n\nThe librarian smiled and explained the fine was small. Amira paid it and borrowed a new book about oceans.\n\nShe set a phone reminder for the return date. She did not want another surprise under the bed.",
+    "questions": [
+      {
+        "id": "a2-15-q1",
+        "type": "multiple",
+        "prompt": "Where was the overdue book?",
+        "options": [
+          "In a locker",
+          "Under her bed",
+          "At a friend’s house",
+          "In the teacher’s car"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Under her bed"
+      },
+      {
+        "id": "a2-15-q2",
+        "type": "multiple",
+        "prompt": "How overdue was it?",
+        "options": [
+          "One day",
+          "Two weeks",
+          "One year",
+          "Not overdue"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Two weeks"
+      },
+      {
+        "id": "a2-15-q3",
+        "type": "multiple",
+        "prompt": "The librarian was angry and banned Amira.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-15-q4",
+        "type": "multiple",
+        "prompt": "What did Amira set?",
+        "options": [
+          "A phone reminder",
+          "A trap",
+          "A vacation",
+          "A fire alarm"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: A phone reminder"
+      }
+    ]
+  },
+  {
+    "id": "a2-16",
+    "level": "A2",
+    "title": "Camping in the Rain",
+    "topic": "Travel",
+    "wordCount": 76,
+    "text": "Chris went camping with friends for one night. They set up tents beside a lake. At first the sky was clear and they cooked soup on a small stove.\n\nAt midnight rain began to fall hard. Water entered one tent, so they moved bags to the driest corner and laughed about the noise on the canvas.\n\nIn the morning the sun returned. They dried clothes on a rope and agreed rain made the trip more memorable.",
+    "questions": [
+      {
+        "id": "a2-16-q1",
+        "type": "multiple",
+        "prompt": "Where did they camp?",
+        "options": [
+          "Beside a lake",
+          "In a hotel",
+          "On a roof",
+          "At school"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Beside a lake"
+      },
+      {
+        "id": "a2-16-q2",
+        "type": "multiple",
+        "prompt": "What happened at midnight?",
+        "options": [
+          "Snow",
+          "Hard rain",
+          "An earthquake",
+          "A concert"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Hard rain"
+      },
+      {
+        "id": "a2-16-q3",
+        "type": "multiple",
+        "prompt": "They cried and ended the trip at midnight.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-16-q4",
+        "type": "multiple",
+        "prompt": "What did they say about the rain later?",
+        "options": [
+          "It ruined friendship forever",
+          "It made the trip memorable",
+          "They hated camping",
+          "They banned soup"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: It made the trip memorable"
+      }
+    ]
+  },
+  {
+    "id": "a2-17",
+    "level": "A2",
+    "title": "Café Birthday Surprise",
+    "topic": "Celebrations",
+    "wordCount": 59,
+    "text": "Sofia thought she was meeting one cousin for coffee. When she entered the café, eight cousins shouted “Surprise!” A small cake with candles waited on the table.\n\nSofia laughed until she cried. They ate cake and told family stories. A waiter took a group photo near the window.\n\nSofia said quiet celebrations can still feel huge when people care.",
+    "questions": [
+      {
+        "id": "a2-17-q1",
+        "type": "multiple",
+        "prompt": "What did Sofia expect?",
+        "options": [
+          "A big party",
+          "Coffee with one cousin",
+          "A train trip",
+          "A job interview"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Coffee with one cousin"
+      },
+      {
+        "id": "a2-17-q2",
+        "type": "multiple",
+        "prompt": "How many cousins shouted surprise?",
+        "options": [
+          "Two",
+          "Five",
+          "Eight",
+          "Twenty"
+        ],
+        "answer": 2,
+        "explanation": "Correct option: Eight"
+      },
+      {
+        "id": "a2-17-q3",
+        "type": "multiple",
+        "prompt": "There was a cake with candles.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-17-q4",
+        "type": "multiple",
+        "prompt": "Where was the photo taken?",
+        "options": [
+          "Near the window",
+          "At the bus stop",
+          "In a park only",
+          "At school"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Near the window"
+      }
+    ]
+  },
+  {
+    "id": "a2-18",
+    "level": "A2",
+    "title": "Clinic Visit",
+    "topic": "Health",
+    "wordCount": 66,
+    "text": "Mark had a sore throat for three days, so he booked a clinic appointment. The nurse checked his temperature and asked about symptoms. The doctor said it was a mild infection.\n\nMark received advice to rest, drink water, and take medicine with food. He left with a printed leaflet.\n\nAt home he cancelled football practice for the week. He wanted to recover fully before playing again.",
+    "questions": [
+      {
+        "id": "a2-18-q1",
+        "type": "multiple",
+        "prompt": "Why did Mark go to the clinic?",
+        "options": [
+          "Broken leg",
+          "Sore throat",
+          "Eye test",
+          "Travel papers"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Sore throat"
+      },
+      {
+        "id": "a2-18-q2",
+        "type": "multiple",
+        "prompt": "What did the doctor say it was?",
+        "options": [
+          "Nothing",
+          "A mild infection",
+          "A serious emergency",
+          "Only hunger"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: A mild infection"
+      },
+      {
+        "id": "a2-18-q3",
+        "type": "multiple",
+        "prompt": "Mark continued football the same evening.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-18-q4",
+        "type": "multiple",
+        "prompt": "What should he take medicine with?",
+        "options": [
+          "Food",
+          "Soda only",
+          "Nothing",
+          "Coffee"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Food"
+      }
+    ]
+  },
+  {
+    "id": "a2-19",
+    "level": "A2",
+    "title": "Guitar Lessons",
+    "topic": "Hobbies",
+    "wordCount": 63,
+    "text": "Hannah began guitar lessons at a music school on Wednesdays. Her teacher started with finger positions and two simple chords. Hannah’s fingertips hurt at first.\n\nShe practised ten minutes every evening at home. After a month she could play a short song without stopping.\n\nHer brother recorded the song on a phone. Hannah sent it to her grandparents, who replied with happy messages.",
+    "questions": [
+      {
+        "id": "a2-19-q1",
+        "type": "multiple",
+        "prompt": "When are Hannah’s lessons?",
+        "options": [
+          "Mondays",
+          "Wednesdays",
+          "Fridays",
+          "Sundays"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Wednesdays"
+      },
+      {
+        "id": "a2-19-q2",
+        "type": "multiple",
+        "prompt": "How long did she practise each evening?",
+        "options": [
+          "Ten minutes",
+          "Two hours",
+          "All night",
+          "No practice"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Ten minutes"
+      },
+      {
+        "id": "a2-19-q3",
+        "type": "multiple",
+        "prompt": "After a month she could play a short song.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-19-q4",
+        "type": "multiple",
+        "prompt": "Who received the recording?",
+        "options": [
+          "Her grandparents",
+          "Only strangers online",
+          "The mayor",
+          "Nobody"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Her grandparents"
+      }
+    ]
+  },
+  {
+    "id": "a2-20",
+    "level": "A2",
+    "title": "Lost in the Centre",
+    "topic": "Travel",
+    "wordCount": 67,
+    "text": "Felix visited a new city and lost his way after leaving the museum. His phone battery was low, so he asked a shopkeeper for directions to the station.\n\nThe shopkeeper drew a simple map on paper. Felix followed the river path and found street signs that matched the drawing.\n\nHe caught his train with eight minutes to spare. Now he carries a portable charger when he travels.",
+    "questions": [
+      {
+        "id": "a2-20-q1",
+        "type": "multiple",
+        "prompt": "Why was Felix lost?",
+        "options": [
+          "He left the museum and did not know the way",
+          "The city had no streets",
+          "He never left home",
+          "Trains were cancelled forever"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: He left the museum and did not know the way"
+      },
+      {
+        "id": "a2-20-q2",
+        "type": "multiple",
+        "prompt": "Who helped him?",
+        "options": [
+          "A shopkeeper",
+          "A pilot",
+          "A football star",
+          "No one"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: A shopkeeper"
+      },
+      {
+        "id": "a2-20-q3",
+        "type": "multiple",
+        "prompt": "Felix missed the train by two hours.",
+        "options": false,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-20-q4",
+        "type": "multiple",
+        "prompt": "What does he carry now?",
+        "options": [
+          "A portable charger",
+          "A second suitcase only",
+          "Nothing",
+          "A boat"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: A portable charger"
+      }
+    ]
+  },
+  {
+    "id": "a2-21",
+    "level": "A2",
+    "title": "New Year Dinner",
+    "topic": "Culture",
+    "wordCount": 61,
+    "text": "Jin helped prepare New Year dinner at his grandparents’ house. He chopped vegetables while his grandmother cooked dumplings. Red decorations hung in the dining room.\n\nRelatives arrived with fruit and stories from the year. Before eating, grandfather made a short wish for health.\n\nJin stayed late to wash bowls. He liked how food and memory came together at the same table.",
+    "questions": [
+      {
+        "id": "a2-21-q1",
+        "type": "multiple",
+        "prompt": "Where was dinner?",
+        "options": [
+          "At Jin's grandparents’ house",
+          "At a hotel only",
+          "At school",
+          "Outside in the snow"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: At Jin's grandparents’ house"
+      },
+      {
+        "id": "a2-21-q2",
+        "type": "multiple",
+        "prompt": "What did grandmother cook?",
+        "options": [
+          "Pizza",
+          "Dumplings",
+          "Burgers",
+          "Salad only"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Dumplings"
+      },
+      {
+        "id": "a2-21-q3",
+        "type": "multiple",
+        "prompt": "Grandfather made a wish for health.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-21-q4",
+        "type": "multiple",
+        "prompt": "What did Jin do late?",
+        "options": [
+          "Wash bowls",
+          "Leave immediately",
+          "Cancel dinner",
+          "Sleep through it"
+        ],
+        "answer": 0,
+        "explanation": "Correct option: Wash bowls"
+      }
+    ]
+  },
+  {
+    "id": "a2-22",
+    "level": "A2",
+    "title": "Morning at the Shelter",
+    "topic": "Community",
+    "wordCount": 65,
+    "text": "Maya volunteered at an animal shelter on Sunday morning. She cleaned water bowls and walked two calm dogs in the yard. A staff member taught her how to note each dog’s mood.\n\nOne nervous dog hid at first, so Maya sat quietly until it came closer. She did not force contact.\n\nBefore leaving she folded blankets for the beds. Maya promised to return next Sunday.",
+    "questions": [
+      {
+        "id": "a2-22-q1",
+        "type": "multiple",
+        "prompt": "What did Maya do with the dogs?",
+        "options": [
+          "Sold them",
+          "Walked two calm dogs",
+          "Took them home forever that day",
+          "Ignored them"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Walked two calm dogs"
+      },
+      {
+        "id": "a2-22-q2",
+        "type": "multiple",
+        "prompt": "How did she treat the nervous dog?",
+        "options": [
+          "Forced it to run",
+          "Sat quietly and waited",
+          "Shouted",
+          "Left immediately"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Sat quietly and waited"
+      },
+      {
+        "id": "a2-22-q3",
+        "type": "multiple",
+        "prompt": "Maya promised to return next Sunday.",
+        "options": true,
+        "explanation": "Correct option: undefined"
+      },
+      {
+        "id": "a2-22-q4",
+        "type": "multiple",
+        "prompt": "What else did she fold?",
+        "options": [
+          "Letters",
+          "Blankets",
+          "Tickets",
+          "Clothes for a store"
+        ],
+        "answer": 1,
+        "explanation": "Correct option: Blankets"
+      }
+    ]
+  }
+]
