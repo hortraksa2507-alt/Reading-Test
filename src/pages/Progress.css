@@ -1,0 +1,71 @@
+.empty {
+  padding: 2rem 0;
+  color: var(--ink-soft);
+}
+
+.empty .btn {
+  margin-top: 1rem;
+}
+
+.level-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.sum-chip {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.75rem 0.95rem;
+  border-bottom: 2px solid var(--deep);
+  min-width: 8.5rem;
+}
+
+.sum-chip.muted {
+  opacity: 0.55;
+  border-bottom-color: rgba(19, 40, 33, 0.2);
+}
+
+.sum-chip strong {
+  font-family: var(--font-read);
+  font-size: 1.15rem;
+}
+
+.sum-chip span {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.attempt-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.attempt-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.95rem 0;
+  border-top: 1px solid rgba(19, 40, 33, 0.08);
+}
+
+.attempt-list strong {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
+.attempt-list span {
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+}
+
+.attempt-list em {
+  font-style: normal;
+  font-weight: 700;
+  font-family: var(--font-read);
+  font-size: 1.15rem;
+}
