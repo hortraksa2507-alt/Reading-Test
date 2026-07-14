@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "b2-01",
+    "level": "B2",
+    "title": "The Quiet Power of Sleep",
+    "topic": "Health & science",
+    "wordCount": 241,
+    "text": "For years, ambition has been measured by how little sleep a person claims to need. Late nights are treated as proof of dedication, and rest is framed as something to catch up on later. A growing body of research suggests this attitude is not only outdated but also costly.\n\nSleep is not simply downtime. During deep sleep, the brain consolidates memories, repairs tissue, and regulates hormones that influence appetite and mood. People who regularly sleep fewer than six hours are more likely to struggle with concentration, emotional control, and long-term health risks. Yet many adults still treat exhaustion as normal.\n\nWhy does the culture resist rest? Part of the answer is visibility. Emails sent at midnight look impressive; eight quiet hours in bed do not. Another reason is misunderstanding: naps and early nights are sometimes viewed as laziness rather than recovery. Employers who praise hustle while ignoring recovery accidentally reward behaviour that reduces performance.\n\nUseful change does not require dramatic lifestyle reinvention. Consistent bedtimes, darker bedrooms, and fewer late-screen sessions already improve sleep quality for many people. Some companies now protect meeting-free mornings or discourage after-hours messages, not as kindness alone, but as strategy.\n\nThe strongest workers, athletes, and students are rarely those who fight biology the longest. They are the ones who treat sleep as part of the work, not as its enemy. That shift matters because private habits are reinforced by public expectations, from school deadlines to workplace praise.",
+    "questions": [
+      {
+        "id": "b2-01-q1",
+        "type": "multiple",
+        "prompt": "What attitude toward sleep does the writer criticise?",
+        "options": [
+          "Treating rest as essential to performance",
+          "Treating little sleep as a sign of dedication",
+          "Encouraging darker bedrooms",
+          "Protecting meeting-free mornings"
+        ],
+        "answer": 1,
+        "explanation": "The opening criticises measuring ambition by how little sleep people claim to need."
+      },
+      {
+        "id": "b2-01-q2",
+        "type": "multiple",
+        "prompt": "According to the text, what happens during deep sleep?",
+        "options": [
+          "The brain consolidates memories and the body repairs tissue",
+          "People send more impressive emails",
+          "Ambition automatically increases",
+          "Hormones stop influencing mood"
+        ],
+        "answer": 0,
+        "explanation": "The passage says deep sleep helps consolidate memories, repair tissue, and regulate hormones."
+      },
+      {
+        "id": "b2-01-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes midnight emails are the best measure of good work.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Midnight emails are described as looking impressive, not as genuine proof of quality."
+      },
+      {
+        "id": "b2-01-q4",
+        "type": "multiple",
+        "prompt": "What is the writer's overall conclusion?",
+        "options": [
+          "Sleep should be sacrificed for success",
+          "Only athletes need consistent rest",
+          "Sleep should be treated as part of effective work",
+          "Late-screen sessions improve recovery"
+        ],
+        "answer": 2,
+        "explanation": "The ending states that strong performers treat sleep as part of the work."
+      }
+    ]
+  },
+  {
+    "id": "b2-02",
+    "level": "B2",
+    "title": "Are Superstar Cities Still Worth It?",
+    "topic": "Society & cities",
+    "wordCount": 243,
+    "text": "Global cities once seemed like the clearest path to opportunity. Ambitious graduates moved to places like London, New York, or Singapore for dense networks, cultural energy, and better salaries. That story is still true for some careers, but it is no longer automatic.\n\nHousing costs have risen faster than wages in many capitals. Commute times stretch, and competition for entry-level roles can be fierce. At the same time, remote and hybrid work have weakened the old assumption that talent must live next door to headquarters. Secondary cities and smaller towns now advertise quieter streets, lower rents, and faster routes to leadership responsibility.\n\nSupporters of big-city life argue that nothing replaces spontaneous collaboration: the chance meeting, the gallery opening, the late conversation after a conference. Critics answer that digital tools already recreate much of that network, and that burnout thrives where living costs force people to work only to keep a flat.\n\nThe wiser question may not be big city or small town, but what kind of progress matters now. A young designer hunting rare mentorship may still need a cultural centre. A mid-career engineer with a family may gain more from space, sleep, and a shorter week. Place is no longer only a status symbol; it is a strategy.\n\nPeople who choose deliberately, instead of following a default map, tend to sound less disappointed later. The choice is also reversible, which makes experimentation less risky than the older myth of one decisive move.",
+    "questions": [
+      {
+        "id": "b2-02-q1",
+        "type": "multiple",
+        "prompt": "What has weakened the assumption that talent must live near headquarters?",
+        "options": [
+          "Gallery openings",
+          "Remote and hybrid work",
+          "Higher salaries in capitals",
+          "Longer conference evenings"
+        ],
+        "answer": 1,
+        "explanation": "The text directly says remote and hybrid work have weakened that assumption."
+      },
+      {
+        "id": "b2-02-q2",
+        "type": "multiple",
+        "prompt": "What do supporters of big-city life value most, according to the text?",
+        "options": [
+          "Lower rents",
+          "Shorter weeks",
+          "Spontaneous collaboration and cultural energy",
+          "Avoiding all competition"
+        ],
+        "answer": 2,
+        "explanation": "Supporters emphasise chance meetings, cultural events, and conversations after conferences."
+      },
+      {
+        "id": "b2-02-q3",
+        "type": "truefalse",
+        "prompt": "The writer says every graduate should move to a global capital.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The writer argues for deliberate choice based on personal goals, not a default move."
+      },
+      {
+        "id": "b2-02-q4",
+        "type": "multiple",
+        "prompt": "What does the writer suggest place has become?",
+        "options": [
+          "Only a status symbol",
+          "A strategy, not merely a status symbol",
+          "Irrelevant because of digital tools",
+          "Useful only for designers"
+        ],
+        "answer": 1,
+        "explanation": "The passage says place is no longer only a status symbol; it is a strategy."
+      }
+    ]
+  },
+  {
+    "id": "b2-03",
+    "level": "B2",
+    "title": "When Museums Leave Their Walls",
+    "topic": "Culture & access",
+    "wordCount": 251,
+    "text": "Museums used to measure success by the number of visitors who crossed their marble floors. Recently, however, many have begun to ask a different question: what happens to public memory when the public cannot easily reach the building? Travelling exhibitions, pop-up displays, and digital collections have become more than marketing tools.\n\nSupporters argue that outreach corrects an old imbalance. A teenager in a rural school may never visit a national gallery, yet she can handle a replica, speak to a curator online, or compare local objects with a wider historical story. In this view, museums are not storehouses for experts but civic classrooms.\n\nThere are risks. A painting seen on a phone does not create the same silence as a room designed around it. Objects taken into shopping centres or train stations may lose context, becoming decorative fragments rather than evidence. Critics worry that institutions will chase novelty and forget the patient research that gives collections authority.\n\nThe best examples avoid that trap by treating outreach as an invitation, not a replacement. A mobile exhibition about migration might gather family photographs from residents, then connect them to national archives. The museum becomes less like a temple and more like a conversation.\n\nIf museums want to remain trusted, leaving their walls is not a surrender. It is a way of admitting that culture only matters when people can recognise themselves in it. Done well, this approach also encourages visitors to see their own streets as part of history rather than outside it.",
+    "questions": [
+      {
+        "id": "b2-03-q1",
+        "type": "multiple",
+        "prompt": "What new question are museums asking, according to the passage?",
+        "options": [
+          "How to sell more marble",
+          "What happens when the public cannot reach the building",
+          "How to remove experts from museums",
+          "Which objects should be destroyed"
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says museums ask what happens to public memory when people cannot reach the building."
+      },
+      {
+        "id": "b2-03-q2",
+        "type": "multiple",
+        "prompt": "Why do supporters value museum outreach?",
+        "options": [
+          "It can give remote communities access to cultural stories",
+          "It makes research unnecessary",
+          "It keeps all objects inside national galleries",
+          "It prevents students from speaking to curators"
+        ],
+        "answer": 0,
+        "explanation": "The teenager in a rural school illustrates how outreach improves access."
+      },
+      {
+        "id": "b2-03-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes digital displays fully replace seeing objects in carefully designed rooms.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says seeing a painting on a phone does not create the same silence as a designed room."
+      },
+      {
+        "id": "b2-03-q4",
+        "type": "multiple",
+        "prompt": "Which approach does the writer prefer?",
+        "options": [
+          "Outreach as an invitation connected to research",
+          "Pop-ups that ignore historical context",
+          "Museums as private temples",
+          "Collections used only for decoration"
+        ],
+        "answer": 0,
+        "explanation": "The best examples treat outreach as an invitation and connect local material to archives."
+      }
+    ]
+  },
+  {
+    "id": "b2-04",
+    "level": "B2",
+    "title": "The Four-Day Week Experiment",
+    "topic": "Workplace policy",
+    "wordCount": 244,
+    "text": "When a software company in Bristol announced a four-day week, its managers expected applause from staff and suspicion from clients. Both arrived. Employees welcomed the possibility of a genuine weekend extension, while customers privately wondered whether Friday emails would disappear into a black hole.\n\nSix months later, the results were more complicated than either side predicted. Productivity did not fall, partly because meetings became shorter and status updates moved into shared documents. People protected deep work more carefully when there were fewer official hours. Sick days also decreased, suggesting that recovery time was not merely a luxury.\n\nYet the trial exposed hidden tensions. Customer support could not simply close on Fridays, so the company created rotating cover teams. Some parents loved the extra day; others found that schools and childcare still followed a five-day rhythm. A few ambitious employees worried that compressed weeks made informal mentoring harder to arrange.\n\nThe lesson is not that every organisation should copy the model tomorrow. A four-day week works best when it forces a serious audit of wasted time, unclear priorities, and performative availability. Without that audit, it can become five days of pressure squeezed into four.\n\nStill, the experiment challenges a stubborn belief: that commitment is measured by hours visible on a calendar. If output, health, and trust improve together, the old calendar deserves negotiation rather than worship. The most revealing data came not from hours saved, but from which tasks no one missed when they vanished.",
+    "questions": [
+      {
+        "id": "b2-04-q1",
+        "type": "multiple",
+        "prompt": "What concern did customers have at the beginning?",
+        "options": [
+          "That employees would demand lower salaries",
+          "That Friday emails might not be answered",
+          "That meetings would become longer",
+          "That the office would move to Bristol"
+        ],
+        "answer": 1,
+        "explanation": "Customers wondered whether Friday emails would disappear into a black hole."
+      },
+      {
+        "id": "b2-04-q2",
+        "type": "multiple",
+        "prompt": "Why did productivity not fall during the trial?",
+        "options": [
+          "The company hired twice as many staff",
+          "Employees worked secretly every weekend",
+          "Meetings became shorter and work was protected",
+          "Clients stopped sending requests"
+        ],
+        "answer": 2,
+        "explanation": "The passage links stable productivity to shorter meetings, shared documents, and protected deep work."
+      },
+      {
+        "id": "b2-04-q3",
+        "type": "truefalse",
+        "prompt": "The writer says every organisation should immediately adopt a four-day week.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The text explicitly says the lesson is not that every organisation should copy the model tomorrow."
+      },
+      {
+        "id": "b2-04-q4",
+        "type": "multiple",
+        "prompt": "What deeper belief does the experiment challenge?",
+        "options": [
+          "That childcare follows school schedules",
+          "That commitment is measured by visible hours",
+          "That customer support matters",
+          "That shared documents are impossible"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph says the experiment challenges the belief that commitment is measured by calendar hours."
+      }
+    ]
+  },
+  {
+    "id": "b2-05",
+    "level": "B2",
+    "title": "Can Repair Cafes Change Consumption?",
+    "topic": "Sustainability & consumer habits",
+    "wordCount": 244,
+    "text": "On the first Saturday of every month, a church hall in Rotterdam fills with broken lamps, torn jackets, and laptops that refuse to start. The volunteers call it a repair cafe, though the coffee is less important than the message: throwing something away should not be the easiest option.\n\nThe practical benefits are obvious. A retired electrician saves a student from buying a new kettle. A seamstress teaches a young father how to mend a school bag. Each repair prevents a small amount of waste and keeps money in local pockets. More importantly, people leave with the feeling that objects are understandable rather than mysterious.\n\nSceptics point out that repair cafes cannot compete with global manufacturing. A single hall cannot offset mountains of cheap electronics, and some products are deliberately sealed or glued shut. Volunteers often spend half an hour discovering that a device was designed to be replaced, not fixed.\n\nThat frustration is part of the value. By making failure visible, repair cafes turn private annoyance into public evidence. They strengthen arguments for right-to-repair laws, clearer spare-part markets, and products built with maintenance in mind. The cafe is not a solution on its own; it is a demonstration.\n\nConsumer culture changes slowly, but it changes when people stop seeing ownership as a race from purchase to disposal. Repair cafes remind communities that care can be a form of resistance. Even unsuccessful repairs can teach consumers to ask sharper questions before the next purchase.",
+    "questions": [
+      {
+        "id": "b2-05-q1",
+        "type": "multiple",
+        "prompt": "What is the main message of the repair cafe?",
+        "options": [
+          "Coffee should be free",
+          "Throwing things away should not be the easiest option",
+          "Only professionals can repair objects",
+          "Broken electronics should be hidden"
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph states that throwing something away should not be the easiest option."
+      },
+      {
+        "id": "b2-05-q2",
+        "type": "multiple",
+        "prompt": "What do people gain besides a repaired object?",
+        "options": [
+          "A sense that objects can be understood",
+          "A guarantee that all laptops will work",
+          "Free manufacturing jobs",
+          "A reason to buy more sealed products"
+        ],
+        "answer": 0,
+        "explanation": "The text says people leave feeling that objects are understandable rather than mysterious."
+      },
+      {
+        "id": "b2-05-q3",
+        "type": "truefalse",
+        "prompt": "The writer claims repair cafes alone can defeat global manufacturing waste.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says a single hall cannot offset mountains of cheap electronics."
+      },
+      {
+        "id": "b2-05-q4",
+        "type": "multiple",
+        "prompt": "How can repair cafes support broader change?",
+        "options": [
+          "By making product failure visible and supporting right-to-repair arguments",
+          "By encouraging glued-shut products",
+          "By replacing all factories",
+          "By stopping people from learning skills"
+        ],
+        "answer": 0,
+        "explanation": "The cafe turns annoyance into evidence for laws, spare parts, and maintainable products."
+      }
+    ]
+  },
+  {
+    "id": "b2-06",
+    "level": "B2",
+    "title": "The Ethics of Everyday Algorithms",
+    "topic": "Technology & society",
+    "wordCount": 244,
+    "text": "Algorithms no longer feel futuristic because they have become ordinary. They recommend songs, rank job applicants, decide which delivery driver receives a route, and suggest how much insurance might cost. Their convenience is real, but so is the temptation to treat automated decisions as neutral.\n\nAn algorithm is not a judge floating above society. It is a system trained on data selected by people, designed around goals chosen by institutions, and measured by definitions of success that may be narrow. If a hiring tool learns from a company's past, it may copy the company's old biases while appearing mathematically precise.\n\nSome firms respond by publishing fairness statements, but transparency is more than a paragraph of reassurance. Users need to know what data is collected, how errors can be challenged, and who benefits when a system optimises for speed or profit. Otherwise, accountability dissolves into technical language.\n\nThis does not mean abandoning algorithms. In medicine, transport, and climate modelling, automated analysis can reveal patterns humans would miss. The ethical question is not whether machines should assist decisions, but how much power they receive without explanation, appeal, or human responsibility.\n\nEveryday algorithms shape everyday chances. A society that accepts them blindly may become efficient in ways it later regrets. A society that questions them carefully can keep the convenience without surrendering judgement. Such questions belong in ordinary civic debate, not only in specialist meetings between engineers and lawyers. Public oversight makes that balance easier to trust.",
+    "questions": [
+      {
+        "id": "b2-06-q1",
+        "type": "multiple",
+        "prompt": "What temptation does the writer warn against?",
+        "options": [
+          "Treating automated decisions as neutral",
+          "Using algorithms in climate modelling",
+          "Asking how errors can be challenged",
+          "Publishing more explanations"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says convenience creates a temptation to treat automated decisions as neutral."
+      },
+      {
+        "id": "b2-06-q2",
+        "type": "multiple",
+        "prompt": "Why might a hiring algorithm reproduce bias?",
+        "options": [
+          "It refuses to use data",
+          "It may learn from a company's biased past decisions",
+          "It always gives applicants an appeal",
+          "It is designed by delivery drivers"
+        ],
+        "answer": 1,
+        "explanation": "The passage says a hiring tool trained on a company's past may copy old biases."
+      },
+      {
+        "id": "b2-06-q3",
+        "type": "truefalse",
+        "prompt": "The writer argues that all algorithms should be abandoned.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The text says this does not mean abandoning algorithms and notes useful applications."
+      },
+      {
+        "id": "b2-06-q4",
+        "type": "multiple",
+        "prompt": "What does the writer say users need?",
+        "options": [
+          "Only a fairness slogan",
+          "Knowledge of data use, appeal routes, and beneficiaries",
+          "Faster decisions without explanation",
+          "Less human responsibility"
+        ],
+        "answer": 1,
+        "explanation": "The passage says users need to know what data is collected, how to challenge errors, and who benefits."
+      }
+    ]
+  },
+  {
+    "id": "b2-07",
+    "level": "B2",
+    "title": "Why Local Journalism Matters",
+    "topic": "Media & democracy",
+    "wordCount": 248,
+    "text": "When a local newspaper closes, the loss rarely makes national headlines. There is no dramatic silence, only fewer reporters at council meetings, fewer questions about school budgets, and fewer notices of decisions that affect daily life. The community still receives news, but much of it arrives from distant sources.\n\nLocal journalism matters because it notices the unglamorous. A national outlet may cover a flood once the pictures are dramatic; a local reporter tracks the blocked drains, the planning arguments, and the residents who warned officials for years. This kind of attention is slow, specific, and difficult to replace with viral commentary.\n\nThe business model is fragile. Advertising has moved to platforms, print subscriptions have declined, and many readers expect online articles to be free. Some towns now rely on volunteers or newsletters, which can be energetic but lack time for investigations or legal challenges.\n\nCritics sometimes accuse local papers of nostalgia, as if defending them means defending every old habit. The stronger argument is practical. Without reliable local reporting, rumours fill the gap and officials operate with less scrutiny. Democracy becomes thinner when citizens know national scandals but not who approved the road outside their door.\n\nSaving local journalism will require experiments: memberships, public funding with safeguards, university partnerships, and better digital products. The goal is not to preserve paper for its own sake, but to preserve accountability close to home. The reporter who knows the street names can often see the pattern before outsiders notice the crisis.",
+    "questions": [
+      {
+        "id": "b2-07-q1",
+        "type": "multiple",
+        "prompt": "What happens when a local newspaper closes?",
+        "options": [
+          "National headlines always increase",
+          "There are fewer reporters monitoring local decisions",
+          "Council meetings become unnecessary",
+          "Residents receive more detailed school budgets"
+        ],
+        "answer": 1,
+        "explanation": "The passage mentions fewer reporters at council meetings and fewer questions about budgets."
+      },
+      {
+        "id": "b2-07-q2",
+        "type": "multiple",
+        "prompt": "Why is local journalism described as difficult to replace?",
+        "options": [
+          "It focuses on slow, specific issues before they become dramatic",
+          "It avoids unglamorous stories",
+          "It only repeats national commentary",
+          "It never covers floods"
+        ],
+        "answer": 0,
+        "explanation": "The local reporter follows blocked drains, planning arguments, and residents' warnings over time."
+      },
+      {
+        "id": "b2-07-q3",
+        "type": "truefalse",
+        "prompt": "The writer's main goal is to preserve paper newspapers for their own sake.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final sentence says the goal is accountability close to home, not paper for its own sake."
+      },
+      {
+        "id": "b2-07-q4",
+        "type": "multiple",
+        "prompt": "What danger appears when reliable local reporting disappears?",
+        "options": [
+          "Officials face stronger scrutiny",
+          "Rumours fill the gap and scrutiny weakens",
+          "Readers stop caring about national scandals",
+          "Road decisions become more transparent"
+        ],
+        "answer": 1,
+        "explanation": "The text says rumours fill the gap and officials operate with less scrutiny."
+      }
+    ]
+  },
+  {
+    "id": "b2-08",
+    "level": "B2",
+    "title": "The New Apprenticeship Model",
+    "topic": "Education & skills",
+    "wordCount": 242,
+    "text": "For a long time, apprenticeships were associated with trades that used visible tools: plumbing, carpentry, hairdressing, or mechanics. Those fields still need skilled learners, but a new model is spreading into finance, cybersecurity, laboratory science, and digital design. The change challenges a narrow idea of what higher education should look like.\n\nSupporters argue that apprenticeships combine two kinds of knowledge too often separated. Learners earn a salary while studying, and they test theory against real problems from the first week. A cybersecurity apprentice, for example, may understand risk differently after watching a careless password expose an entire department.\n\nUniversities sometimes worry that employers will define education too tightly around current business needs. That criticism is worth taking seriously. If apprenticeships become only cheap labour with training labels, students lose the broader habits of questioning, writing, and ethical reasoning that help them adapt later.\n\nThe strongest programmes therefore build partnerships rather than shortcuts. Colleges teach principles, employers provide supervised practice, and apprentices receive time to study rather than being expected to learn after exhausting shifts. Assessment includes reflection as well as performance.\n\nThe debate should not be framed as university versus work. Many young people need routes that are intellectually demanding without requiring years of unpaid preparation. A mature apprenticeship model suggests that practical learning can be ambitious, provided it respects both the worker and the learner. For employers, the reward is a pipeline of talent shaped by real standards rather than guesswork.",
+    "questions": [
+      {
+        "id": "b2-08-q1",
+        "type": "multiple",
+        "prompt": "How is the new apprenticeship model changing?",
+        "options": [
+          "It is disappearing from skilled trades",
+          "It is spreading into fields such as finance and cybersecurity",
+          "It no longer includes any study",
+          "It is limited to carpentry"
+        ],
+        "answer": 1,
+        "explanation": "The passage says apprenticeships are spreading into finance, cybersecurity, science, and design."
+      },
+      {
+        "id": "b2-08-q2",
+        "type": "multiple",
+        "prompt": "What benefit do supporters emphasise?",
+        "options": [
+          "Learners combine paid work with theory tested in real situations",
+          "Students avoid all difficult ideas",
+          "Employers remove supervision",
+          "Universities become unnecessary overnight"
+        ],
+        "answer": 0,
+        "explanation": "Supporters say learners earn while studying and test theory against real problems."
+      },
+      {
+        "id": "b2-08-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes apprenticeships should be cheap labour with training labels.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The writer warns that this would harm students and supports stronger partnerships."
+      },
+      {
+        "id": "b2-08-q4",
+        "type": "multiple",
+        "prompt": "What is the writer's preferred framing of the debate?",
+        "options": [
+          "University versus work",
+          "Practical learning can be ambitious when properly supported",
+          "Apprentices should learn only after shifts",
+          "Ethical reasoning is irrelevant"
+        ],
+        "answer": 1,
+        "explanation": "The conclusion says practical learning can be ambitious if it respects worker and learner."
+      }
+    ]
+  },
+  {
+    "id": "b2-09",
+    "level": "B2",
+    "title": "Tourism After the Checklist",
+    "topic": "Travel & culture",
+    "wordCount": 242,
+    "text": "Many travellers still plan holidays like a race through famous names. They photograph the monument, queue for the recommended cafe, and leave with evidence that they were there. The checklist is efficient, but efficiency may be a poor measure of travel.\n\nA different style of tourism is gaining attention, especially in cities tired of overcrowded landmarks. Slow visitors spend longer in fewer places, use local transport, and choose ordinary neighbourhoods as well as celebrated sites. The aim is not to reject beauty but to experience it without turning every street into a stage.\n\nResidents often prefer this model because it spreads money and pressure more evenly. A family-run bakery outside the old centre may benefit, while narrow historic streets receive fewer tour groups. Travellers also learn more when they return to the same market twice and notice what changes between morning and evening.\n\nThere are limits. Slow tourism can become another fashionable label sold by expensive hotels, and not everyone has enough holiday time to linger. A two-day visitor should not be made to feel morally inferior for wanting to see the main square.\n\nStill, the checklist deserves questioning. If travel only produces a collection of proof, it begins to resemble consumption with better scenery. The richest journeys often leave fewer photographs and more revised assumptions about how other people live. In that sense, slower travel asks for attention rather than superiority, and curiosity rather than conquest. It invites patience with place.",
+    "questions": [
+      {
+        "id": "b2-09-q1",
+        "type": "multiple",
+        "prompt": "What does the writer criticise about checklist tourism?",
+        "options": [
+          "It is illegal in historic cities",
+          "It values proof and efficiency over deeper experience",
+          "It helps family-run bakeries too much",
+          "It prevents anyone from seeing monuments"
+        ],
+        "answer": 1,
+        "explanation": "The opening says travellers collect evidence and that efficiency may be a poor measure of travel."
+      },
+      {
+        "id": "b2-09-q2",
+        "type": "multiple",
+        "prompt": "Why might residents prefer slow tourism?",
+        "options": [
+          "It concentrates all visitors in narrow streets",
+          "It spreads money and pressure more evenly",
+          "It eliminates local transport",
+          "It stops tourists visiting markets"
+        ],
+        "answer": 1,
+        "explanation": "The passage says residents benefit when money and pressure are spread across neighbourhoods."
+      },
+      {
+        "id": "b2-09-q3",
+        "type": "truefalse",
+        "prompt": "The writer says short-stay tourists should feel morally inferior.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage explicitly says a two-day visitor should not be made to feel morally inferior."
+      },
+      {
+        "id": "b2-09-q4",
+        "type": "multiple",
+        "prompt": "What does the writer associate with the richest journeys?",
+        "options": [
+          "More revised assumptions about other people's lives",
+          "A larger collection of proof",
+          "Avoiding ordinary neighbourhoods",
+          "Only visiting the main square"
+        ],
+        "answer": 0,
+        "explanation": "The final sentence says rich journeys leave fewer photographs and more revised assumptions."
+      }
+    ]
+  },
+  {
+    "id": "b2-10",
+    "level": "B2",
+    "title": "Public Libraries in the Digital Age",
+    "topic": "Civic services",
+    "wordCount": 247,
+    "text": "Predictions about the death of public libraries have been repeated for decades. First television was supposed to make them irrelevant, then the internet, then smartphones. Yet many libraries remain busy, not because they ignored digital change, but because they redefined what access means.\n\nBooks still matter, especially for families who cannot buy every title their children need. But the modern library also offers Wi-Fi, job-search support, language classes, quiet study rooms, and help with forms that have moved online. For people without reliable devices or confidence, digital government can be a locked door unless someone nearby knows how to open it.\n\nSome critics ask why taxpayers should fund services that look so varied. If libraries are about books, why host coding clubs or health advice sessions? Librarians reply that the common theme is not paper; it is equal access to knowledge, participation, and public space.\n\nThe challenge is that libraries are often asked to solve social problems while budgets shrink. Staff can guide a person through an online benefit application, but they cannot replace proper welfare advice. A warm reading room helps the lonely, yet it is not a housing policy.\n\nLibraries deserve support precisely because they reveal where society is fraying. They are one of the few indoor places where a person can stay without buying anything. In a digital age, that physical welcome may be more radical than ever. Their flexibility is often mistaken for confusion, when it may actually be their greatest civic strength.",
+    "questions": [
+      {
+        "id": "b2-10-q1",
+        "type": "multiple",
+        "prompt": "Why have many libraries remained busy?",
+        "options": [
+          "They refused all digital change",
+          "They redefined access beyond lending books",
+          "They banned smartphones",
+          "They stopped helping families"
+        ],
+        "answer": 1,
+        "explanation": "The first paragraph says libraries stayed busy because they redefined what access means."
+      },
+      {
+        "id": "b2-10-q2",
+        "type": "multiple",
+        "prompt": "What problem can digital government create?",
+        "options": [
+          "It always provides free devices",
+          "It can exclude people without devices or confidence",
+          "It removes the need for any support",
+          "It makes paper books illegal"
+        ],
+        "answer": 1,
+        "explanation": "The text says digital government can be a locked door for people without reliable devices or confidence."
+      },
+      {
+        "id": "b2-10-q3",
+        "type": "truefalse",
+        "prompt": "The writer thinks libraries can replace proper welfare advice and housing policy.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage states libraries cannot replace proper welfare advice or housing policy."
+      },
+      {
+        "id": "b2-10-q4",
+        "type": "multiple",
+        "prompt": "What common theme do librarians identify in varied services?",
+        "options": [
+          "Selling more paper",
+          "Equal access to knowledge, participation, and public space",
+          "Reducing the number of quiet rooms",
+          "Avoiding online forms"
+        ],
+        "answer": 1,
+        "explanation": "Librarians say the theme is equal access to knowledge, participation, and public space."
+      }
+    ]
+  },
+  {
+    "id": "b2-11",
+    "level": "B2",
+    "title": "The Problem with Food Trends",
+    "topic": "Food & culture",
+    "wordCount": 244,
+    "text": "Every year produces a new food hero. One month everyone is praising fermented drinks; the next, a grain from a distant region appears in breakfast bowls and magazine columns. Trends can introduce genuine variety, but they also turn eating into a performance of being informed.\n\nThe first problem is simplification. A food with useful nutrients becomes a miracle, while an ordinary ingredient becomes suspicious. Nutrition is rarely so dramatic. Health depends on patterns, portions, affordability, and culture, not on whether a single seed has acquired celebrity status.\n\nThe second problem is distance. When a traditional ingredient becomes fashionable abroad, demand may raise prices for the communities that have relied on it for generations. Recipes are copied while the people and histories behind them are ignored. Appreciation easily slides into extraction when curiosity is separated from responsibility.\n\nThis does not mean diners should eat only what their grandparents ate. Food cultures have always borrowed, adapted, and travelled. The question is whether we can approach novelty with humility: asking where an ingredient comes from, who benefits from its popularity, and whether local alternatives could serve the same purpose.\n\nFood trends are not harmless or harmful by nature. They are signals of a market that loves stories. Consumers should enjoy discovery, but they should be suspicious when a story is too clean, too heroic, or too expensive to be true. A more patient food culture would make room for pleasure, evidence, and respect at the same table.",
+    "questions": [
+      {
+        "id": "b2-11-q1",
+        "type": "multiple",
+        "prompt": "What does the writer say food trends can do?",
+        "options": [
+          "Introduce variety but turn eating into performance",
+          "Make all nutrition simple and certain",
+          "Ensure traditional communities benefit",
+          "Stop ingredients from travelling"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says trends can introduce variety but also make eating a performance."
+      },
+      {
+        "id": "b2-11-q2",
+        "type": "multiple",
+        "prompt": "Why is simplification a problem in food trends?",
+        "options": [
+          "It treats individual foods as miracles or threats",
+          "It makes portions more affordable",
+          "It respects every food history",
+          "It prevents magazine columns"
+        ],
+        "answer": 0,
+        "explanation": "The passage says useful foods become miracles and ordinary ingredients become suspicious."
+      },
+      {
+        "id": "b2-11-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes diners should never try foods from other cultures.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The writer says food cultures have always borrowed and travelled, but novelty needs humility."
+      },
+      {
+        "id": "b2-11-q4",
+        "type": "multiple",
+        "prompt": "What should consumers be suspicious of?",
+        "options": [
+          "Any local alternative",
+          "Stories that are too clean, heroic, or expensive to be true",
+          "All fermented drinks",
+          "Every traditional ingredient"
+        ],
+        "answer": 1,
+        "explanation": "The final sentence warns against stories that are too clean, heroic, or expensive."
+      }
+    ]
+  },
+  {
+    "id": "b2-12",
+    "level": "B2",
+    "title": "Urban Trees as Infrastructure",
+    "topic": "Environment & planning",
+    "wordCount": 243,
+    "text": "City trees are often described as decoration, as if their main job were to soften concrete for passing eyes. During heatwaves, however, the language changes. A shaded street can be several degrees cooler than an exposed one, and that difference can decide whether elderly residents leave home safely.\n\nUrban trees work like infrastructure because they perform public functions. They absorb rainwater, reduce air pollution, support birds and insects, and make walking more pleasant. Unlike a pipe or road, they also become more valuable over time if they are allowed to mature.\n\nThe problem is that benefits and burdens are uneven. Wealthier districts usually have older, denser canopies, while poorer areas receive saplings planted after a crisis photograph embarrasses officials. Young trees need watering, protection, and years of care before they deliver serious shade. Planting ceremonies are easier to fund than maintenance crews.\n\nThere are also practical conflicts. Roots can damage pavements, leaves block drains, and residents may disagree about species or sunlight. Treating trees as infrastructure does not mean pretending they are effortless. It means planning for them with the same seriousness used for transport or drainage.\n\nAs cities warm, tree policy will become a test of foresight. A mayor who plants only for tomorrow's publicity leaves little shade for the next generation. A city that protects mature trees is investing in comfort, health, and resilience. This requires budgets that survive election cycles, because shade planted today may serve citizens not yet born.",
+    "questions": [
+      {
+        "id": "b2-12-q1",
+        "type": "multiple",
+        "prompt": "Why does the writer compare trees to infrastructure?",
+        "options": [
+          "They perform public functions such as cooling and absorbing rainwater",
+          "They are mainly decorative objects",
+          "They lose value as they mature",
+          "They eliminate all urban conflicts"
+        ],
+        "answer": 0,
+        "explanation": "The passage lists public functions including cooling, rainwater absorption, and cleaner air."
+      },
+      {
+        "id": "b2-12-q2",
+        "type": "multiple",
+        "prompt": "What inequality does the passage highlight?",
+        "options": [
+          "Poorer areas always have mature canopies",
+          "Wealthier districts often have denser tree cover",
+          "All districts receive equal maintenance",
+          "Saplings provide serious shade immediately"
+        ],
+        "answer": 1,
+        "explanation": "The text says wealthier districts usually have older, denser canopies."
+      },
+      {
+        "id": "b2-12-q3",
+        "type": "truefalse",
+        "prompt": "The writer suggests planting ceremonies are easier than long-term tree maintenance.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The passage says planting ceremonies are easier to fund than maintenance crews."
+      },
+      {
+        "id": "b2-12-q4",
+        "type": "multiple",
+        "prompt": "What does protecting mature trees represent?",
+        "options": [
+          "A refusal to plan for climate",
+          "An investment in comfort, health, and resilience",
+          "A way to avoid all drainage issues",
+          "Only a publicity exercise"
+        ],
+        "answer": 1,
+        "explanation": "The final sentence says protecting mature trees invests in comfort, health, and resilience."
+      }
+    ]
+  },
+  {
+    "id": "b2-13",
+    "level": "B2",
+    "title": "Learning to Disagree Online",
+    "topic": "Digital citizenship",
+    "wordCount": 240,
+    "text": "Online disagreement often feels like a sport in which the fastest insult wins. Platforms reward sharpness because sharpness attracts attention, and attention can be measured. A careful qualification, by contrast, rarely travels as far as a confident accusation.\n\nThis environment teaches bad habits. People read to find weakness rather than meaning, quote the least generous sentence, and perform certainty for an audience. The result is not passionate debate but a theatre of judgement in which changing one's mind looks like humiliation.\n\nBetter disagreement requires different skills. Before replying, a reader can ask what the strongest version of the other person's argument might be. They can separate factual claims from values, and they can admit when a point is partly correct. These moves do not make debate soft; they make it more exact.\n\nPlatform design also matters. If a system promotes posts mainly because they trigger anger, individual politeness will struggle. Slower comment prompts, context labels, and moderation that rewards explanation over mockery can change the incentives. Technology cannot create humility, but it can stop punishing it.\n\nThe aim is not a polite internet where nobody feels challenged. Disagreement is essential to public life. The question is whether online spaces can make disagreement productive enough that people leave with clearer thoughts rather than only stronger enemies. It also requires accepting that a slower reply can be stronger than an immediate reaction. That habit can be learned. Practice makes restraint more familiar.",
+    "questions": [
+      {
+        "id": "b2-13-q1",
+        "type": "multiple",
+        "prompt": "Why does sharpness spread online, according to the passage?",
+        "options": [
+          "It attracts measurable attention",
+          "It is always more accurate",
+          "It encourages humility",
+          "It separates facts from values"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says platforms reward sharpness because it attracts attention."
+      },
+      {
+        "id": "b2-13-q2",
+        "type": "multiple",
+        "prompt": "What bad habit does the environment teach?",
+        "options": [
+          "Reading to understand meaning first",
+          "Quoting the least generous sentence",
+          "Admitting partial agreement",
+          "Asking for the strongest opposing argument"
+        ],
+        "answer": 1,
+        "explanation": "The passage says people quote the least generous sentence and perform certainty."
+      },
+      {
+        "id": "b2-13-q3",
+        "type": "truefalse",
+        "prompt": "The writer wants an internet where nobody is challenged.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph says disagreement is essential and the aim is not to avoid challenge."
+      },
+      {
+        "id": "b2-13-q4",
+        "type": "multiple",
+        "prompt": "What platform change might improve disagreement?",
+        "options": [
+          "Promoting posts mainly because they trigger anger",
+          "Moderation that rewards explanation over mockery",
+          "Removing all context labels",
+          "Making careful qualifications invisible"
+        ],
+        "answer": 1,
+        "explanation": "The passage suggests moderation that rewards explanation over mockery can change incentives."
+      }
+    ]
+  },
+  {
+    "id": "b2-14",
+    "level": "B2",
+    "title": "The Case for Slow Productivity",
+    "topic": "Work & wellbeing",
+    "wordCount": 240,
+    "text": "Modern offices often confuse movement with progress. Calendars fill with meetings, inboxes refill faster than they empty, and workers learn to display busyness because it is easier to measure than thoughtful output. Slow productivity challenges that habit without defending laziness.\n\nThe idea is simple: important work usually requires fewer simultaneous commitments, longer periods of attention, and more realistic deadlines. A researcher writing a complex report may produce better results by protecting three quiet mornings than by answering every message within five minutes. Speed in communication can damage speed in thinking.\n\nManagers sometimes fear that slower rhythms will reduce accountability. The opposite can happen if teams define outcomes clearly. When everyone knows what finished work should achieve, there is less need for constant checking. Trust becomes practical rather than sentimental.\n\nThere are dangers in the slogan. Slow productivity can become a privilege for professionals who already control their schedules, while nurses, drivers, and shop workers face demands they cannot simply redesign. Any serious version must ask who has the power to slow down and who is merely told to endure pressure gracefully.\n\nStill, the concept is useful because it shifts the question from how much activity can be displayed to what kind of work deserves attention. In a noisy economy, protecting concentration may be one of the most productive acts available. The point is discipline about priorities, not a romantic escape from responsibility or teamwork. Clear limits help make that possible.",
+    "questions": [
+      {
+        "id": "b2-14-q1",
+        "type": "multiple",
+        "prompt": "What workplace habit does slow productivity challenge?",
+        "options": [
+          "Confusing busyness with progress",
+          "Defining clear outcomes",
+          "Protecting quiet mornings",
+          "Reducing simultaneous commitments"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says offices confuse movement or busyness with progress."
+      },
+      {
+        "id": "b2-14-q2",
+        "type": "multiple",
+        "prompt": "How can slower rhythms improve accountability?",
+        "options": [
+          "By removing all deadlines",
+          "By defining outcomes clearly",
+          "By checking every worker constantly",
+          "By making trust sentimental"
+        ],
+        "answer": 1,
+        "explanation": "The text says clear outcomes reduce the need for constant checking."
+      },
+      {
+        "id": "b2-14-q3",
+        "type": "truefalse",
+        "prompt": "The writer ignores the fact that some workers cannot redesign their schedules.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage explicitly discusses nurses, drivers, and shop workers who cannot simply redesign demands."
+      },
+      {
+        "id": "b2-14-q4",
+        "type": "multiple",
+        "prompt": "What does the writer present as highly productive in a noisy economy?",
+        "options": [
+          "Displaying as much activity as possible",
+          "Protecting concentration",
+          "Answering every message immediately",
+          "Adding more simultaneous commitments"
+        ],
+        "answer": 1,
+        "explanation": "The final sentence says protecting concentration may be one of the most productive acts available."
+      }
+    ]
+  },
+  {
+    "id": "b2-15",
+    "level": "B2",
+    "title": "What Community Sport Teaches",
+    "topic": "Sport & society",
+    "wordCount": 244,
+    "text": "A community football club rarely looks important from the outside. The changing rooms need paint, the pitch is uneven, and half the parents complain about the weather. Yet on Saturday mornings, these ordinary spaces teach lessons that formal classrooms sometimes struggle to reach.\n\nSport teaches cooperation because success is visible and immediate. A talented striker who refuses to pass soon discovers that applause fades when the team loses. A shy defender learns that communication is not a personality trait but a practical necessity. Rules turn fairness from an abstract value into something argued over in real time.\n\nThe social value extends beyond children. Older volunteers manage schedules, repair equipment, and welcome families who have recently moved into the area. For newcomers, a club can provide conversation before friendship and routine before belonging. It is a soft entry into local life.\n\nThere are problems. Community sport can reproduce exclusion if fees are high, coaching is aggressive, or girls receive poorer facilities than boys. Competition can become unhealthy when adults use children's matches to perform their own ambitions. The community label does not guarantee virtue.\n\nStill, when run with care, local sport offers more than exercise. It gives people a repeated reason to meet across age, background, and occupation. In societies where loneliness is increasingly treated as a private failure, that regular contact is a public good. Those meetings may look casual, yet they build trust through repetition rather than speeches. It is modest but durable.",
+    "questions": [
+      {
+        "id": "b2-15-q1",
+        "type": "multiple",
+        "prompt": "What does the passage suggest community sport teaches?",
+        "options": [
+          "Only physical technique",
+          "Cooperation, communication, and fairness",
+          "That talent removes the need to pass",
+          "That rules are irrelevant"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph discusses cooperation, communication, and fairness through rules."
+      },
+      {
+        "id": "b2-15-q2",
+        "type": "multiple",
+        "prompt": "How can clubs help newcomers?",
+        "options": [
+          "By avoiding routine",
+          "By providing conversation and an entry into local life",
+          "By charging higher fees",
+          "By keeping families separate"
+        ],
+        "answer": 1,
+        "explanation": "The passage says clubs can provide conversation before friendship and routine before belonging."
+      },
+      {
+        "id": "b2-15-q3",
+        "type": "truefalse",
+        "prompt": "The writer says the community label automatically guarantees fairness.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The text says the community label does not guarantee virtue and lists possible exclusions."
+      },
+      {
+        "id": "b2-15-q4",
+        "type": "multiple",
+        "prompt": "Why is regular contact through sport described as a public good?",
+        "options": [
+          "It helps address loneliness across social differences",
+          "It makes changing rooms look important",
+          "It removes all competition",
+          "It lets adults perform ambitions"
+        ],
+        "answer": 0,
+        "explanation": "The final paragraph links repeated meetings across groups to loneliness as a public issue."
+      }
+    ]
+  },
+  {
+    "id": "b2-16",
+    "level": "B2",
+    "title": "The Hidden Cost of Convenience",
+    "topic": "Consumer technology",
+    "wordCount": 240,
+    "text": "Convenience has become the promise behind almost every digital service. A meal arrives after three taps, a film begins without leaving the sofa, and a subscription renews before anyone remembers choosing it. The appeal is obvious: modern life is tiring, and saved effort feels like a gift.\n\nThe cost is less visible because it is distributed. Delivery drivers absorb traffic stress and unpredictable pay. Restaurants may depend on platforms that take large commissions. Customers lose the habit of planning, repairing, or waiting, while companies gather data about preferences that once remained private.\n\nNone of this means convenience is morally wrong. For an exhausted carer or a person with limited mobility, delivery can be independence rather than laziness. The problem begins when convenience becomes the default answer to every inconvenience, including those that might be solved better by local design, shared tools, or slower expectations.\n\nA useful test is to ask who becomes less free when another person saves time. If the answer is hidden workers, locked-in suppliers, or a future self trapped in subscriptions, the service deserves scrutiny. Friction is not always the enemy; sometimes it protects attention and choice.\n\nConsumers cannot redesign the whole platform economy alone, but they can notice the trade. A society that buys ease without questions may discover that it has outsourced not only effort, but also responsibility. The issue is not one lazy customer, but a pattern of systems designed to make questions inconvenient.",
+    "questions": [
+      {
+        "id": "b2-16-q1",
+        "type": "multiple",
+        "prompt": "Why is convenience appealing, according to the passage?",
+        "options": [
+          "It saves effort in tiring modern life",
+          "It always protects workers",
+          "It prevents data collection",
+          "It removes all subscriptions"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says modern life is tiring and saved effort feels like a gift."
+      },
+      {
+        "id": "b2-16-q2",
+        "type": "multiple",
+        "prompt": "Which hidden cost does the writer mention?",
+        "options": [
+          "Restaurants always earn larger profits",
+          "Delivery drivers may absorb stress and unpredictable pay",
+          "Customers become better at repairing",
+          "Platforms collect no information"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says delivery drivers absorb traffic stress and unpredictable pay."
+      },
+      {
+        "id": "b2-16-q3",
+        "type": "truefalse",
+        "prompt": "The writer says convenience is always morally wrong.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says convenience can be independence for carers or people with limited mobility."
+      },
+      {
+        "id": "b2-16-q4",
+        "type": "multiple",
+        "prompt": "What test does the writer propose?",
+        "options": [
+          "Ask who becomes less free when someone else saves time",
+          "Choose the fastest option every time",
+          "Avoid all local design",
+          "Cancel every useful service"
+        ],
+        "answer": 0,
+        "explanation": "The fourth paragraph asks who becomes less free when another person saves time."
+      }
+    ]
+  },
+  {
+    "id": "b2-17",
+    "level": "B2",
+    "title": "Should Schools Teach Financial Confidence?",
+    "topic": "Education & finance",
+    "wordCount": 242,
+    "text": "Many adults can solve equations they never use but feel anxious when reading a rental contract, comparing loans, or planning a budget. This gap has led some educators to argue that schools should teach financial confidence, not just financial facts.\n\nBasic knowledge matters. Students should understand interest, inflation, taxes, payslips, and the difference between saving and investing. Without these concepts, young people enter adult life vulnerable to persuasive advertising and costly mistakes. A lesson on compound interest can be more immediately protective than another abstract worksheet.\n\nHowever, confidence is not only information. Money is emotional, shaped by family habits, social pressure, and fear of judgement. A student from a household with debt may experience a budgeting lesson differently from a student whose parents discuss investments over dinner. Teaching finance carelessly can sound like blaming individuals for structural problems.\n\nGood programmes therefore combine practical tools with context. They let students compare real-looking contracts, question marketing language, and discuss how wages, housing costs, and emergencies limit choice. They also emphasise when to seek advice rather than pretending every problem can be solved by discipline.\n\nSchools cannot remove economic inequality, but they can reduce unnecessary confusion. Financial confidence should mean being able to ask better questions, recognise risks, and make decisions without shame. That is a modest goal, but a valuable one. Handled well, the subject can make adulthood feel less like a trap and more like a set of negotiable choices. Practice reduces fear.",
+    "questions": [
+      {
+        "id": "b2-17-q1",
+        "type": "multiple",
+        "prompt": "What gap does the passage identify?",
+        "options": [
+          "Adults understand contracts better than equations",
+          "People may know school maths but feel anxious about practical finance",
+          "Schools already teach too much investing",
+          "Students never face advertising"
+        ],
+        "answer": 1,
+        "explanation": "The opening contrasts unused equations with anxiety about contracts, loans, and budgets."
+      },
+      {
+        "id": "b2-17-q2",
+        "type": "multiple",
+        "prompt": "Why should schools teach basic financial concepts?",
+        "options": [
+          "To make students vulnerable to advertising",
+          "To protect young people from costly mistakes",
+          "To avoid discussion of taxes",
+          "To replace all future advice"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph says such concepts protect young people from advertising and mistakes."
+      },
+      {
+        "id": "b2-17-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes financial education should ignore family background and inequality.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says money is shaped by family habits and warns against blaming individuals for structural problems."
+      },
+      {
+        "id": "b2-17-q4",
+        "type": "multiple",
+        "prompt": "What should financial confidence mean, according to the conclusion?",
+        "options": [
+          "Never needing advice",
+          "Asking better questions and making decisions without shame",
+          "Blaming people for debt",
+          "Choosing investments over saving every time"
+        ],
+        "answer": 1,
+        "explanation": "The final paragraph defines confidence as asking better questions, recognising risks, and deciding without shame."
+      }
+    ]
+  },
+  {
+    "id": "b2-18",
+    "level": "B2",
+    "title": "Rethinking the Rush Hour",
+    "topic": "Transport & cities",
+    "wordCount": 242,
+    "text": "Rush hour feels natural because millions of people have arranged their lives around it. Trains fill, roads freeze, and cafes sell coffee to commuters who all appear to need the same city at the same time. Yet this daily pressure is partly a policy choice.\n\nThe traditional timetable was built around factories and offices that required physical presence. Today, many jobs still need fixed hours, but many others do not. Hybrid work, staggered school starts, and flexible public services could spread demand across the day. Even a small shift in peak travel can reduce overcrowding sharply.\n\nBusinesses often resist because shared hours make coordination easier. A manager can hold a meeting at nine if everyone is already present. Parents also need predictable schedules, and transport operators rely on peak fares. The rush hour survives because it solves some problems while creating others.\n\nRethinking it requires more than telling office workers to stay home. Nurses, cleaners, teachers, and delivery staff travel when systems require them to travel. If flexibility becomes a privilege for laptop workers alone, congestion may fall slightly while unfairness grows.\n\nA better approach treats time as urban infrastructure. Cities plan roads and railways carefully; they should also plan schedules, incentives, and services. The aim is not to abolish busy mornings, but to stop treating them as an unavoidable law of nature. Employers, schools, and councils all influence that clock, even when they pretend they merely obey it. Timing is political.",
+    "questions": [
+      {
+        "id": "b2-18-q1",
+        "type": "multiple",
+        "prompt": "Why does the writer say rush hour is partly a policy choice?",
+        "options": [
+          "Because schedules and services concentrate demand",
+          "Because roads never freeze",
+          "Because cafes create all congestion",
+          "Because every job requires fixed hours"
+        ],
+        "answer": 0,
+        "explanation": "The passage argues timetables, school starts, and services shape when people travel."
+      },
+      {
+        "id": "b2-18-q2",
+        "type": "multiple",
+        "prompt": "What could reduce overcrowding?",
+        "options": [
+          "Concentrating more people at nine",
+          "Hybrid work and staggered schedules",
+          "Removing all public services",
+          "Making transport less predictable"
+        ],
+        "answer": 1,
+        "explanation": "The text says hybrid work, staggered school starts, and flexible services could spread demand."
+      },
+      {
+        "id": "b2-18-q3",
+        "type": "truefalse",
+        "prompt": "The writer says flexibility should benefit only laptop workers.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage warns that flexibility for laptop workers alone would increase unfairness."
+      },
+      {
+        "id": "b2-18-q4",
+        "type": "multiple",
+        "prompt": "How does the writer suggest cities should treat time?",
+        "options": [
+          "As urban infrastructure to be planned",
+          "As an unavoidable law of nature",
+          "As less important than coffee sales",
+          "As something only managers control"
+        ],
+        "answer": 0,
+        "explanation": "The final paragraph says time should be treated as urban infrastructure."
+      }
+    ]
+  },
+  {
+    "id": "b2-19",
+    "level": "B2",
+    "title": "The Value of Boredom",
+    "topic": "Psychology & creativity",
+    "wordCount": 240,
+    "text": "Boredom has a terrible reputation. Parents fear it, workers hide it, and phone apps are designed to eliminate it within seconds. The moment a queue forms or a train slows, many people reach for a screen as if silence were a minor emergency.\n\nYet psychologists increasingly distinguish between empty boredom and fertile boredom. The first is dullness without direction, often produced by meaningless tasks. The second appears when the mind is under-stimulated enough to wander, connect memories, and imagine alternatives. Many creative ideas begin in that uncomfortable space.\n\nThis does not mean boredom is automatically good. A student trapped in a badly taught lesson is not secretly becoming a poet; he may simply be disengaged. Chronic boredom at work can signal poor design, lack of autonomy, or exclusion from meaningful responsibility. Romanticising boredom would be as foolish as fearing it.\n\nThe useful question is what we do with small gaps. If every pause is filled by scrolling, the mind has fewer chances to digest experience. Walking without headphones, waiting without immediately checking messages, or doing a simple chore can create mental room without demanding a retreat to the mountains.\n\nBoredom matters because attention needs contrast. Constant stimulation flattens curiosity into appetite. Occasional emptiness, chosen or at least tolerated, can remind us that thought is not always something delivered by a device. This is why boredom should be managed thoughtfully, not eliminated automatically by the nearest notification. Pauses can educate desire.",
+    "questions": [
+      {
+        "id": "b2-19-q1",
+        "type": "multiple",
+        "prompt": "What distinction do psychologists make in the passage?",
+        "options": [
+          "Between empty boredom and fertile boredom",
+          "Between queues and trains only",
+          "Between screens and emergencies",
+          "Between poems and mountains"
+        ],
+        "answer": 0,
+        "explanation": "The second paragraph distinguishes empty boredom from fertile boredom."
+      },
+      {
+        "id": "b2-19-q2",
+        "type": "multiple",
+        "prompt": "Why can fertile boredom be useful?",
+        "options": [
+          "It lets the mind wander and connect memories",
+          "It proves all lessons are well taught",
+          "It removes the need for autonomy",
+          "It guarantees every person becomes a poet"
+        ],
+        "answer": 0,
+        "explanation": "The text says fertile boredom allows wandering, memory connections, and imagined alternatives."
+      },
+      {
+        "id": "b2-19-q3",
+        "type": "truefalse",
+        "prompt": "The writer claims boredom is automatically good in every situation.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says boredom is not automatically good and gives negative examples."
+      },
+      {
+        "id": "b2-19-q4",
+        "type": "multiple",
+        "prompt": "What happens if every pause is filled by scrolling?",
+        "options": [
+          "The mind has fewer chances to digest experience",
+          "Curiosity becomes stronger automatically",
+          "Workers gain more autonomy",
+          "Silence disappears from trains only"
+        ],
+        "answer": 0,
+        "explanation": "The fourth paragraph says scrolling through every pause reduces chances to digest experience."
+      }
+    ]
+  },
+  {
+    "id": "b2-20",
+    "level": "B2",
+    "title": "Who Owns a Neighborhood's Story?",
+    "topic": "Heritage & identity",
+    "wordCount": 242,
+    "text": "When an old market district becomes fashionable, its story is suddenly valuable. Developers describe authentic streets, restaurants advertise tradition, and visitors photograph murals that were once ignored. The neighbourhood gains attention, but attention can feel like a form of taking.\n\nLong-term residents often know a more complicated history than the promotional version. They remember factories closing, rents rising, and campaigns that saved buildings before investors arrived. If official plaques mention only architecture and famous visitors, they turn lived struggle into attractive background scenery.\n\nThe question of ownership is not simple. Cities change, and no group can freeze a place forever. New residents also create memories and contribute to local life. The problem begins when profit speaks louder than memory, and when the people who carried a neighbourhood through difficult years are priced out of telling its future.\n\nSome districts are experimenting with community archives, walking tours led by residents, and planning meetings where cultural history counts alongside transport and housing data. These efforts do not stop change, but they widen the circle of people allowed to define what change means.\n\nA neighbourhood's story should not belong only to whoever can brand it most attractively. Heritage is more honest when it includes conflict, labour, migration, and loss, as well as charm. Otherwise, authenticity becomes just another product sold to people passing through. A fairer story gives credit to the people who kept daily life going before the area became desirable. Memory needs witnesses.",
+    "questions": [
+      {
+        "id": "b2-20-q1",
+        "type": "multiple",
+        "prompt": "What happens when an old market district becomes fashionable?",
+        "options": [
+          "Its story becomes commercially valuable",
+          "Residents forget its history",
+          "Developers stop using the word authentic",
+          "Visitors avoid murals"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says the district's story becomes valuable and is used by developers and restaurants."
+      },
+      {
+        "id": "b2-20-q2",
+        "type": "multiple",
+        "prompt": "What do long-term residents often remember?",
+        "options": [
+          "Only famous visitors",
+          "Factories closing, rising rents, and campaigns to save buildings",
+          "That architecture never matters",
+          "That investors arrived before any struggles"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph lists factories closing, rents rising, and campaigns that saved buildings."
+      },
+      {
+        "id": "b2-20-q3",
+        "type": "truefalse",
+        "prompt": "The writer believes cities should be frozen forever by one group.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says cities change and no group can freeze a place forever."
+      },
+      {
+        "id": "b2-20-q4",
+        "type": "multiple",
+        "prompt": "What makes heritage more honest, according to the writer?",
+        "options": [
+          "Including conflict, labour, migration, and loss",
+          "Mentioning only charm",
+          "Letting profit speak loudest",
+          "Removing residents from planning"
+        ],
+        "answer": 0,
+        "explanation": "The final paragraph says honest heritage includes conflict, labour, migration, and loss."
+      }
+    ]
+  },
+  {
+    "id": "b2-21",
+    "level": "B2",
+    "title": "The Promise and Limits of Telemedicine",
+    "topic": "Healthcare access",
+    "wordCount": 241,
+    "text": "Video appointments moved from novelty to routine almost overnight. For patients who live far from clinics, care for relatives, or cannot easily take time off work, telemedicine can turn a half-day disruption into a twenty-minute conversation. That convenience has genuine medical value when it means people seek help earlier.\n\nDoctors also benefit from seeing patients in their own environments. A clinician may notice medication stored in confusion, poor lighting near stairs, or a child translating for a parent. These details can make advice more realistic than a rushed office visit.\n\nBut remote care has limits. Not every symptom can be assessed through a camera, and not every patient has privacy, stable internet, or confidence with technology. A person discussing domestic stress from a shared kitchen may be less safe than someone speaking behind a clinic door. Digital access can hide old inequalities under a modern interface.\n\nThe best systems use telemedicine as a doorway, not a gate. Routine follow-ups, prescription checks, and minor concerns may work well online, while uncertain symptoms require quick movement to in-person care. Patients should not have to fight an automated menu to be examined.\n\nTelemedicine will remain part of healthcare because it solves real problems. Its promise is strongest when convenience is matched by clinical judgement and when saving time does not become an excuse for offering less care. The technology is most impressive when it expands options instead of narrowing them behind a convenient screen.",
+    "questions": [
+      {
+        "id": "b2-21-q1",
+        "type": "multiple",
+        "prompt": "Why can telemedicine have genuine medical value?",
+        "options": [
+          "It may help people seek care earlier",
+          "It replaces every physical examination",
+          "It always takes half a day",
+          "It removes the need for clinical judgement"
+        ],
+        "answer": 0,
+        "explanation": "The first paragraph says convenience has value when people seek help earlier."
+      },
+      {
+        "id": "b2-21-q2",
+        "type": "multiple",
+        "prompt": "What might doctors notice during remote appointments?",
+        "options": [
+          "Only symptoms visible in a clinic",
+          "Details of the patient's home environment",
+          "That all patients have privacy",
+          "That internet access is equal"
+        ],
+        "answer": 1,
+        "explanation": "The second paragraph mentions medication storage, lighting, and a child translating."
+      },
+      {
+        "id": "b2-21-q3",
+        "type": "truefalse",
+        "prompt": "The writer says remote care is suitable for every symptom and every patient.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The passage says not every symptom can be assessed remotely and not every patient has privacy or internet."
+      },
+      {
+        "id": "b2-21-q4",
+        "type": "multiple",
+        "prompt": "What does the writer mean by using telemedicine as a doorway, not a gate?",
+        "options": [
+          "It should connect patients to in-person care when needed",
+          "It should block physical appointments",
+          "It should rely only on automated menus",
+          "It should be used only for emergencies"
+        ],
+        "answer": 0,
+        "explanation": "The passage says uncertain symptoms should move quickly to in-person care."
+      }
+    ]
+  },
+  {
+    "id": "b2-22",
+    "level": "B2",
+    "title": "Are We Ready for Climate Migration?",
+    "topic": "Climate & migration",
+    "wordCount": 243,
+    "text": "Climate migration is often discussed as a future crisis, but for many communities it has already begun. Farmers leave land made unreliable by drought, coastal families move after repeated flooding, and young people from overheated cities look for work in cooler regions. Movement is becoming one form of adaptation.\n\nThe political debate tends to focus on borders, numbers, and emergency images. Those questions matter, but they can hide slower realities. Most people displaced by climate pressures move within their own countries first, often to cities that already struggle with housing, water, and employment. Preparation is therefore not only an international issue; it is local planning.\n\nReceiving communities may fear competition for jobs or services. Ignoring those fears is unwise, but treating migrants as the problem is equally dangerous. Poor infrastructure, weak labour protections, and expensive housing create tension long before newcomers arrive. Climate movement exposes failures that were already present.\n\nA humane strategy would combine emission cuts, support for adaptation, legal pathways, and investment in cities likely to receive new residents. It would also involve migrants in decisions, since people who move are not passive victims but workers, parents, students, and citizens with knowledge to offer.\n\nThe question is not whether climate will move people. It already does. The real question is whether societies will plan movement with dignity or wait until panic makes every choice more expensive. Planning early also reduces resentment, because communities can see resources arriving before pressure becomes visible.",
+    "questions": [
+      {
+        "id": "b2-22-q1",
+        "type": "multiple",
+        "prompt": "How does the writer describe climate migration?",
+        "options": [
+          "Only a distant future possibility",
+          "A process that has already begun for many communities",
+          "A movement limited to tourists",
+          "A problem unrelated to adaptation"
+        ],
+        "answer": 1,
+        "explanation": "The opening says climate migration is often treated as future, but has already begun."
+      },
+      {
+        "id": "b2-22-q2",
+        "type": "multiple",
+        "prompt": "Why is preparation also a local planning issue?",
+        "options": [
+          "Most displaced people first move within their own countries",
+          "Cities never struggle with housing",
+          "Borders are the only relevant question",
+          "Emergency images show every reality"
+        ],
+        "answer": 0,
+        "explanation": "The passage says most people displaced by climate pressures first move internally, often to cities."
+      },
+      {
+        "id": "b2-22-q3",
+        "type": "truefalse",
+        "prompt": "The writer says migrants should be treated as passive victims with no knowledge to offer.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The text says migrants are not passive victims and have knowledge to offer."
+      },
+      {
+        "id": "b2-22-q4",
+        "type": "multiple",
+        "prompt": "What strategy does the writer support?",
+        "options": [
+          "Waiting for panic before acting",
+          "Combining emission cuts, adaptation support, legal pathways, and city investment",
+          "Focusing only on border numbers",
+          "Ignoring receiving communities completely"
+        ],
+        "answer": 1,
+        "explanation": "The fourth paragraph lists emission cuts, adaptation support, legal pathways, and investment in receiving cities."
+      }
+    ]
+  }
+]

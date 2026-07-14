@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "a1-01",
+    "level": "A1",
+    "title": "At the Market",
+    "topic": "Daily life",
+    "wordCount": 76,
+    "text": "My name is Ana. Every Saturday I go to the market with my mother. The market is near our house. It is big and busy.\n\nWe buy fruit and vegetables. Today we buy apples, bananas, and tomatoes. The apples are red and sweet. My mother likes tomatoes for soup.\n\nThere is also a flower shop. I buy yellow flowers for my grandmother. She smiles when she sees them. Then we go home and cook lunch together.",
+    "questions": [
+      {
+        "id": "a1-01-q1",
+        "type": "multiple",
+        "prompt": "When does Ana go to the market?",
+        "options": [
+          "Every Monday",
+          "Every Saturday",
+          "Every Sunday",
+          "Every Friday"
+        ],
+        "answer": 1,
+        "explanation": "The text says: “Every Saturday I go to the market.”"
+      },
+      {
+        "id": "a1-01-q2",
+        "type": "multiple",
+        "prompt": "What fruit do they buy today?",
+        "options": [
+          "Oranges and grapes",
+          "Apples and bananas",
+          "Only bananas",
+          "Only apples"
+        ],
+        "answer": 1,
+        "explanation": "They buy apples, bananas, and tomatoes."
+      },
+      {
+        "id": "a1-01-q3",
+        "type": "truefalse",
+        "prompt": "Ana buys flowers for her mother.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "She buys yellow flowers for her grandmother."
+      },
+      {
+        "id": "a1-01-q4",
+        "type": "multiple",
+        "prompt": "Where is the market?",
+        "options": [
+          "Far from their house",
+          "Near their house",
+          "In another city",
+          "Next to a school"
+        ],
+        "answer": 1,
+        "explanation": "The market is near their house."
+      }
+    ]
+  },
+  {
+    "id": "a1-02",
+    "level": "A1",
+    "title": "My School Day",
+    "topic": "School",
+    "wordCount": 76,
+    "text": "Hello! I am Leo. I am ten years old. I go to school at eight o’clock. My school is blue and white.\n\nIn the morning I have maths and English. I like English because we sing songs. At twelve o’clock I eat lunch with my friends. After lunch we play football in the yard.\n\nSchool ends at three o’clock. Then I go home and do my homework. In the evening I watch TV with my sister.",
+    "questions": [
+      {
+        "id": "a1-02-q1",
+        "type": "multiple",
+        "prompt": "What time does Leo start school?",
+        "options": [
+          "Seven o’clock",
+          "Eight o’clock",
+          "Nine o’clock",
+          "Three o’clock"
+        ],
+        "answer": 1,
+        "explanation": "He goes to school at eight o’clock."
+      },
+      {
+        "id": "a1-02-q2",
+        "type": "multiple",
+        "prompt": "Why does Leo like English?",
+        "options": [
+          "Because it is easy",
+          "Because they sing songs",
+          "Because he has no homework",
+          "Because his friend teaches it"
+        ],
+        "answer": 1,
+        "explanation": "He likes English because they sing songs."
+      },
+      {
+        "id": "a1-02-q3",
+        "type": "truefalse",
+        "prompt": "Leo plays football before lunch.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "He plays football after lunch."
+      },
+      {
+        "id": "a1-02-q4",
+        "type": "multiple",
+        "prompt": "What does Leo do in the evening?",
+        "options": [
+          "He cooks dinner",
+          "He goes to the park",
+          "He watches TV with his sister",
+          "He visits his grandmother"
+        ],
+        "answer": 2,
+        "explanation": "In the evening he watches TV with his sister."
+      }
+    ]
+  },
+  {
+    "id": "a1-03",
+    "level": "A1",
+    "title": "My Pet Cat",
+    "topic": "Animals",
+    "wordCount": 68,
+    "text": "I have a cat. Her name is Mimi. She is small and grey. Mimi sleeps on my bed every night.\n\nIn the morning Mimi wants milk. I give her milk in a blue bowl. She drinks it quickly. Then she sits by the window.\n\nIn the afternoon we play with a ball. Mimi runs fast. She likes to jump on the sofa. At night she is quiet again.",
+    "questions": [
+      {
+        "id": "a1-03-q1",
+        "type": "multiple",
+        "prompt": "What colour is Mimi?",
+        "options": [
+          "Black",
+          "White",
+          "Grey",
+          "Brown"
+        ],
+        "answer": 2,
+        "explanation": "Mimi is small and grey."
+      },
+      {
+        "id": "a1-03-q2",
+        "type": "multiple",
+        "prompt": "Where does Mimi sleep?",
+        "options": [
+          "On a chair",
+          "On the bed",
+          "In the garden",
+          "In a box"
+        ],
+        "answer": 1,
+        "explanation": "She sleeps on the bed every night."
+      },
+      {
+        "id": "a1-03-q3",
+        "type": "truefalse",
+        "prompt": "Mimi drinks milk from a red bowl.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The bowl is blue."
+      },
+      {
+        "id": "a1-03-q4",
+        "type": "multiple",
+        "prompt": "What do they play with?",
+        "options": [
+          "A ball",
+          "A book",
+          "A bike",
+          "A doll"
+        ],
+        "answer": 0,
+        "explanation": "They play with a ball."
+      }
+    ]
+  },
+  {
+    "id": "a1-04",
+    "level": "A1",
+    "title": "Breakfast Time",
+    "topic": "Food",
+    "wordCount": 61,
+    "text": "Every morning I eat breakfast with my family. We sit at the kitchen table. My father drinks coffee. My mother eats toast with butter.\n\nI like eggs and orange juice. My little brother likes bananas. Sometimes we eat yoghurt too.\n\nAfter breakfast I wash my cup. Then I put on my shoes and go to school. Breakfast is my favourite meal.",
+    "questions": [
+      {
+        "id": "a1-04-q1",
+        "type": "multiple",
+        "prompt": "What does the father drink?",
+        "options": [
+          "Tea",
+          "Milk",
+          "Coffee",
+          "Juice"
+        ],
+        "answer": 2,
+        "explanation": "The father drinks coffee."
+      },
+      {
+        "id": "a1-04-q2",
+        "type": "multiple",
+        "prompt": "What does the writer like?",
+        "options": [
+          "Toast and butter",
+          "Eggs and orange juice",
+          "Only bananas",
+          "Only yoghurt"
+        ],
+        "answer": 1,
+        "explanation": "The writer likes eggs and orange juice."
+      },
+      {
+        "id": "a1-04-q3",
+        "type": "truefalse",
+        "prompt": "The little brother likes bananas.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The text says he likes bananas."
+      },
+      {
+        "id": "a1-04-q4",
+        "type": "multiple",
+        "prompt": "What does the writer do after breakfast?",
+        "options": [
+          "Watches TV",
+          "Washes a cup",
+          "Goes to bed",
+          "Cooks lunch"
+        ],
+        "answer": 1,
+        "explanation": "After breakfast the writer washes a cup."
+      }
+    ]
+  },
+  {
+    "id": "a1-05",
+    "level": "A1",
+    "title": "The Park",
+    "topic": "Free time",
+    "wordCount": 61,
+    "text": "On Sundays I go to the park with my friend Omar. The park has tall trees and a small lake. Many children play there.\n\nOmar and I ride our bikes. Then we sit on a green bench and eat ice cream. Omar likes chocolate ice cream. I like strawberry.\n\nWe go home at five o’clock. I feel happy after the park.",
+    "questions": [
+      {
+        "id": "a1-05-q1",
+        "type": "multiple",
+        "prompt": "When do they go to the park?",
+        "options": [
+          "On Mondays",
+          "On Sundays",
+          "Every day",
+          "At night"
+        ],
+        "answer": 1,
+        "explanation": "They go on Sundays."
+      },
+      {
+        "id": "a1-05-q2",
+        "type": "multiple",
+        "prompt": "What does the park have?",
+        "options": [
+          "A shop and a school",
+          "Tall trees and a small lake",
+          "Only cars",
+          "A big house"
+        ],
+        "answer": 1,
+        "explanation": "It has tall trees and a small lake."
+      },
+      {
+        "id": "a1-05-q3",
+        "type": "truefalse",
+        "prompt": "Omar likes strawberry ice cream.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Omar likes chocolate; the writer likes strawberry."
+      },
+      {
+        "id": "a1-05-q4",
+        "type": "multiple",
+        "prompt": "What time do they go home?",
+        "options": [
+          "Three o’clock",
+          "Four o’clock",
+          "Five o’clock",
+          "Six o’clock"
+        ],
+        "answer": 2,
+        "explanation": "They go home at five o’clock."
+      }
+    ]
+  },
+  {
+    "id": "a1-06",
+    "level": "A1",
+    "title": "My Bedroom",
+    "topic": "Home",
+    "wordCount": 65,
+    "text": "My bedroom is small but nice. It has a bed, a desk, and a chair. The walls are light blue.\n\nOn my desk there are books and a lamp. I do my homework there. Next to the bed there is a small table with a clock.\n\nI keep my clothes in a wardrobe. My favourite thing is a photo of my family on the wall.",
+    "questions": [
+      {
+        "id": "a1-06-q1",
+        "type": "multiple",
+        "prompt": "What colour are the walls?",
+        "options": [
+          "Green",
+          "Yellow",
+          "Light blue",
+          "Pink"
+        ],
+        "answer": 2,
+        "explanation": "The walls are light blue."
+      },
+      {
+        "id": "a1-06-q2",
+        "type": "multiple",
+        "prompt": "Where does the writer do homework?",
+        "options": [
+          "On the bed",
+          "At the desk",
+          "In the kitchen",
+          "In the garden"
+        ],
+        "answer": 1,
+        "explanation": "Homework is done at the desk."
+      },
+      {
+        "id": "a1-06-q3",
+        "type": "truefalse",
+        "prompt": "There is a clock next to the bed.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "There is a small table with a clock next to the bed."
+      },
+      {
+        "id": "a1-06-q4",
+        "type": "multiple",
+        "prompt": "What is the writer’s favourite thing?",
+        "options": [
+          "A bike",
+          "A family photo",
+          "A lamp",
+          "A chair"
+        ],
+        "answer": 1,
+        "explanation": "A photo of the family is the favourite thing."
+      }
+    ]
+  },
+  {
+    "id": "a1-07",
+    "level": "A1",
+    "title": "At the Bus Stop",
+    "topic": "Transport",
+    "wordCount": 59,
+    "text": "I wait for the bus every morning. The bus stop is outside my flat. Many people wait there.\n\nThe number 12 bus comes at 7:30. It takes me to the city centre. The ride is twenty minutes.\n\nToday the bus is late. I look at my phone. Then the bus arrives and I find a seat near the window.",
+    "questions": [
+      {
+        "id": "a1-07-q1",
+        "type": "multiple",
+        "prompt": "Which bus does the writer take?",
+        "options": [
+          "Number 10",
+          "Number 12",
+          "Number 20",
+          "Number 30"
+        ],
+        "answer": 1,
+        "explanation": "The number 12 bus comes at 7:30."
+      },
+      {
+        "id": "a1-07-q2",
+        "type": "multiple",
+        "prompt": "How long is the ride?",
+        "options": [
+          "Ten minutes",
+          "Fifteen minutes",
+          "Twenty minutes",
+          "Thirty minutes"
+        ],
+        "answer": 2,
+        "explanation": "The ride is twenty minutes."
+      },
+      {
+        "id": "a1-07-q3",
+        "type": "truefalse",
+        "prompt": "Today the bus is early.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Today the bus is late."
+      },
+      {
+        "id": "a1-07-q4",
+        "type": "multiple",
+        "prompt": "Where does the bus go?",
+        "options": [
+          "To the airport",
+          "To the city centre",
+          "To school only",
+          "To the beach"
+        ],
+        "answer": 1,
+        "explanation": "It takes the writer to the city centre."
+      }
+    ]
+  },
+  {
+    "id": "a1-08",
+    "level": "A1",
+    "title": "Helping Mum",
+    "topic": "Family",
+    "wordCount": 55,
+    "text": "Today I help my mum at home. First we clean the kitchen. I wash the plates and she dries them.\n\nThen we go to the shops. We buy rice, chicken, and bread. Mum pays at the counter. I carry one bag.\n\nIn the evening we cook dinner together. Mum says thank you. I feel proud.",
+    "questions": [
+      {
+        "id": "a1-08-q1",
+        "type": "multiple",
+        "prompt": "What do they clean first?",
+        "options": [
+          "The bedroom",
+          "The kitchen",
+          "The bathroom",
+          "The garden"
+        ],
+        "answer": 1,
+        "explanation": "First they clean the kitchen."
+      },
+      {
+        "id": "a1-08-q2",
+        "type": "multiple",
+        "prompt": "What do they buy?",
+        "options": [
+          "Fish and milk",
+          "Rice, chicken, and bread",
+          "Only fruit",
+          "Books"
+        ],
+        "answer": 1,
+        "explanation": "They buy rice, chicken, and bread."
+      },
+      {
+        "id": "a1-08-q3",
+        "type": "truefalse",
+        "prompt": "The child pays at the counter.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Mum pays at the counter."
+      },
+      {
+        "id": "a1-08-q4",
+        "type": "multiple",
+        "prompt": "How does the child feel?",
+        "options": [
+          "Angry",
+          "Tired only",
+          "Proud",
+          "Hungry"
+        ],
+        "answer": 2,
+        "explanation": "The child feels proud."
+      }
+    ]
+  },
+  {
+    "id": "a1-09",
+    "level": "A1",
+    "title": "Rainy Day",
+    "topic": "Weather",
+    "wordCount": 51,
+    "text": "Today it is raining. The sky is grey. I cannot play outside.\n\nI stay at home and read a book. My sister draws a picture. Our dog sleeps under the table.\n\nIn the afternoon the rain stops. We put on our coats and walk to the bakery. We buy warm bread.",
+    "questions": [
+      {
+        "id": "a1-09-q1",
+        "type": "multiple",
+        "prompt": "What is the weather like?",
+        "options": [
+          "Sunny",
+          "Snowy",
+          "Rainy",
+          "Windy and hot"
+        ],
+        "answer": 2,
+        "explanation": "Today it is raining."
+      },
+      {
+        "id": "a1-09-q2",
+        "type": "multiple",
+        "prompt": "What does the sister do?",
+        "options": [
+          "Reads a book",
+          "Draws a picture",
+          "Cooks soup",
+          "Plays football"
+        ],
+        "answer": 1,
+        "explanation": "The sister draws a picture."
+      },
+      {
+        "id": "a1-09-q3",
+        "type": "truefalse",
+        "prompt": "The dog sleeps on the sofa.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The dog sleeps under the table."
+      },
+      {
+        "id": "a1-09-q4",
+        "type": "multiple",
+        "prompt": "Where do they walk in the afternoon?",
+        "options": [
+          "To school",
+          "To the bakery",
+          "To the park",
+          "To a museum"
+        ],
+        "answer": 1,
+        "explanation": "They walk to the bakery."
+      }
+    ]
+  },
+  {
+    "id": "a1-10",
+    "level": "A1",
+    "title": "My Friend Sara",
+    "topic": "Friends",
+    "wordCount": 53,
+    "text": "Sara is my best friend. She is twelve years old. She lives in the next street.\n\nWe walk to school together. Sara likes science. I like art. At break we sit under a tree and talk.\n\nOn Fridays Sara comes to my house. We play board games. Then her father drives her home.",
+    "questions": [
+      {
+        "id": "a1-10-q1",
+        "type": "multiple",
+        "prompt": "How old is Sara?",
+        "options": [
+          "Ten",
+          "Eleven",
+          "Twelve",
+          "Thirteen"
+        ],
+        "answer": 2,
+        "explanation": "Sara is twelve years old."
+      },
+      {
+        "id": "a1-10-q2",
+        "type": "multiple",
+        "prompt": "What subject does Sara like?",
+        "options": [
+          "Art",
+          "Science",
+          "Music",
+          "History"
+        ],
+        "answer": 1,
+        "explanation": "Sara likes science."
+      },
+      {
+        "id": "a1-10-q3",
+        "type": "truefalse",
+        "prompt": "Sara lives far away in another city.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "She lives in the next street."
+      },
+      {
+        "id": "a1-10-q4",
+        "type": "multiple",
+        "prompt": "What do they do on Fridays?",
+        "options": [
+          "Swim",
+          "Play board games",
+          "Go to the cinema",
+          "Cook dinner"
+        ],
+        "answer": 1,
+        "explanation": "They play board games."
+      }
+    ]
+  },
+  {
+    "id": "a1-11",
+    "level": "A1",
+    "title": "At the Library",
+    "topic": "School life",
+    "wordCount": 57,
+    "text": "After school I go to the library. It is quiet and cool. There are many shelves with books.\n\nI look for a story about animals. A kind librarian helps me. I find a book with pictures of lions.\n\nI sit at a wooden table and read for thirty minutes. Then I borrow the book and go home.",
+    "questions": [
+      {
+        "id": "a1-11-q1",
+        "type": "multiple",
+        "prompt": "When does the writer go to the library?",
+        "options": [
+          "Before school",
+          "After school",
+          "At midnight",
+          "Only on Sundays"
+        ],
+        "answer": 1,
+        "explanation": "After school the writer goes to the library."
+      },
+      {
+        "id": "a1-11-q2",
+        "type": "multiple",
+        "prompt": "What kind of story does the writer want?",
+        "options": [
+          "A story about cars",
+          "A story about animals",
+          "A cookbook",
+          "A dictionary"
+        ],
+        "answer": 1,
+        "explanation": "A story about animals."
+      },
+      {
+        "id": "a1-11-q3",
+        "type": "truefalse",
+        "prompt": "Nobody helps the writer.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "A kind librarian helps."
+      },
+      {
+        "id": "a1-11-q4",
+        "type": "multiple",
+        "prompt": "How long does the writer read?",
+        "options": [
+          "Ten minutes",
+          "Twenty minutes",
+          "Thirty minutes",
+          "One hour"
+        ],
+        "answer": 2,
+        "explanation": "The writer reads for thirty minutes."
+      }
+    ]
+  },
+  {
+    "id": "a1-12",
+    "level": "A1",
+    "title": "Grandpa’s Garden",
+    "topic": "Family",
+    "wordCount": 50,
+    "text": "My grandpa has a small garden. He grows carrots, lettuce, and strawberries. I visit him on Saturdays.\n\nWe water the plants together. The strawberries are sweet. Grandpa gives me a basket to carry.\n\nAfter garden work we drink tea. Grandpa tells me stories about his village. I love those Saturdays.",
+    "questions": [
+      {
+        "id": "a1-12-q1",
+        "type": "multiple",
+        "prompt": "What does Grandpa grow?",
+        "options": [
+          "Only flowers",
+          "Carrots, lettuce, and strawberries",
+          "Only trees",
+          "Potatoes only"
+        ],
+        "answer": 1,
+        "explanation": "He grows carrots, lettuce, and strawberries."
+      },
+      {
+        "id": "a1-12-q2",
+        "type": "multiple",
+        "prompt": "When does the writer visit?",
+        "options": [
+          "On Mondays",
+          "On Saturdays",
+          "Every evening",
+          "On Fridays"
+        ],
+        "answer": 1,
+        "explanation": "On Saturdays."
+      },
+      {
+        "id": "a1-12-q3",
+        "type": "truefalse",
+        "prompt": "After garden work they drink coffee.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "They drink tea."
+      },
+      {
+        "id": "a1-12-q4",
+        "type": "multiple",
+        "prompt": "What does Grandpa talk about?",
+        "options": [
+          "Television",
+          "His village",
+          "Football",
+          "Shopping"
+        ],
+        "answer": 1,
+        "explanation": "Stories about his village."
+      }
+    ]
+  },
+  {
+    "id": "a1-13",
+    "level": "A1",
+    "title": "Going to the Doctor",
+    "topic": "Health",
+    "wordCount": 57,
+    "text": "Today I feel ill. My throat hurts and I am hot. Mum takes me to the doctor.\n\nThe doctor is friendly. She looks in my mouth and listens to my chest. She says I have a cold.\n\nShe gives Mum some medicine. At home I rest in bed and drink water. Tomorrow I hope I feel better.",
+    "questions": [
+      {
+        "id": "a1-13-q1",
+        "type": "multiple",
+        "prompt": "Why does the writer see a doctor?",
+        "options": [
+          "For a broken arm",
+          "Because of a cold",
+          "For new glasses",
+          "For a tooth"
+        ],
+        "answer": 1,
+        "explanation": "The doctor says it is a cold."
+      },
+      {
+        "id": "a1-13-q2",
+        "type": "multiple",
+        "prompt": "Who takes the writer to the doctor?",
+        "options": [
+          "Dad",
+          "Mum",
+          "A teacher",
+          "A friend"
+        ],
+        "answer": 1,
+        "explanation": "Mum takes the writer."
+      },
+      {
+        "id": "a1-13-q3",
+        "type": "truefalse",
+        "prompt": "The doctor is unfriendly.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The doctor is friendly."
+      },
+      {
+        "id": "a1-13-q4",
+        "type": "multiple",
+        "prompt": "What does the writer do at home?",
+        "options": [
+          "Plays football",
+          "Rests and drinks water",
+          "Goes shopping",
+          "Cooks dinner"
+        ],
+        "answer": 1,
+        "explanation": "Rest in bed and drink water."
+      }
+    ]
+  },
+  {
+    "id": "a1-14",
+    "level": "A1",
+    "title": "New Shoes",
+    "topic": "Shopping",
+    "wordCount": 61,
+    "text": "I need new shoes for school. Dad and I go to a shoe shop in town. There are many boxes on the shelves.\n\nI try on black shoes and brown shoes. The black shoes feel good. Dad buys them for me.\n\nThe shop assistant puts the shoes in a bag. I say thank you. On the way home I feel excited.",
+    "questions": [
+      {
+        "id": "a1-14-q1",
+        "type": "multiple",
+        "prompt": "Why does the writer need shoes?",
+        "options": [
+          "For a party",
+          "For school",
+          "For running only",
+          "For the beach"
+        ],
+        "answer": 1,
+        "explanation": "New shoes for school."
+      },
+      {
+        "id": "a1-14-q2",
+        "type": "multiple",
+        "prompt": "Which shoes does the writer buy?",
+        "options": [
+          "Brown shoes",
+          "Black shoes",
+          "Red shoes",
+          "White shoes"
+        ],
+        "answer": 1,
+        "explanation": "The black shoes feel good and Dad buys them."
+      },
+      {
+        "id": "a1-14-q3",
+        "type": "truefalse",
+        "prompt": "Mum goes to the shoe shop.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Dad goes with the writer."
+      },
+      {
+        "id": "a1-14-q4",
+        "type": "multiple",
+        "prompt": "How does the writer feel on the way home?",
+        "options": [
+          "Bored",
+          "Angry",
+          "Excited",
+          "Hungry"
+        ],
+        "answer": 2,
+        "explanation": "Excited."
+      }
+    ]
+  },
+  {
+    "id": "a1-15",
+    "level": "A1",
+    "title": "The Birthday Party",
+    "topic": "Celebrations",
+    "wordCount": 50,
+    "text": "Today is my birthday. I am nine years old. Mum makes a chocolate cake.\n\nMy friends come at four o’clock. We play games in the living room. Then we eat cake and open presents.\n\nMy favourite present is a red kite. After the party I help Mum clean the table.",
+    "questions": [
+      {
+        "id": "a1-15-q1",
+        "type": "multiple",
+        "prompt": "How old is the writer?",
+        "options": [
+          "Eight",
+          "Nine",
+          "Ten",
+          "Eleven"
+        ],
+        "answer": 1,
+        "explanation": "Nine years old."
+      },
+      {
+        "id": "a1-15-q2",
+        "type": "multiple",
+        "prompt": "What kind of cake does Mum make?",
+        "options": [
+          "Fruit cake",
+          "Chocolate cake",
+          "Cheese cake",
+          "No cake"
+        ],
+        "answer": 1,
+        "explanation": "A chocolate cake."
+      },
+      {
+        "id": "a1-15-q3",
+        "type": "truefalse",
+        "prompt": "Friends come at six o’clock.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "They come at four o’clock."
+      },
+      {
+        "id": "a1-15-q4",
+        "type": "multiple",
+        "prompt": "What is the favourite present?",
+        "options": [
+          "A book",
+          "A red kite",
+          "A ball",
+          "A bike"
+        ],
+        "answer": 1,
+        "explanation": "A red kite."
+      }
+    ]
+  },
+  {
+    "id": "a1-16",
+    "level": "A1",
+    "title": "At the Zoo",
+    "topic": "Animals",
+    "wordCount": 56,
+    "text": "On Saturday our class visits the zoo. We see elephants, monkeys, and penguins. The elephants are very big.\n\nMy friend Lara likes the monkeys because they climb trees. I like the penguins. They walk in a funny way.\n\nWe eat sandwiches near the lake. Then our teacher takes a group photo. It is a fun day.",
+    "questions": [
+      {
+        "id": "a1-16-q1",
+        "type": "multiple",
+        "prompt": "Who visits the zoo?",
+        "options": [
+          "Only parents",
+          "The class",
+          "Two friends only",
+          "Grandparents"
+        ],
+        "answer": 1,
+        "explanation": "The class visits the zoo."
+      },
+      {
+        "id": "a1-16-q2",
+        "type": "multiple",
+        "prompt": "Why does Lara like the monkeys?",
+        "options": [
+          "They swim",
+          "They climb trees",
+          "They are quiet",
+          "They eat cake"
+        ],
+        "answer": 1,
+        "explanation": "Because they climb trees."
+      },
+      {
+        "id": "a1-16-q3",
+        "type": "truefalse",
+        "prompt": "The writer likes the elephants most.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The writer likes the penguins."
+      },
+      {
+        "id": "a1-16-q4",
+        "type": "multiple",
+        "prompt": "What do they eat near the lake?",
+        "options": [
+          "Pizza",
+          "Sandwiches",
+          "Ice cream only",
+          "Soup"
+        ],
+        "answer": 1,
+        "explanation": "Sandwiches."
+      }
+    ]
+  },
+  {
+    "id": "a1-17",
+    "level": "A1",
+    "title": "Learning to Swim",
+    "topic": "Sports",
+    "wordCount": 54,
+    "text": "Every Tuesday I go to the swimming pool. My teacher is Miss Nora. She is patient and kind.\n\nFirst we practise kicking our legs. Then we learn to float. I am a little afraid of deep water.\n\nLast week I swam five metres alone. Miss Nora clapped. Now I want to swim ten metres.",
+    "questions": [
+      {
+        "id": "a1-17-q1",
+        "type": "multiple",
+        "prompt": "When does the writer swim?",
+        "options": [
+          "Every Monday",
+          "Every Tuesday",
+          "Every Friday",
+          "Every Sunday"
+        ],
+        "answer": 1,
+        "explanation": "Every Tuesday."
+      },
+      {
+        "id": "a1-17-q2",
+        "type": "multiple",
+        "prompt": "Who is the teacher?",
+        "options": [
+          "Mr Sam",
+          "Miss Nora",
+          "Mrs Ana",
+          "Coach Leo"
+        ],
+        "answer": 1,
+        "explanation": "Miss Nora."
+      },
+      {
+        "id": "a1-17-q3",
+        "type": "truefalse",
+        "prompt": "The writer loves deep water.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "A little afraid of deep water."
+      },
+      {
+        "id": "a1-17-q4",
+        "type": "multiple",
+        "prompt": "How far did the writer swim alone last week?",
+        "options": [
+          "Two metres",
+          "Five metres",
+          "Ten metres",
+          "Twenty metres"
+        ],
+        "answer": 1,
+        "explanation": "Five metres."
+      }
+    ]
+  },
+  {
+    "id": "a1-18",
+    "level": "A1",
+    "title": "A Letter to Grandma",
+    "topic": "Family",
+    "wordCount": 54,
+    "text": "Dear Grandma, thank you for my new scarf. It is soft and green. I wear it to school when it is cold.\n\nSchool is good. I have a new friend named Tom. We sit together in maths class.\n\nPlease visit us soon. I want to show you my drawing of a horse. Love, Maya",
+    "questions": [
+      {
+        "id": "a1-18-q1",
+        "type": "multiple",
+        "prompt": "What did Grandma give Maya?",
+        "options": [
+          "A book",
+          "A scarf",
+          "A horse",
+          "A bike"
+        ],
+        "answer": 1,
+        "explanation": "A new scarf."
+      },
+      {
+        "id": "a1-18-q2",
+        "type": "multiple",
+        "prompt": "What colour is the scarf?",
+        "options": [
+          "Blue",
+          "Green",
+          "Red",
+          "Yellow"
+        ],
+        "answer": 1,
+        "explanation": "It is soft and green."
+      },
+      {
+        "id": "a1-18-q3",
+        "type": "truefalse",
+        "prompt": "Tom is Maya’s teacher.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Tom is a new friend."
+      },
+      {
+        "id": "a1-18-q4",
+        "type": "multiple",
+        "prompt": "What does Maya want to show Grandma?",
+        "options": [
+          "A cake",
+          "A drawing of a horse",
+          "A scarf shop",
+          "A maths test"
+        ],
+        "answer": 1,
+        "explanation": "A drawing of a horse."
+      }
+    ]
+  },
+  {
+    "id": "a1-19",
+    "level": "A1",
+    "title": "Evening Routine",
+    "topic": "Daily life",
+    "wordCount": 61,
+    "text": "In the evening I come home at six. I take off my shoes and wash my hands. Then I do my homework at my desk.\n\nAt seven we eat dinner. Tonight we have fish and rice. After dinner I help wash the dishes.\n\nAt eight I read a short story. Then I brush my teeth and go to bed at nine.",
+    "questions": [
+      {
+        "id": "a1-19-q1",
+        "type": "multiple",
+        "prompt": "What time does the writer come home?",
+        "options": [
+          "Five",
+          "Six",
+          "Seven",
+          "Eight"
+        ],
+        "answer": 1,
+        "explanation": "At six."
+      },
+      {
+        "id": "a1-19-q2",
+        "type": "multiple",
+        "prompt": "What is dinner tonight?",
+        "options": [
+          "Pizza",
+          "Fish and rice",
+          "Soup only",
+          "Eggs"
+        ],
+        "answer": 1,
+        "explanation": "Fish and rice."
+      },
+      {
+        "id": "a1-19-q3",
+        "type": "truefalse",
+        "prompt": "The writer goes to bed at eight.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Bed at nine; reading at eight."
+      },
+      {
+        "id": "a1-19-q4",
+        "type": "multiple",
+        "prompt": "What happens after dinner?",
+        "options": [
+          "Homework starts",
+          "Dishes are washed",
+          "The writer goes to the park",
+          "Breakfast"
+        ],
+        "answer": 1,
+        "explanation": "Help wash the dishes."
+      }
+    ]
+  },
+  {
+    "id": "a1-20",
+    "level": "A1",
+    "title": "The New Neighbour",
+    "topic": "Community",
+    "wordCount": 57,
+    "text": "A new family moves into the house next door. There is a girl my age. Her name is Hana.\n\nOn Monday Hana knocks on our door. She asks about the school bus. Mum shows her the bus stop.\n\nOn Tuesday Hana and I walk to school together. She smiles a lot. I think we can be friends.",
+    "questions": [
+      {
+        "id": "a1-20-q1",
+        "type": "multiple",
+        "prompt": "Who is Hana?",
+        "options": [
+          "A teacher",
+          "A new neighbour",
+          "A bus driver",
+          "An aunt"
+        ],
+        "answer": 1,
+        "explanation": "A girl from the new family next door."
+      },
+      {
+        "id": "a1-20-q2",
+        "type": "multiple",
+        "prompt": "What does Hana ask about?",
+        "options": [
+          "The market",
+          "The school bus",
+          "A football match",
+          "Homework"
+        ],
+        "answer": 1,
+        "explanation": "About the school bus."
+      },
+      {
+        "id": "a1-20-q3",
+        "type": "truefalse",
+        "prompt": "Mum shows Hana the bus stop.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Yes, Mum shows her the bus stop."
+      },
+      {
+        "id": "a1-20-q4",
+        "type": "multiple",
+        "prompt": "What do they do on Tuesday?",
+        "options": [
+          "Stay home",
+          "Walk to school together",
+          "Go shopping",
+          "Visit Grandma"
+        ],
+        "answer": 1,
+        "explanation": "Walk to school together."
+      }
+    ]
+  },
+  {
+    "id": "a1-21",
+    "level": "A1",
+    "title": "Making a Sandwich",
+    "topic": "Food",
+    "wordCount": 55,
+    "text": "I am hungry after school. I make a cheese sandwich in the kitchen. First I take two pieces of bread.\n\nI put butter and cheese on the bread. Then I add tomato. I cut the sandwich in half.\n\nI eat it with a glass of milk. It tastes good. Cooking simple food makes me happy.",
+    "questions": [
+      {
+        "id": "a1-21-q1",
+        "type": "multiple",
+        "prompt": "When does the writer make a sandwich?",
+        "options": [
+          "Before school",
+          "After school",
+          "At midnight",
+          "At breakfast time only"
+        ],
+        "answer": 1,
+        "explanation": "After school."
+      },
+      {
+        "id": "a1-21-q2",
+        "type": "multiple",
+        "prompt": "What is in the sandwich?",
+        "options": [
+          "Fish",
+          "Cheese and tomato",
+          "Only jam",
+          "Chicken and rice"
+        ],
+        "answer": 1,
+        "explanation": "Butter, cheese, and tomato."
+      },
+      {
+        "id": "a1-21-q3",
+        "type": "truefalse",
+        "prompt": "The writer drinks orange juice with the sandwich.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "A glass of milk."
+      },
+      {
+        "id": "a1-21-q4",
+        "type": "multiple",
+        "prompt": "How does the writer feel?",
+        "options": [
+          "Sad",
+          "Angry",
+          "Happy",
+          "Bored"
+        ],
+        "answer": 2,
+        "explanation": "Making simple food makes the writer happy."
+      }
+    ]
+  },
+  {
+    "id": "a1-22",
+    "level": "A1",
+    "title": "Lost Key",
+    "topic": "Daily life",
+    "wordCount": 56,
+    "text": "This morning I cannot find my house key. I look in my bag. It is not there.\n\nMum helps me look under the sofa and on the table. Then my sister finds the key in my jacket pocket.\n\nI laugh and say sorry. Next time I will put the key in the same place every day.",
+    "questions": [
+      {
+        "id": "a1-22-q1",
+        "type": "multiple",
+        "prompt": "What is lost?",
+        "options": [
+          "A phone",
+          "A house key",
+          "A book",
+          "A jacket"
+        ],
+        "answer": 1,
+        "explanation": "The house key."
+      },
+      {
+        "id": "a1-22-q2",
+        "type": "multiple",
+        "prompt": "Who finds the key?",
+        "options": [
+          "Mum",
+          "Dad",
+          "The sister",
+          "A neighbour"
+        ],
+        "answer": 2,
+        "explanation": "The sister finds it."
+      },
+      {
+        "id": "a1-22-q3",
+        "type": "truefalse",
+        "prompt": "The key is in the bag.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "It is in the jacket pocket."
+      },
+      {
+        "id": "a1-22-q4",
+        "type": "multiple",
+        "prompt": "What will the writer do next time?",
+        "options": [
+          "Buy a new key",
+          "Put the key in the same place",
+          "Never use a key",
+          "Ask the teacher"
+        ],
+        "answer": 1,
+        "explanation": "Put the key in the same place every day."
+      }
+    ]
+  }
+]

@@ -12,7 +12,7 @@ export function Home() {
           <p className="eyebrow">Reading comprehension</p>
           <h1 className="home-brand">Lumina</h1>
           <p className="home-lead">
-            Clear practice for every CEFR level — from first facts at A1 to nuance at C1.
+            Clear practice for every CEFR level — over 20 passages each, from first facts at A1 to nuance at C1.
           </p>
           <div className="home-actions">
             <Link to="/levels" className="btn btn-primary">
