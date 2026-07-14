@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "b1-01",
+    "level": "B1",
+    "title": "Working From Home",
+    "topic": "Remote work",
+    "wordCount": 185,
+    "text": "When Lena's company allowed employees to work from home three days a week, she felt relieved. She no longer had to spend an hour on a crowded train each morning. Instead, she could start the day with a short walk, make coffee, and open her laptop at a small desk by the window.\n\nAt first, working from home seemed easy. Lena finished reports faster because the apartment was quiet. However, she soon noticed new problems. Without clear breaks, she answered messages during lunch and kept checking her email after dinner. Some colleagues also felt lonely because they missed quick conversations in the office.\n\nTo make remote work healthier, the team agreed on simple habits. Everyone wrote a short plan in the morning and turned off notifications during focused work. They also held a fifteen-minute video check-in every afternoon, so people could ask questions before small issues became larger.\n\nNow Lena enjoys the balance. She still visits the office for meetings and team lunches, but at home she works calmly and saves time. She believes remote work succeeds when people trust each other and communicate regularly.",
+    "questions": [
+      {
+        "id": "b1-01-q1",
+        "type": "multiple",
+        "prompt": "Why did Lena feel relieved when remote work began?",
+        "options": [
+          "She could avoid a long train journey on some days",
+          "She never had to attend meetings again",
+          "Her company gave her a new apartment",
+          "Her colleagues stopped sending messages"
+        ],
+        "answer": 0,
+        "explanation": "The text says Lena no longer had to spend an hour on a crowded train each morning."
+      },
+      {
+        "id": "b1-01-q2",
+        "type": "multiple",
+        "prompt": "What problem did Lena notice after some time?",
+        "options": [
+          "Her apartment became too noisy",
+          "She answered messages during lunch and after dinner",
+          "She forgot how to write reports",
+          "The internet stopped working every day"
+        ],
+        "answer": 1,
+        "explanation": "She noticed that without clear breaks, she worked during lunch and checked email after dinner."
+      },
+      {
+        "id": "b1-01-q3",
+        "type": "truefalse",
+        "prompt": "The team has a short video check-in every afternoon.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The team holds a fifteen-minute video check-in every afternoon."
+      },
+      {
+        "id": "b1-01-q4",
+        "type": "multiple",
+        "prompt": "According to Lena, what helps remote work succeed?",
+        "options": [
+          "Longer lunch breaks and fewer plans",
+          "Trust and regular communication",
+          "Working late every evening",
+          "Avoiding all office visits"
+        ],
+        "answer": 1,
+        "explanation": "Lena believes remote work succeeds when people trust each other and communicate regularly."
+      }
+    ]
+  },
+  {
+    "id": "b1-02",
+    "level": "B1",
+    "title": "A Town Without Single-Use Plastic",
+    "topic": "Plastic reduction",
+    "wordCount": 186,
+    "text": "Port Ellen is a small town by the sea, and for years plastic cups and bags often blew across its beach. A group of secondary school students decided that cleaning the shore once a month was not enough. They wanted to stop the rubbish before it arrived.\n\nTheir teacher helped them design a step-by-step programme. First, the students counted plastic items in local shops and cafes. Next, they asked owners which single-use products were easiest to replace. Most businesses agreed that paper bags, refillable water bottles, and washable cups were possible changes.\n\nThe students did not blame anyone. Instead, they created posters, visited community meetings, and offered a window sticker to shops that joined the programme. One cafe tried reusable cups for a week and discovered that customers liked the idea. Soon other businesses followed.\n\nAfter six months, Port Ellen had fewer plastic bags on the beach and more refill points around town. The students know the work is not finished, but their careful plan changed local habits. They learned that a small town can make progress when people take one clear step at a time.",
+    "questions": [
+      {
+        "id": "b1-02-q1",
+        "type": "multiple",
+        "prompt": "Why did the students want a new plan?",
+        "options": [
+          "They thought monthly beach cleaning was not enough",
+          "They wanted to close local cafes",
+          "They needed money for a school trip",
+          "They planned to build a new beach"
+        ],
+        "answer": 0,
+        "explanation": "They decided cleaning the shore once a month was not enough and wanted to stop rubbish before it arrived."
+      },
+      {
+        "id": "b1-02-q2",
+        "type": "multiple",
+        "prompt": "What was the first step in the students' programme?",
+        "options": [
+          "Selling reusable cups",
+          "Counting plastic items in shops and cafes",
+          "Building refill points",
+          "Painting signs on the beach"
+        ],
+        "answer": 1,
+        "explanation": "First, the students counted plastic items in local shops and cafes."
+      },
+      {
+        "id": "b1-02-q3",
+        "type": "multiple",
+        "prompt": "What did shops receive if they joined the programme?",
+        "options": [
+          "A free washing machine",
+          "A new cafe owner",
+          "A window sticker",
+          "A monthly newspaper"
+        ],
+        "answer": 2,
+        "explanation": "The students offered a window sticker to shops that joined the programme."
+      },
+      {
+        "id": "b1-02-q4",
+        "type": "truefalse",
+        "prompt": "After six months, there were more refill points around Port Ellen.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The text says there were more refill points around town after six months."
+      }
+    ]
+  },
+  {
+    "id": "b1-03",
+    "level": "B1",
+    "title": "The Lunch Club",
+    "topic": "Healthy eating",
+    "wordCount": 184,
+    "text": "At Greenbridge School, many students used to buy chips or sweet snacks at lunchtime. The food was quick, but teachers noticed that some students felt tired during afternoon lessons. A group of parents suggested starting a lunch club where students could learn to prepare simple, healthier meals.\n\nThe club meets every Thursday in the school kitchen. Students work in teams of four and choose recipes that can be made in thirty minutes. So far, they have prepared vegetable wraps, chicken soup, fruit yoghurt, and rice bowls. The ingredients are not expensive because the school buys them from a market nearby.\n\nNo one is forced to join, and the club is not about perfect diets. The cook, Mr Patel, explains how small choices can make a difference. For example, students learn to add salad to a sandwich or drink water instead of a fizzy drink.\n\nAfter two months, the cafeteria began selling two of the club's recipes. Students are proud when their friends choose them. The club has also become a social place, where quieter students can talk while chopping vegetables or setting the tables.",
+    "questions": [
+      {
+        "id": "b1-03-q1",
+        "type": "truefalse",
+        "prompt": "The lunch club meets every Thursday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The text says the club meets every Thursday in the school kitchen."
+      },
+      {
+        "id": "b1-03-q2",
+        "type": "multiple",
+        "prompt": "Why did parents suggest the lunch club?",
+        "options": [
+          "Students wanted longer holidays",
+          "Some students felt tired after eating quick snacks",
+          "The school kitchen was going to close",
+          "Teachers needed help marking homework"
+        ],
+        "answer": 1,
+        "explanation": "Teachers noticed students felt tired, so parents suggested a club for healthier meals."
+      },
+      {
+        "id": "b1-03-q3",
+        "type": "multiple",
+        "prompt": "How does the school keep ingredients affordable?",
+        "options": [
+          "It grows all food in the playground",
+          "It buys them from a nearby market",
+          "It asks students to bring everything",
+          "It only uses canned food"
+        ],
+        "answer": 1,
+        "explanation": "The ingredients are not expensive because the school buys them from a nearby market."
+      },
+      {
+        "id": "b1-03-q4",
+        "type": "multiple",
+        "prompt": "What happened after two months?",
+        "options": [
+          "The cafeteria sold two club recipes",
+          "The club stopped meeting",
+          "Mr Patel opened a restaurant",
+          "Students stopped eating lunch"
+        ],
+        "answer": 0,
+        "explanation": "After two months, the cafeteria began selling two of the club's recipes."
+      }
+    ]
+  },
+  {
+    "id": "b1-04",
+    "level": "B1",
+    "title": "A Train Journey North",
+    "topic": "Rail travel",
+    "wordCount": 182,
+    "text": "Omar had always travelled by car, so his first long train journey felt like an adventure. He was going north to visit his aunt in a city famous for its old castle. His parents helped him book a ticket online and showed him how to read the departure board.\n\nAt the station, Omar arrived early because he did not want to miss the train. He bought a sandwich, checked the platform number twice, and kept his ticket on his phone. When the train arrived, a member of staff helped passengers find the correct carriage.\n\nDuring the journey, Omar watched the landscape change from busy streets to green fields and then to low hills. He liked being able to walk to the cafe carriage and use the table for his book. There was a short delay because of heavy rain, but the announcement explained the problem clearly.\n\nWhen Omar reached the northern city, his aunt was waiting near the exit. He felt more confident than before. He realised that travelling by train can be comfortable if you prepare carefully and listen for information.",
+    "questions": [
+      {
+        "id": "b1-04-q1",
+        "type": "multiple",
+        "prompt": "Where was Omar going?",
+        "options": [
+          "To visit his aunt in a northern city",
+          "To start a new job by the sea",
+          "To meet friends at the airport",
+          "To study in another country"
+        ],
+        "answer": 0,
+        "explanation": "Omar was going north to visit his aunt in a city with an old castle."
+      },
+      {
+        "id": "b1-04-q2",
+        "type": "truefalse",
+        "prompt": "Omar arrived at the station early.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "He arrived early because he did not want to miss the train."
+      },
+      {
+        "id": "b1-04-q3",
+        "type": "multiple",
+        "prompt": "What caused a short delay?",
+        "options": [
+          "A broken ticket machine",
+          "Heavy rain",
+          "A missing driver",
+          "Too many passengers"
+        ],
+        "answer": 1,
+        "explanation": "There was a short delay because of heavy rain."
+      },
+      {
+        "id": "b1-04-q4",
+        "type": "multiple",
+        "prompt": "What did Omar learn about train travel?",
+        "options": [
+          "It is always faster than driving",
+          "It is impossible without paper tickets",
+          "It can be comfortable with careful preparation",
+          "It should be avoided in rainy weather"
+        ],
+        "answer": 2,
+        "explanation": "He realised train travel can be comfortable if you prepare carefully and listen for information."
+      }
+    ]
+  },
+  {
+    "id": "b1-05",
+    "level": "B1",
+    "title": "The Phone-Free Evening",
+    "topic": "Digital habits",
+    "wordCount": 183,
+    "text": "Sofia liked her smartphone, but she noticed that it often controlled her evenings. After dinner, she planned to answer one message, then suddenly an hour disappeared. She felt annoyed when she went to bed late without reading, drawing, or speaking properly with her family.\n\nOne Sunday, Sofia suggested a phone-free evening at home. From seven o'clock until ten, everyone would leave their phones in a basket near the front door. Her brother laughed at first, but he agreed because the rule included their parents too.\n\nThe first half hour was strange. Sofia reached for her pocket several times before remembering that her phone was not there. Then the family started a card game. Later, her father made popcorn, and her mother told a funny story about her first job in a bakery.\n\nBy ten o'clock, nobody was in a hurry to collect their phones. Sofia still used her device the next day, but she felt less worried about missing messages. The family decided to repeat the phone-free evening every Sunday, not as a punishment, but as a chance to enjoy quieter time together.",
+    "questions": [
+      {
+        "id": "b1-05-q1",
+        "type": "multiple",
+        "prompt": "What problem did Sofia notice?",
+        "options": [
+          "Her phone battery always failed",
+          "Her smartphone often took too much of her evening",
+          "Her family refused to send messages",
+          "She could not find any books"
+        ],
+        "answer": 1,
+        "explanation": "Sofia planned to answer one message, but an hour often disappeared."
+      },
+      {
+        "id": "b1-05-q2",
+        "type": "multiple",
+        "prompt": "Where did the family put their phones?",
+        "options": [
+          "Under the kitchen table",
+          "In a basket near the front door",
+          "Inside Sofia's school bag",
+          "On a shelf in the bedroom"
+        ],
+        "answer": 1,
+        "explanation": "They left their phones in a basket near the front door."
+      },
+      {
+        "id": "b1-05-q3",
+        "type": "multiple",
+        "prompt": "What did the family do during the evening?",
+        "options": [
+          "They watched online videos",
+          "They played a card game and shared stories",
+          "They cleaned the whole house",
+          "They went shopping for a new phone"
+        ],
+        "answer": 1,
+        "explanation": "They started a card game, made popcorn, and Sofia's mother told a story."
+      },
+      {
+        "id": "b1-05-q4",
+        "type": "truefalse",
+        "prompt": "The family decided to repeat the phone-free evening every Sunday.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The final paragraph says they decided to repeat it every Sunday."
+      }
+    ]
+  },
+  {
+    "id": "b1-06",
+    "level": "B1",
+    "title": "Learning After Forty",
+    "topic": "Adult education",
+    "wordCount": 181,
+    "text": "When Marek turned forty-three, he decided to return to the classroom. He worked as a mechanic and was good at repairing engines, but he wanted to improve his English because many new manuals were not translated. At first, he felt nervous about studying with younger people.\n\nThe evening course met twice a week at the local college. The teacher used practical tasks, such as reading instructions, writing short emails, and explaining a problem to a customer. Marek discovered that his work experience helped him understand new vocabulary quickly.\n\nNot everything was easy. After a long day at the garage, he sometimes wanted to stay home. To keep going, he studied for twenty minutes during his lunch break and listened to English podcasts on the bus. His classmates also shared notes when someone missed a lesson.\n\nBy the end of the term, Marek could read simple technical articles without a dictionary. He was proud, but the biggest change was his confidence. He realised that adults do not need to learn perfectly; they need patience, useful goals, and regular practice in real situations.",
+    "questions": [
+      {
+        "id": "b1-06-q1",
+        "type": "multiple",
+        "prompt": "Why did Marek want to improve his English?",
+        "options": [
+          "He planned to become an English teacher",
+          "Many new manuals were not translated",
+          "His garage moved to another country",
+          "He wanted to stop repairing engines"
+        ],
+        "answer": 1,
+        "explanation": "He wanted better English because many new manuals were not translated."
+      },
+      {
+        "id": "b1-06-q2",
+        "type": "multiple",
+        "prompt": "How often did the evening course meet?",
+        "options": [
+          "Every morning",
+          "Once a month",
+          "Twice a week",
+          "Only at weekends"
+        ],
+        "answer": 2,
+        "explanation": "The course met twice a week at the local college."
+      },
+      {
+        "id": "b1-06-q3",
+        "type": "truefalse",
+        "prompt": "Marek studied during his lunch break to help himself continue.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "He studied for twenty minutes during his lunch break."
+      },
+      {
+        "id": "b1-06-q4",
+        "type": "multiple",
+        "prompt": "What was the biggest change for Marek?",
+        "options": [
+          "His confidence improved",
+          "He bought a new bus",
+          "He became the college teacher",
+          "His classmates stopped helping"
+        ],
+        "answer": 0,
+        "explanation": "The text says the biggest change was his confidence."
+      }
+    ]
+  },
+  {
+    "id": "b1-07",
+    "level": "B1",
+    "title": "The Community Run",
+    "topic": "Local sports",
+    "wordCount": 180,
+    "text": "Every spring, the town of Bellford holds a five-kilometre community run through the park. Some people race seriously, but most join for fun or to raise money for local projects. This year, the money will help repair the children's playground near the river.\n\nNina had never run five kilometres before. She usually played tennis, so running without stopping felt difficult. Six weeks before the event, she followed a simple training plan. On Mondays she walked and ran for short periods, and on Saturdays she practised with a group from her street.\n\nThe day of the run was bright and windy. Volunteers gave water to runners and showed families where to stand safely. Nina started slowly because her neighbour advised her not to waste energy in the first kilometre. Near the end, children from the nearby primary school cheered loudly.\n\nNina crossed the finish line tired but smiling. Her time was not fast, yet she felt proud because she had reached her goal. The event also raised enough money to buy new swings, proving that sport can bring a community together.",
+    "questions": [
+      {
+        "id": "b1-07-q1",
+        "type": "multiple",
+        "prompt": "What will this year's run help repair?",
+        "options": [
+          "The town hall roof",
+          "The children's playground near the river",
+          "The tennis club car park",
+          "The school library"
+        ],
+        "answer": 1,
+        "explanation": "The money will help repair the children's playground near the river."
+      },
+      {
+        "id": "b1-07-q2",
+        "type": "multiple",
+        "prompt": "How long did Nina train before the event?",
+        "options": [
+          "Two days",
+          "Three months",
+          "Six weeks",
+          "One year"
+        ],
+        "answer": 2,
+        "explanation": "She followed a training plan six weeks before the event."
+      },
+      {
+        "id": "b1-07-q3",
+        "type": "multiple",
+        "prompt": "Why did Nina start slowly?",
+        "options": [
+          "She wanted to save energy",
+          "She could not find the start line",
+          "Her shoes were broken",
+          "The volunteers told everyone to walk"
+        ],
+        "answer": 0,
+        "explanation": "Her neighbour advised her not to waste energy in the first kilometre."
+      },
+      {
+        "id": "b1-07-q4",
+        "type": "truefalse",
+        "prompt": "Nina crossed the finish line feeling proud.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "She felt proud because she had reached her goal."
+      }
+    ]
+  },
+  {
+    "id": "b1-08",
+    "level": "B1",
+    "title": "Music in the Museum",
+    "topic": "Cultural events",
+    "wordCount": 181,
+    "text": "The city museum was usually quiet on Friday evenings, so the director tried a new idea. Once a month, local musicians would perform among the exhibitions. Visitors could listen to music, look at paintings, and learn about history in a relaxed way.\n\nThe first event featured a young string quartet from the music college. Their stage was not a stage at all, but an open space beside a collection of old photographs. Before each piece, one musician explained why they had chosen it and how it connected to the pictures on the wall.\n\nSome regular visitors worried that music would disturb the museum. However, the sound was gentle, and staff limited the number of tickets. Families sat on folding chairs, while others stood quietly at the back. During the break, people asked questions about both the instruments and the photographs.\n\nBy the end of the evening, the museum felt warmer and more alive. The director plans to invite a jazz group next month. She hopes the concerts will attract people who think museums are only for school trips or rainy afternoons.",
+    "questions": [
+      {
+        "id": "b1-08-q1",
+        "type": "truefalse",
+        "prompt": "The museum plans to hold music events once a month.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The director's idea was for local musicians to perform once a month."
+      },
+      {
+        "id": "b1-08-q2",
+        "type": "multiple",
+        "prompt": "Where did the quartet perform?",
+        "options": [
+          "Beside old photographs",
+          "Outside the museum entrance",
+          "In the museum cafe",
+          "On a large theatre stage"
+        ],
+        "answer": 0,
+        "explanation": "They performed in an open space beside a collection of old photographs."
+      },
+      {
+        "id": "b1-08-q3",
+        "type": "multiple",
+        "prompt": "Why did some regular visitors worry?",
+        "options": [
+          "They thought tickets were too cheap",
+          "They feared music would disturb the museum",
+          "They disliked old photographs",
+          "They wanted a sports event instead"
+        ],
+        "answer": 1,
+        "explanation": "Some regular visitors worried that music would disturb the museum."
+      },
+      {
+        "id": "b1-08-q4",
+        "type": "multiple",
+        "prompt": "Who does the director hope to attract?",
+        "options": [
+          "Only professional musicians",
+          "People who think museums are only for limited occasions",
+          "Visitors who want to buy instruments",
+          "Students taking final exams"
+        ],
+        "answer": 1,
+        "explanation": "She hopes to attract people who think museums are only for school trips or rainy afternoons."
+      }
+    ]
+  },
+  {
+    "id": "b1-09",
+    "level": "B1",
+    "title": "The Greener Apartment Block",
+    "topic": "Urban living",
+    "wordCount": 181,
+    "text": "The residents of Maple House lived in a tall apartment block near the city centre. They shared lifts, a small courtyard, and a problem: the building used too much energy. Winter bills were high, and lights in the corridors stayed on even when nobody was there each evening.\n\nAt a residents' meeting, people discussed changes they could afford. A new heating system was too expensive, but smaller improvements were possible. They agreed to install motion-sensor lights, repair gaps around windows, and place recycling boxes on every second floor.\n\nMrs Iqbal, who lived on the top floor, organised a noticeboard with energy tips. She reminded neighbours to close hallway doors and report dripping taps. Two teenagers designed colourful labels for the recycling boxes, so visitors could understand the system quickly.\n\nThree months later, the electricity bill for shared areas had fallen. The courtyard was also cleaner because people used the new boxes instead of leaving bottles near the bins. Maple House was still an old building, but the residents felt proud that practical cooperation had made daily life cheaper and more pleasant.",
+    "questions": [
+      {
+        "id": "b1-09-q1",
+        "type": "multiple",
+        "prompt": "What problem did Maple House residents share?",
+        "options": [
+          "The building used too much energy",
+          "The courtyard was too large",
+          "The city centre was too quiet",
+          "There were no lifts in the building"
+        ],
+        "answer": 0,
+        "explanation": "The text says the building used too much energy and winter bills were high."
+      },
+      {
+        "id": "b1-09-q2",
+        "type": "multiple",
+        "prompt": "Which change was too expensive?",
+        "options": [
+          "Motion-sensor lights",
+          "Recycling boxes",
+          "A new heating system",
+          "Colourful labels"
+        ],
+        "answer": 2,
+        "explanation": "A new heating system was too expensive."
+      },
+      {
+        "id": "b1-09-q3",
+        "type": "truefalse",
+        "prompt": "Two teenagers designed labels for the recycling boxes.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Two teenagers designed colourful labels for the recycling boxes."
+      },
+      {
+        "id": "b1-09-q4",
+        "type": "multiple",
+        "prompt": "What changed after three months?",
+        "options": [
+          "The shared electricity bill had fallen",
+          "The residents moved to a new block",
+          "The courtyard was closed",
+          "The recycling boxes were removed"
+        ],
+        "answer": 0,
+        "explanation": "Three months later, the electricity bill for shared areas had fallen."
+      }
+    ]
+  },
+  {
+    "id": "b1-10",
+    "level": "B1",
+    "title": "Saturday at the Food Market",
+    "topic": "Local food",
+    "wordCount": 180,
+    "text": "Every Saturday morning, the old bus station becomes a busy food market. Farmers arrive before sunrise with boxes of vegetables, cheese, bread, and honey. By nine o'clock, the square smells of fresh coffee and warm pastries, and people are already waiting in short lines.\n\nLuca visits the market because he likes knowing where his food comes from. His favourite stall belongs to a family that grows tomatoes in greenhouses outside the town. The daughter, Elisa, explains which tomatoes are best for salad and which are better for cooking slowly into sauce.\n\nPrices at the market are sometimes higher than in supermarkets, but many customers believe the food lasts longer and tastes better. There is also less packaging. People bring cloth bags, and one soup seller gives a small discount to anyone who brings a reusable container.\n\nThe market has become more than a place to shop. Neighbours meet for breakfast, musicians play near the fountain, and children learn the names of vegetables they have never tried. Luca often leaves with a full bag and a new recipe idea for dinner.",
+    "questions": [
+      {
+        "id": "b1-10-q1",
+        "type": "multiple",
+        "prompt": "Where is the food market held?",
+        "options": [
+          "At the old bus station",
+          "Inside a supermarket",
+          "Beside the town hospital",
+          "In Elisa's greenhouse"
+        ],
+        "answer": 0,
+        "explanation": "The old bus station becomes a food market every Saturday morning."
+      },
+      {
+        "id": "b1-10-q2",
+        "type": "multiple",
+        "prompt": "Why does Luca visit the market?",
+        "options": [
+          "He sells musical instruments there",
+          "He likes knowing where his food comes from",
+          "He works at the bus station",
+          "He wants to avoid seeing neighbours"
+        ],
+        "answer": 1,
+        "explanation": "Luca visits because he likes knowing where his food comes from."
+      },
+      {
+        "id": "b1-10-q3",
+        "type": "multiple",
+        "prompt": "How can customers get a small discount from the soup seller?",
+        "options": [
+          "By arriving before sunrise",
+          "By buying only bread",
+          "By bringing a reusable container",
+          "By playing music near the fountain"
+        ],
+        "answer": 2,
+        "explanation": "The soup seller gives a discount to anyone who brings a reusable container."
+      },
+      {
+        "id": "b1-10-q4",
+        "type": "truefalse",
+        "prompt": "The market is only described as a place to shop, with no social activities.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "The market is also a social place where neighbours meet, musicians play, and children learn."
+      }
+    ]
+  },
+  {
+    "id": "b1-11",
+    "level": "B1",
+    "title": "Helping at the Animal Shelter",
+    "topic": "Volunteering",
+    "wordCount": 181,
+    "text": "Rina wanted to volunteer, but she was unsure where she could be useful. A friend suggested the animal shelter outside town. The shelter cared for lost dogs and cats until their owners returned or new families adopted them. Rina loved animals, so she filled in an application form.\n\nBefore starting, every volunteer attended a short training session. The manager explained how to clean cages safely, prepare food, and recognise when an animal seemed frightened. New volunteers did not walk large dogs alone until they had more experience.\n\nRina began on Saturday mornings. Her first job was washing bowls and replacing old blankets. Later, she helped photograph cats for the shelter's website. She learned that good photos were important because people often noticed an animal online before deciding to visit.\n\nVolunteering was sometimes sad, especially when an old dog waited many weeks for a home. Still, Rina felt her time mattered. After three months, she had become calmer and more patient. She also understood that helping does not always mean doing exciting tasks; sometimes it means doing small jobs regularly and kindly.",
+    "questions": [
+      {
+        "id": "b1-11-q1",
+        "type": "truefalse",
+        "prompt": "The shelter cares for lost dogs and cats.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The text says the shelter cared for lost dogs and cats."
+      },
+      {
+        "id": "b1-11-q2",
+        "type": "multiple",
+        "prompt": "What did volunteers do before starting?",
+        "options": [
+          "They attended a short training session",
+          "They adopted an animal immediately",
+          "They built a new shelter",
+          "They paid for all the food"
+        ],
+        "answer": 0,
+        "explanation": "Every volunteer attended a short training session before starting."
+      },
+      {
+        "id": "b1-11-q3",
+        "type": "multiple",
+        "prompt": "Why were good photos important?",
+        "options": [
+          "They helped people notice animals online",
+          "They won prizes for the shelter",
+          "They replaced the application form",
+          "They stopped animals from feeling frightened"
+        ],
+        "answer": 0,
+        "explanation": "People often noticed an animal online before deciding to visit."
+      },
+      {
+        "id": "b1-11-q4",
+        "type": "multiple",
+        "prompt": "What did Rina learn about helping?",
+        "options": [
+          "Only exciting tasks are useful",
+          "Small regular jobs can matter",
+          "Volunteers should work alone",
+          "Patience is not important"
+        ],
+        "answer": 1,
+        "explanation": "She learned that helping can mean doing small jobs regularly and kindly."
+      }
+    ]
+  },
+  {
+    "id": "b1-12",
+    "level": "B1",
+    "title": "A New Bike Lane",
+    "topic": "Transport planning",
+    "wordCount": 180,
+    "text": "For years, cyclists in Westford complained that the road between the station and the university was dangerous. Cars parked along both sides, buses stopped often, and there was no clear space for bikes. Many students wanted to cycle, but they were afraid of the traffic, especially on wet mornings.\n\nThe council proposed a protected bike lane on one side of the road. To make room, some parking spaces would disappear. Shop owners were worried because they thought fewer drivers would stop near their businesses. Cyclists argued that more people might visit if the street felt safer.\n\nBefore making a final decision, the council tested the idea for two months using temporary barriers. Volunteers counted bikes, cars, and pedestrians each morning. They also asked shop owners to record whether customer numbers changed.\n\nThe results surprised several people. Bicycle traffic doubled, bus delays became shorter, and shop visits stayed almost the same. The council decided to build the lane permanently, but also added a loading area for deliveries. The project showed that testing an idea can reduce arguments and provide useful evidence.",
+    "questions": [
+      {
+        "id": "b1-12-q1",
+        "type": "multiple",
+        "prompt": "Why were many students afraid to cycle?",
+        "options": [
+          "The university banned bicycles",
+          "The traffic made the road feel dangerous",
+          "The station was too far away",
+          "There were no shops nearby"
+        ],
+        "answer": 1,
+        "explanation": "Cars, buses, and no clear bike space made the road dangerous."
+      },
+      {
+        "id": "b1-12-q2",
+        "type": "multiple",
+        "prompt": "Why were shop owners worried?",
+        "options": [
+          "Some parking spaces would disappear",
+          "The university would close",
+          "Cyclists would enter their shops",
+          "The council wanted to remove buses"
+        ],
+        "answer": 0,
+        "explanation": "They worried because some parking spaces would disappear."
+      },
+      {
+        "id": "b1-12-q3",
+        "type": "truefalse",
+        "prompt": "The council tested the bike lane idea for two months.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The council tested the idea for two months using temporary barriers."
+      },
+      {
+        "id": "b1-12-q4",
+        "type": "multiple",
+        "prompt": "What happened during the test?",
+        "options": [
+          "Bicycle traffic doubled",
+          "All shops closed",
+          "Bus delays became longer",
+          "Pedestrians were not counted"
+        ],
+        "answer": 0,
+        "explanation": "The results showed that bicycle traffic doubled."
+      }
+    ]
+  },
+  {
+    "id": "b1-13",
+    "level": "B1",
+    "title": "The Neighbourhood Library",
+    "topic": "Reading habits",
+    "wordCount": 183,
+    "text": "The library in Hill Street was small, but it was one of the busiest places in the neighbourhood. It opened late on Tuesdays and Thursdays, so people could visit after work. The building had old wooden shelves, bright reading lamps, and a corner where children sat on cushions.\n\nLast year, the council considered closing the library to save money. Local residents argued that the library offered more than books. Students used the computers for homework, older people read newspapers, and job seekers received help with online forms. For some families, it was the only quiet study space nearby.\n\nA campaign began with letters, posters, and a weekend reading festival. Local authors gave short talks, and children performed scenes from their favourite stories. The festival was busy, and the council agreed to keep the library open if volunteers helped with extra activities.\n\nNow the library runs a reading club on Wednesday evenings. Members choose one book a month and discuss it over tea. The campaign reminded everyone that a library can be a community room, a learning centre, and a doorway to other worlds.",
+    "questions": [
+      {
+        "id": "b1-13-q1",
+        "type": "multiple",
+        "prompt": "When does the library open late?",
+        "options": [
+          "On Mondays and Fridays",
+          "On Tuesdays and Thursdays",
+          "Only on Saturdays",
+          "Every morning"
+        ],
+        "answer": 1,
+        "explanation": "It opened late on Tuesdays and Thursdays."
+      },
+      {
+        "id": "b1-13-q2",
+        "type": "multiple",
+        "prompt": "Why did the council consider closing the library?",
+        "options": [
+          "To save money",
+          "To build a cinema",
+          "Because nobody used it",
+          "Because the books were too new"
+        ],
+        "answer": 0,
+        "explanation": "The council considered closing it to save money."
+      },
+      {
+        "id": "b1-13-q3",
+        "type": "multiple",
+        "prompt": "What happened at the reading festival?",
+        "options": [
+          "Local authors gave short talks",
+          "The library sold all its shelves",
+          "Job seekers took exams",
+          "The council closed the children's corner"
+        ],
+        "answer": 0,
+        "explanation": "Local authors gave short talks, and children performed scenes."
+      },
+      {
+        "id": "b1-13-q4",
+        "type": "truefalse",
+        "prompt": "The current reading club meets on Wednesday evenings.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Now the library runs a reading club on Wednesday evenings."
+      }
+    ]
+  },
+  {
+    "id": "b1-14",
+    "level": "B1",
+    "title": "Preparing for a Storm",
+    "topic": "Weather safety",
+    "wordCount": 181,
+    "text": "The weather forecast warned that a strong storm would reach the coast on Friday night. In the fishing village of Marlow Bay, people were used to wind, but this storm sounded more serious. The local radio advised residents to prepare before dark.\n\nClara and her father checked their house after breakfast. They moved garden chairs into the shed, closed the upstairs windows, and placed a torch on the kitchen table. Her father also charged two power banks in case the electricity failed during the night.\n\nAt school, teachers explained why storms can be dangerous near the sea. Students were told not to walk on the harbour wall, even if the waves looked exciting. Clara helped make a list of elderly neighbours who might need shopping or medicine before the weather became worse.\n\nThe storm was loud, and one tree fell across the main road, but nobody in the village was hurt. On Saturday morning, neighbours cleared branches and checked on each other. Clara understood that preparation is not about fear; it is about making sensible choices before there is a problem.",
+    "questions": [
+      {
+        "id": "b1-14-q1",
+        "type": "truefalse",
+        "prompt": "The storm was expected to reach the coast on Friday night.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The forecast warned that the storm would reach the coast on Friday night."
+      },
+      {
+        "id": "b1-14-q2",
+        "type": "multiple",
+        "prompt": "Why did Clara's father charge power banks?",
+        "options": [
+          "In case the electricity failed",
+          "To listen to music outside",
+          "Because school was closed",
+          "To sell them to neighbours"
+        ],
+        "answer": 0,
+        "explanation": "He charged power banks in case the electricity failed during the night."
+      },
+      {
+        "id": "b1-14-q3",
+        "type": "multiple",
+        "prompt": "What were students told not to do?",
+        "options": [
+          "Walk on the harbour wall",
+          "Listen to the local radio",
+          "Help elderly neighbours",
+          "Close upstairs windows"
+        ],
+        "answer": 0,
+        "explanation": "Students were told not to walk on the harbour wall."
+      },
+      {
+        "id": "b1-14-q4",
+        "type": "multiple",
+        "prompt": "What happened during the storm?",
+        "options": [
+          "One tree fell across the main road",
+          "The school roof disappeared",
+          "The harbour wall was rebuilt",
+          "Everyone left the village"
+        ],
+        "answer": 0,
+        "explanation": "One tree fell across the main road, but nobody was hurt."
+      }
+    ]
+  },
+  {
+    "id": "b1-15",
+    "level": "B1",
+    "title": "The Small Business Next Door",
+    "topic": "Entrepreneurship",
+    "wordCount": 181,
+    "text": "When the bakery beside Malik's flat closed, the street felt a little empty. A month later, a sign appeared in the window: \"Repair Cafe opening soon.\" Malik was curious because he had never heard of a business that repaired small objects instead of selling new ones.\n\nThe owner, Dana, had worked as an electrician for many years. She wanted to help people fix lamps, radios, toasters, and other items that were usually thrown away. Customers could pay for a repair, or they could attend a Saturday workshop and learn to do simple repairs themselves.\n\nAt first, some neighbours doubted the idea. They thought people preferred buying cheap replacements. Dana kept prices clear and displayed before-and-after photos in the window. Slowly, customers arrived with broken kettles, torn bags, and bicycles that needed new lights.\n\nAfter six months, the Repair Cafe had become popular. It saved people money and reduced waste, but it also changed the street's atmosphere. Malik often saw neighbours talking while they waited. The shop proved that a small business can succeed by solving everyday problems in a friendly way.",
+    "questions": [
+      {
+        "id": "b1-15-q1",
+        "type": "multiple",
+        "prompt": "What opened after the bakery closed?",
+        "options": [
+          "A repair cafe",
+          "A sports shop",
+          "A large supermarket",
+          "A language school"
+        ],
+        "answer": 0,
+        "explanation": "A sign in the window said \"Repair Cafe opening soon.\""
+      },
+      {
+        "id": "b1-15-q2",
+        "type": "multiple",
+        "prompt": "What was Dana's previous job?",
+        "options": [
+          "She was a baker",
+          "She was an electrician",
+          "She was a bus driver",
+          "She was a photographer"
+        ],
+        "answer": 1,
+        "explanation": "Dana had worked as an electrician for many years."
+      },
+      {
+        "id": "b1-15-q3",
+        "type": "truefalse",
+        "prompt": "Customers could attend Saturday workshops to learn simple repairs.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Customers could attend a Saturday workshop and learn simple repairs."
+      },
+      {
+        "id": "b1-15-q4",
+        "type": "multiple",
+        "prompt": "How did Dana help people trust the idea?",
+        "options": [
+          "She kept prices clear and showed before-and-after photos",
+          "She gave every customer a free toaster",
+          "She closed the shop on Saturdays",
+          "She stopped repairing bicycles"
+        ],
+        "answer": 0,
+        "explanation": "Dana kept prices clear and displayed before-and-after photos."
+      }
+    ]
+  },
+  {
+    "id": "b1-16",
+    "level": "B1",
+    "title": "A Garden on the Roof",
+    "topic": "Gardening",
+    "wordCount": 181,
+    "text": "The office where Mei worked had a flat roof that nobody used. In summer it became very hot, and rainwater sometimes collected near the door. During a staff meeting, Mei suggested turning part of the roof into a small garden with plants in containers.\n\nThe manager liked the idea but asked for a safe plan. A builder checked how much weight the roof could hold, and employees chose light boxes instead of heavy pots. They planted herbs, strawberries, and flowers that could survive wind. A simple watering timetable was placed beside the stairs each week.\n\nAt first, the roof garden was only a lunchtime project. People went upstairs to water plants or eat sandwiches in the fresh air. Soon, teams from different departments began meeting there because the space felt calmer than the busy canteen.\n\nBy autumn, the garden had produced enough herbs for several office lunches. It also helped keep the top floor slightly cooler on sunny days. Mei was pleased that an unused space had become useful. She learned that even a small green area can improve a workplace.",
+    "questions": [
+      {
+        "id": "b1-16-q1",
+        "type": "multiple",
+        "prompt": "What problem did the roof have before the garden?",
+        "options": [
+          "It was unused and became very hot in summer",
+          "It was full of large trees",
+          "It was used as a busy car park",
+          "It had no door to reach it"
+        ],
+        "answer": 0,
+        "explanation": "The roof was unused, became hot in summer, and collected rainwater."
+      },
+      {
+        "id": "b1-16-q2",
+        "type": "multiple",
+        "prompt": "Why did employees choose light boxes?",
+        "options": [
+          "To keep the plan safe for the roof",
+          "To make the flowers grow taller",
+          "Because heavy pots were too colourful",
+          "Because there were no stairs"
+        ],
+        "answer": 0,
+        "explanation": "A builder checked the roof's weight limit, so employees chose light boxes."
+      },
+      {
+        "id": "b1-16-q3",
+        "type": "multiple",
+        "prompt": "What did teams begin doing on the roof?",
+        "options": [
+          "Holding meetings there",
+          "Parking bicycles there",
+          "Running a public market there",
+          "Sleeping there at night"
+        ],
+        "answer": 0,
+        "explanation": "Teams from different departments began meeting there."
+      },
+      {
+        "id": "b1-16-q4",
+        "type": "truefalse",
+        "prompt": "The garden helped keep the top floor slightly cooler.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The text says it helped keep the top floor slightly cooler on sunny days."
+      }
+    ]
+  },
+  {
+    "id": "b1-17",
+    "level": "B1",
+    "title": "The School Radio Show",
+    "topic": "Media",
+    "wordCount": 182,
+    "text": "Northside School had a small recording room that was rarely used. When the English teacher, Ms Brown, asked students how they could practise speaking more, Jamal suggested a weekly radio show. The head teacher agreed, as long as the show was short and respectful.\n\nA team of eight students planned the first episode. Two students became presenters, while others wrote questions, checked facts, and chose music. They decided to interview the caretaker because he knew many stories about the school building. The interview had to be recorded twice because everyone laughed too much the first time.\n\nThe show was played during Friday lunch in the cafeteria. It included school news, a weather report for the weekend, and a short conversation about the football team. Students who usually stayed quiet in class enjoyed hearing familiar voices through the speakers.\n\nAfter the first month, teachers noticed that the radio team spoke more clearly and prepared better questions. The students also learned to listen carefully to each other. Jamal was proud because his simple suggestion had created a new way for students to share information.",
+    "questions": [
+      {
+        "id": "b1-17-q1",
+        "type": "truefalse",
+        "prompt": "Jamal suggested creating a weekly radio show.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Jamal suggested a weekly radio show when Ms Brown asked for speaking ideas."
+      },
+      {
+        "id": "b1-17-q2",
+        "type": "multiple",
+        "prompt": "Who did the students interview first?",
+        "options": [
+          "The caretaker",
+          "A famous singer",
+          "The football coach",
+          "A local shop owner"
+        ],
+        "answer": 0,
+        "explanation": "They decided to interview the caretaker."
+      },
+      {
+        "id": "b1-17-q3",
+        "type": "multiple",
+        "prompt": "When was the show played?",
+        "options": [
+          "During Friday lunch",
+          "On Monday morning",
+          "After the school closed",
+          "During every maths lesson"
+        ],
+        "answer": 0,
+        "explanation": "The show was played during Friday lunch in the cafeteria."
+      },
+      {
+        "id": "b1-17-q4",
+        "type": "multiple",
+        "prompt": "What improvement did teachers notice?",
+        "options": [
+          "The radio team spoke more clearly and prepared better questions",
+          "The cafeteria became empty",
+          "Students stopped checking facts",
+          "The show became longer than planned"
+        ],
+        "answer": 0,
+        "explanation": "Teachers noticed clearer speaking and better prepared questions."
+      }
+    ]
+  },
+  {
+    "id": "b1-18",
+    "level": "B1",
+    "title": "A Visit to the Doctor",
+    "topic": "Healthcare",
+    "wordCount": 181,
+    "text": "Jon had been coughing for two weeks, but he kept saying it was only a cold. When he became tired after climbing one flight of stairs, his sister persuaded him to call the health centre instead of waiting quietly at home. The receptionist gave him an appointment for the next morning.\n\nAt the clinic, the doctor asked about Jon's symptoms, work, and sleep. She listened to his chest and checked his temperature. Jon was relieved when she said he did not need hospital treatment, but he had a chest infection that required rest and medicine.\n\nThe doctor explained the instructions carefully. Jon had to take tablets after meals, drink plenty of water, and avoid football practice for a week. She also told him to return if his breathing became worse or if the fever came back after the medicine finished.\n\nJon felt better after a few days, although resting was boring. He realised he had waited too long before asking for help. The visit taught him that seeing a doctor early can prevent a small illness from becoming a bigger problem.",
+    "questions": [
+      {
+        "id": "b1-18-q1",
+        "type": "multiple",
+        "prompt": "Why did Jon's sister persuade him to call the health centre?",
+        "options": [
+          "He became tired after climbing one flight of stairs",
+          "He wanted to join a new football team",
+          "He needed a certificate for school",
+          "He had forgotten his appointment"
+        ],
+        "answer": 0,
+        "explanation": "She persuaded him after he became tired climbing one flight of stairs."
+      },
+      {
+        "id": "b1-18-q2",
+        "type": "multiple",
+        "prompt": "What did the doctor say Jon had?",
+        "options": [
+          "A broken arm",
+          "A chest infection",
+          "A stomach problem",
+          "An eye infection"
+        ],
+        "answer": 1,
+        "explanation": "The doctor said he had a chest infection."
+      },
+      {
+        "id": "b1-18-q3",
+        "type": "truefalse",
+        "prompt": "Jon was told to avoid football practice for a week.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The doctor told him to avoid football practice for a week."
+      },
+      {
+        "id": "b1-18-q4",
+        "type": "multiple",
+        "prompt": "What did Jon learn from the visit?",
+        "options": [
+          "Seeing a doctor early can prevent bigger problems",
+          "Medicine should be taken before every meal",
+          "Football practice cures coughs",
+          "Health centres are only for emergencies"
+        ],
+        "answer": 0,
+        "explanation": "He learned that seeing a doctor early can prevent a small illness from becoming bigger."
+      }
+    ]
+  },
+  {
+    "id": "b1-19",
+    "level": "B1",
+    "title": "The Festival of Lights",
+    "topic": "Traditions",
+    "wordCount": 182,
+    "text": "Every November, families in Priya's neighbourhood celebrate the Festival of Lights. Streets are decorated with rows of small lamps, and houses smell of sweet homemade food. Priya enjoys the festival because it brings together relatives who are often too busy and tired to meet during the rest of the year.\n\nOn the morning of the celebration, Priya helps her grandmother make round sweets with coconut and cardamom. Her younger cousins clean the front steps and arrange coloured powder in a flower pattern near the door. In the afternoon, everyone wears bright clothes and visits neighbours with plates of food.\n\nPriya's family also invites two new students from her college who have never seen the festival before. Her father explains that the lights represent hope and the victory of good over darkness. The students ask many questions and are surprised that each family has slightly different customs.\n\nIn the evening, the lamps shine along the windows. Priya likes the music and food, but she values the conversations most. The festival reminds her that traditions stay alive when people share their meaning with others.",
+    "questions": [
+      {
+        "id": "b1-19-q1",
+        "type": "multiple",
+        "prompt": "When is the Festival of Lights celebrated in Priya's neighbourhood?",
+        "options": [
+          "Every November",
+          "Every March",
+          "Every Friday",
+          "Only in summer"
+        ],
+        "answer": 0,
+        "explanation": "The text says it is celebrated every November."
+      },
+      {
+        "id": "b1-19-q2",
+        "type": "multiple",
+        "prompt": "What does Priya help her grandmother make?",
+        "options": [
+          "Round sweets with coconut and cardamom",
+          "A flower pattern from powder",
+          "Small wooden lamps",
+          "Plates for the college"
+        ],
+        "answer": 0,
+        "explanation": "Priya helps make round sweets with coconut and cardamom."
+      },
+      {
+        "id": "b1-19-q3",
+        "type": "multiple",
+        "prompt": "What does Priya's father say the lights represent?",
+        "options": [
+          "Hope and the victory of good over darkness",
+          "The start of the college year",
+          "A way to guide buses home",
+          "The end of all family visits"
+        ],
+        "answer": 0,
+        "explanation": "Her father explains that the lights represent hope and the victory of good over darkness."
+      },
+      {
+        "id": "b1-19-q4",
+        "type": "truefalse",
+        "prompt": "Priya values the conversations at the festival most.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Priya likes the music and food, but she values the conversations most."
+      }
+    ]
+  },
+  {
+    "id": "b1-20",
+    "level": "B1",
+    "title": "Saving the Old Cinema",
+    "topic": "Community heritage",
+    "wordCount": 184,
+    "text": "The Palace Cinema had stood on King Street for almost eighty years. It had red seats, a painted ceiling, and a tiny ticket office with a round window. When a developer announced plans to turn the building into offices, many residents felt they were losing part of their town's memory.\n\nA group called Friends of the Palace began a campaign. They collected old photographs and asked people to write short memories of first dates, family trips, and Saturday cartoons. These stories were displayed in empty shop windows, so passers-by could understand why the cinema mattered.\n\nThe campaigners knew feelings alone would not save the building. They asked an architect to estimate repair costs and a business adviser to create a realistic plan. The new idea was to show films at weekends and use the hall for talks, drama classes, and community meetings during the week.\n\nAfter several public meetings, the council delayed the office plan and offered the group a year to raise funds. The cinema is not safe yet, but the campaign has already shown that heritage needs both emotion and practical planning.",
+    "questions": [
+      {
+        "id": "b1-20-q1",
+        "type": "truefalse",
+        "prompt": "The Palace Cinema had stood on King Street for almost eighty years.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "The first sentence says it had stood on King Street for almost eighty years."
+      },
+      {
+        "id": "b1-20-q2",
+        "type": "multiple",
+        "prompt": "What did the developer plan to create in the cinema building?",
+        "options": [
+          "Offices",
+          "A swimming pool",
+          "A bus station",
+          "A hospital"
+        ],
+        "answer": 0,
+        "explanation": "The developer planned to turn the building into offices."
+      },
+      {
+        "id": "b1-20-q3",
+        "type": "multiple",
+        "prompt": "Where were people's cinema memories displayed?",
+        "options": [
+          "In empty shop windows",
+          "On buses",
+          "Inside the architect's house",
+          "At the train station only"
+        ],
+        "answer": 0,
+        "explanation": "The stories were displayed in empty shop windows."
+      },
+      {
+        "id": "b1-20-q4",
+        "type": "multiple",
+        "prompt": "What did the council offer the group?",
+        "options": [
+          "A year to raise funds",
+          "A free office building",
+          "New red seats immediately",
+          "Permission to stop all meetings"
+        ],
+        "answer": 0,
+        "explanation": "The council offered the group a year to raise funds."
+      }
+    ]
+  },
+  {
+    "id": "b1-21",
+    "level": "B1",
+    "title": "The Language Exchange Cafe",
+    "topic": "Language learning",
+    "wordCount": 182,
+    "text": "On Thursday evenings, a cafe near the central square becomes a language exchange meeting place. People sit at tables marked with small flags and practise short conversations. The rule is simple: spend half the time speaking one language and half the time helping someone with yours.\n\nAmira joined because she wanted to improve her Spanish before visiting Mexico. She was nervous during her first meeting, but her partner, Diego, spoke slowly and corrected only the mistakes that caused confusion. In return, Amira helped him practise polite phrases for customer emails in English.\n\nThe organiser gives each table a topic card, such as food, travel, or childhood memories. This prevents long silences and helps beginners take part. Nobody is allowed to laugh at mistakes, and phones are used only for checking words, not for translating whole sentences.\n\nAfter two months, Amira could describe her plans with more confidence. She also made friends with people she would never have met otherwise. The cafe showed her that language learning is easier when practice feels social and mistakes are treated as normal in a friendly way.",
+    "questions": [
+      {
+        "id": "b1-21-q1",
+        "type": "multiple",
+        "prompt": "When does the cafe become a language exchange meeting place?",
+        "options": [
+          "On Thursday evenings",
+          "Every morning",
+          "Only on Sundays",
+          "During Monday lunch"
+        ],
+        "answer": 0,
+        "explanation": "The text says it happens on Thursday evenings."
+      },
+      {
+        "id": "b1-21-q2",
+        "type": "multiple",
+        "prompt": "Why did Amira join the exchange?",
+        "options": [
+          "To improve her Spanish before visiting Mexico",
+          "To open her own cafe",
+          "To teach full-time at the college",
+          "To stop using English at work"
+        ],
+        "answer": 0,
+        "explanation": "Amira joined because she wanted to improve her Spanish before visiting Mexico."
+      },
+      {
+        "id": "b1-21-q3",
+        "type": "truefalse",
+        "prompt": "Phones are used for translating whole sentences during the exchange.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 1,
+        "explanation": "Phones are used only for checking words, not for translating whole sentences."
+      },
+      {
+        "id": "b1-21-q4",
+        "type": "multiple",
+        "prompt": "What do topic cards help prevent?",
+        "options": [
+          "Long silences",
+          "Cafe payments",
+          "Travel plans",
+          "Email mistakes"
+        ],
+        "answer": 0,
+        "explanation": "Topic cards prevent long silences and help beginners take part."
+      }
+    ]
+  },
+  {
+    "id": "b1-22",
+    "level": "B1",
+    "title": "A Day at the Science Fair",
+    "topic": "Science projects",
+    "wordCount": 184,
+    "text": "The town science fair filled the sports hall with models, posters, and excited voices. Students from six schools presented projects about everyday questions. Some had tested which materials kept drinks warm, while others had built small robots from recycled parts.\n\nElla and Tomas created a project about indoor air. They placed simple sensors in three rooms at their school: the library, the art room, and a classroom near the road. For one week, they recorded temperature, dust levels, and how often windows were opened.\n\nTheir results showed that the classroom near the road had more dust when windows stayed open during heavy traffic. However, the library became uncomfortable when windows were never opened. Ella explained that the answer was not to keep windows closed all day, but to choose better times for fresh air.\n\nThe judges liked the project because it connected science to a real school problem. Ella and Tomas did not win first prize, but their head teacher asked them to present their findings at a staff meeting. They left the fair feeling that useful science can begin with a simple question.",
+    "questions": [
+      {
+        "id": "b1-22-q1",
+        "type": "multiple",
+        "prompt": "Where was the science fair held?",
+        "options": [
+          "In the sports hall",
+          "In the town library",
+          "Beside the main road",
+          "In an art room"
+        ],
+        "answer": 0,
+        "explanation": "The science fair filled the sports hall."
+      },
+      {
+        "id": "b1-22-q2",
+        "type": "multiple",
+        "prompt": "What was Ella and Tomas's project about?",
+        "options": [
+          "Indoor air",
+          "Warm drinks",
+          "Recycled robots",
+          "Sports injuries"
+        ],
+        "answer": 0,
+        "explanation": "They created a project about indoor air."
+      },
+      {
+        "id": "b1-22-q3",
+        "type": "multiple",
+        "prompt": "What did the classroom near the road have more of during heavy traffic?",
+        "options": [
+          "Dust",
+          "Plants",
+          "Books",
+          "Robots"
+        ],
+        "answer": 0,
+        "explanation": "It had more dust when windows stayed open during heavy traffic."
+      },
+      {
+        "id": "b1-22-q4",
+        "type": "truefalse",
+        "prompt": "The head teacher asked Ella and Tomas to present their findings at a staff meeting.",
+        "options": [
+          "True",
+          "False"
+        ],
+        "answer": 0,
+        "explanation": "Their head teacher asked them to present their findings at a staff meeting."
+      }
+    ]
+  }
+]
