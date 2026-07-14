@@ -1,0 +1,67 @@
+.tips-head {
+  max-width: 42rem;
+}
+
+.tips-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.tip-block {
+  padding: 1.35rem 0;
+  border-top: 1px solid var(--line);
+  animation: rise 560ms ease both;
+}
+
+.tip-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  align-items: baseline;
+  margin-bottom: 0.55rem;
+}
+
+.tip-top h2 {
+  font-family: var(--font-read);
+  font-size: 1.45rem;
+}
+
+.tip-levels {
+  color: var(--accent-deep);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tip-summary {
+  color: var(--ink-soft);
+  line-height: 1.5;
+  margin-bottom: 0.85rem;
+  max-width: 46rem;
+}
+
+.tip-block ol {
+  margin: 0;
+  padding-left: 1.2rem;
+  max-width: 46rem;
+}
+
+.tip-block li {
+  margin-bottom: 0.45rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
